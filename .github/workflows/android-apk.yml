@@ -41,6 +41,17 @@ jobs:
             npx expo prebuild --platform android --non-interactive
           fi
 
+      - name: Patch WORKLETS_STABLE_API_TARGET in expo-modules-core
+        run: |
+          if [ -f "node_modules/react-native-worklets/package.json" ]; then
+            WORKLETS_VER=$(node -p "require('./node_modules/react-native-worklets/package.json').version")
+            CMAKE_FILE="node_modules/expo-modules-core/android/CMakeLists.txt"
+            if [ -f "$CMAKE_FILE" ]; then
+              printf '\nadd_compile_definitions(WORKLETS_STABLE_API_TARGET="%s")\n' "$WORKLETS_VER" >> "$CMAKE_FILE"
+              echo "Injected WORKLETS_STABLE_API_TARGET=\"$WORKLETS_VER\" into $CMAKE_FILE"
+            fi
+          fi
+
       - name: Make Gradle executable
         working-directory: mobile/android
         run: chmod +x ./gradlew
