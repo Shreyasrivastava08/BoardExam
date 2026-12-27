@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: upmsp-rag-mock-engine
+    runtime: docker
+    plan: free
+    dockerfilePath: ./rag_backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false

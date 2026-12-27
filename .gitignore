@@ -7,3 +7,20 @@ mobile/android/build.log
 .expo/
 backend/.env
 .env
+
+# Phase 1 & 2 cloud pipeline raw files, caches & secrets
+content_pipeline/data/raw/
+tmp_upmsp_pdfs/
+*.pdf
+.notebooklm/
+*cookies*.json
+*storage_state*.json
+*auth*.json
+.cache/huggingface/
+.hf_cache/
+tmp_ocr_images/
+rag_backend/data/checkpoints/
+rag_backend/data/*.sqlite
+__pycache__/
+*.py[cod]
+.pytest_cache/

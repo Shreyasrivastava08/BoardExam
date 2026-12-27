@@ -1,0 +1,86 @@
+name: Phase 1 - Export Offline Study Packs
+
+on:
+  workflow_dispatch:
+    inputs:
+      subject:
+        description: "UPMSP subject to analyze and export"
+        required: true
+        default: "151-Physics"
+        type: choice
+        options:
+          - 151-Physics
+          - 152-Chemistry
+          - 153-Biology
+          - 131-Math
+          - 117-English
+          - 101-Hindi
+          - 102-General-Hindi
+      unit:
+        description: "Optional unit number for cited analysis (e.g., 3)"
+        required: false
+        default: ""
+        type: string
+      export_types:
+        description: "Comma-separated artifact types (quiz,flashcards,mindmap,table)"
+        required: true
+        default: "quiz,flashcards,mindmap,table"
+        type: string
+      limit:
+        description: "Max exports per run to stay within compute quota"
+        required: true
+        default: 2
+        type: number
+
+permissions:
+  contents: write
+
+jobs:
+  export-packs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: content_pipeline/requirements.txt
+
+      - name: Install pipeline dependencies
+        run: pip install -r content_pipeline/requirements.txt
+
+      - name: Run unit analysis and export artifacts
+        env:
+          NOTEBOOKLM_AUTH_JSON: ${{ secrets.NOTEBOOKLM_AUTH_JSON }}
+        run: |
+          python -m content_pipeline.cli analyze-export \
+            --subject "${{ inputs.subject }}" \
+            --unit "${{ inputs.unit }}" \
+            --types "${{ inputs.export_types }}" \
+            --limit "${{ inputs.limit }}"
+
+      - name: Normalize and bundle offline APK study packs
+        run: python -m content_pipeline.cli bundle-mobile --subject "${{ inputs.subject }}"
+
+      - name: Setup Node.js and verify mobile TypeScript
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Typecheck mobile app
+        working-directory: mobile
+        run: |
+          npm ci
+          npx tsc --noEmit
+
+      - name: Auto-commit study packs, exports, and checkpoint state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mobile/assets/study_packs/ content_pipeline/exports/ content_pipeline/state/
+          if ! git diff --cached --quiet; then
+            git commit -m "feat(study-packs): export ${{ inputs.subject }} offline pack"
+            git push
+          fi

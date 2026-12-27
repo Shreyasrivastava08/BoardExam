@@ -1,0 +1,144 @@
+version: "2026-27"
+board: "UPMSP"
+class_level: 12
+source_categories:
+  - syllabus
+  - model_papers
+  - pyqs
+
+# Seven standard regional paper sets per subject exam year
+paper_sets:
+  - GA
+  - GB
+  - GC
+  - GD
+  - GE
+  - GF
+  - GG
+
+limits:
+  max_file_mb: 200
+  max_sources_per_notebook: 50
+
+subjects:
+  - id: 151-Physics
+    code: "151"
+    name: Physics
+    slug: physics
+    language: bilingual
+    max_marks: 70
+    set_prefix: "346"
+    units:
+      - { number: 1, title: Electrostatics, marks: 8 }
+      - { number: 2, title: Current Electricity, marks: 7 }
+      - { number: 3, title: Magnetic Effects of Current and Magnetism, marks: 8 }
+      - { number: 4, title: Electromagnetic Induction and Alternating Currents, marks: 8 }
+      - { number: 5, title: Electromagnetic Waves, marks: 4 }
+      - { number: 6, title: Optics, marks: 13 }
+      - { number: 7, title: Dual Nature of Matter and Radiation, marks: 6 }
+      - { number: 8, title: Atoms and Nuclei, marks: 8 }
+      - { number: 9, title: Electronic Devices, marks: 8 }
+
+  - id: 152-Chemistry
+    code: "152"
+    name: Chemistry
+    slug: chemistry
+    language: bilingual
+    max_marks: 70
+    set_prefix: "347"
+    units:
+      - { number: 1, title: Solutions, marks: 8 }
+      - { number: 2, title: Electrochemistry, marks: 7 }
+      - { number: 3, title: Chemical Kinetics, marks: 7 }
+      - { number: 4, title: d and f Block Elements, marks: 6 }
+      - { number: 5, title: Coordination Compounds, marks: 7 }
+      - { number: 6, title: Haloalkanes and Haloarenes, marks: 7 }
+      - { number: 7, title: Alcohols, Phenols and Ethers, marks: 7 }
+      - { number: 8, title: Aldehydes, Ketones and Carboxylic Acids, marks: 8 }
+      - { number: 9, title: Amines, marks: 6 }
+      - { number: 10, title: Biomolecules, marks: 7 }
+
+  - id: 153-Biology
+    code: "153"
+    name: Biology
+    slug: biology
+    language: bilingual
+    max_marks: 70
+    set_prefix: "348"
+    units:
+      - { number: 1, title: Reproduction, marks: 14 }
+      - { number: 2, title: Genetics and Evolution, marks: 18 }
+      - { number: 3, title: Biology and Human Welfare, marks: 14 }
+      - { number: 4, title: Biotechnology and Its Applications, marks: 10 }
+      - { number: 5, title: Ecology and Environment, marks: 14 }
+
+  - id: 131-Math
+    code: "131"
+    name: Mathematics
+    slug: maths
+    language: bilingual
+    max_marks: 100
+    set_prefix: "324"
+    units:
+      - { number: 1, title: Relations and Functions, marks: 10 }
+      - { number: 2, title: Algebra, marks: 15 }
+      - { number: 3, title: Calculus, marks: 44 }
+      - { number: 4, title: Vectors and Three-Dimensional Geometry, marks: 18 }
+      - { number: 5, title: Linear Programming, marks: 5 }
+      - { number: 6, title: Probability, marks: 8 }
+
+  - id: 117-English
+    code: "117"
+    name: English
+    slug: english
+    language: en
+    max_marks: 100
+    set_prefix: "316"
+    units:
+      - { number: 1, title: Reading Comprehension, marks: 15 }
+      - { number: 2, title: Writing Skills, marks: 20 }
+      - { number: 3, title: Grammar, marks: 25 }
+      - { number: 4, title: Literature - Flamingo (Prose and Poetry), marks: 25 }
+      - { number: 5, title: Literature - Vistas (Supplementary), marks: 15 }
+
+  - id: 101-Hindi
+    code: "101"
+    name: Hindi
+    slug: hindi
+    language: hi
+    max_marks: 100
+    set_prefix: "301"
+    units:
+      - { number: 1, title: Hindi Gadya Sahitya ka Vikas, marks: 5 }
+      - { number: 2, title: Hindi Padya Sahitya ka Vikas, marks: 5 }
+      - { number: 3, title: Gadyansh par Aadharit Prashn, marks: 10 }
+      - { number: 4, title: Padyansh par Aadharit Prashn, marks: 10 }
+      - { number: 5, title: Sahityik Parichay evam Kritiyan, marks: 10 }
+      - { number: 6, title: Kahani evam Khandkavya, marks: 10 }
+      - { number: 7, title: Sanskrit Digdarshika, marks: 14 }
+      - { number: 8, title: Vyakaran evam Anuvad, marks: 27 }
+      - { number: 9, title: Nibandh Lekhan, marks: 9 }
+
+  - id: 102-General-Hindi
+    code: "102"
+    name: General Hindi
+    slug: general_hindi
+    language: hi
+    max_marks: 100
+    set_prefix: "302"
+    units:
+      - { number: 1, title: Hindi Gadya Sahitya ka Vikas, marks: 5 }
+      - { number: 2, title: Hindi Padya Sahitya ka Vikas, marks: 5 }
+      - { number: 3, title: Gadyansh par Aadharit Prashn, marks: 10 }
+      - { number: 4, title: Padyansh par Aadharit Prashn, marks: 10 }
+      - { number: 5, title: Sahityik Parichay evam Kritiyan, marks: 10 }
+      - { number: 6, title: Kahani evam Khandkavya, marks: 10 }
+      - { number: 7, title: Sanskrit Digdarshika, marks: 14 }
+      - { number: 8, title: Vyakaran evam Anuvad, marks: 27 }
+      - { number: 9, title: Nibandh Lekhan, marks: 9 }
+
+optional_urls:
+  base_url: "https://upmsp.edu.in"
+  syllabus_page: "https://upmsp.edu.in/Syllabus.html"
+  model_paper_page: "https://upmsp.edu.in/ModelPaper.html"
+  downloads: {}
