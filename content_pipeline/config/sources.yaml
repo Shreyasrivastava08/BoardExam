@@ -1,0 +1,33 @@
+# Browser-Editable UPMSP Class 12 (2026-27) Direct PDF Source Registry
+# Edit this file directly in GitHub's web editor to add new public PDF URLs.
+# Supported URLs: direct .pdf links on upmsp.edu.in or public Google Drive share links.
+# Never commit raw PDFs to the repository; GitHub Actions downloads these to /tmp/upmsp_pdfs/.
+
+version: "2026-27"
+auto_discover:
+  enabled: true
+  syllabus_page: "https://upmsp.edu.in/Syllabus.html"
+  model_paper_page: "https://upmsp.edu.in/ModelPaper.html"
+
+# Entry schema per subject:
+# - category: syllabus | model_papers | pyqs
+# - year: 4-digit year (e.g., 2025, 2026)
+# - set: regional set code (GA..GG) or "all" for syllabus/model papers
+# - url: direct PDF link or public Google Drive link
+# - filename: optional custom filename inside /tmp/upmsp_pdfs/<subject>/<category>/
+
+subjects:
+  151-Physics: []
+  # Example:
+  # - category: pyqs
+  #   year: 2025
+  #   set: GA
+  #   url: "https://example.org/2025_set346GA_pyq.pdf"
+  #   filename: "2025_set346GA_pyq.pdf"
+
+  152-Chemistry: []
+  153-Biology: []
+  131-Math: []
+  117-English: []
+  101-Hindi: []
+  102-General-Hindi: []

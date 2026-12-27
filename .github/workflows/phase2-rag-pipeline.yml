@@ -1,0 +1,97 @@
+name: Phase 2 - RAG Pipeline & Offline Mock Banks
+
+on:
+  workflow_dispatch:
+    inputs:
+      subject:
+        description: "UPMSP subject to process (or all)"
+        required: true
+        default: "151-Physics"
+        type: choice
+        options:
+          - all
+          - 151-Physics
+          - 152-Chemistry
+          - 153-Biology
+          - 131-Math
+          - 117-English
+          - 101-Hindi
+          - 102-General-Hindi
+      run_gap_fill:
+        description: "Generate synthetic questions for under-represented units via GEMINI_API_KEY"
+        required: true
+        default: false
+        type: boolean
+      generate_offline_mocks:
+        description: "Number of pre-assembled offline mock papers per subject"
+        required: true
+        default: 3
+        type: number
+
+permissions:
+  contents: write
+
+jobs:
+  rag-pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Tesseract OCR (eng+hin) and Poppler
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-hin poppler-utils
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: rag_backend/requirements.txt
+
+      - name: Install Phase 2 dependencies (CPU-only PyTorch)
+        run: pip install -r rag_backend/requirements.txt
+
+      - name: Fetch PDFs into ephemeral /tmp/upmsp_pdfs
+        run: python -m content_pipeline.cli fetch-validate --subject "${{ inputs.subject }}"
+
+      - name: Run Stages 1-4 RAG & CSP Mock Pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          GAP_FLAG=""
+          if [ "${{ inputs.run_gap_fill }}" = "true" ]; then
+            GAP_FLAG="--run-gap-fill"
+          fi
+          python -m rag_backend.cli run-all \
+            --subject "${{ inputs.subject }}" \
+            $GAP_FLAG \
+            --generate-offline-mocks "${{ inputs.generate_offline_mocks }}"
+
+      - name: Run Phase 2 pytest suite
+        run: pytest rag_backend/tests -v
+
+      - name: Setup Node.js and verify mobile TypeScript
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Typecheck mobile app
+        working-directory: mobile
+        run: |
+          npm ci
+          npx tsc --noEmit
+
+      - name: Clean ephemeral PDFs
+        if: always()
+        run: rm -rf /tmp/upmsp_pdfs
+
+      - name: Auto-commit lightweight processed banks & offline mocks
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rag_backend/data/processed/ mobile/assets/mock_banks/
+          if ! git diff --cached --quiet; then
+            git commit -m "feat(rag): update processed banks & offline mocks (${{ inputs.subject }})"
+            git push
+          fi

@@ -1,0 +1,95 @@
+policy:
+  total_minutes: 195
+  reading_minutes: 15
+  writing_minutes: 180
+  negative_marking: 0.0
+  default_difficulty_ratios:
+    easy: 0.30
+    medium: 0.50
+    hard: 0.20
+  difficulty_tolerance: 0.15
+
+subjects:
+  151-Physics:
+    code: "151"
+    name: Physics
+    total_marks: 70
+    practical_marks: 30
+    sections:
+      - { code: A, title: "Multiple Choice Questions", question_type: mcq, count: 6, marks_each: 1, internal_or: false }
+      - { code: B, title: "Very Short Answer", question_type: very_short, count: 6, marks_each: 1, internal_or: false }
+      - { code: C, title: "Short Answer I", question_type: short_1, count: 4, marks_each: 2, internal_or: false }
+      - { code: D, title: "Short Answer II", question_type: short_2, count: 10, marks_each: 3, internal_or: false }
+      - { code: E, title: "Long Answer (Internal OR)", question_type: long, count: 4, marks_each: 5, internal_or: true }
+
+  152-Chemistry:
+    code: "152"
+    name: Chemistry
+    total_marks: 70
+    practical_marks: 30
+    sections:
+      - { code: A, title: "Multiple Choice Questions", question_type: mcq, count: 6, marks_each: 1, internal_or: false }
+      - { code: B, title: "Very Short Answer", question_type: very_short, count: 6, marks_each: 1, internal_or: false }
+      - { code: C, title: "Short Answer I", question_type: short_1, count: 4, marks_each: 2, internal_or: false }
+      - { code: D, title: "Short Answer II", question_type: short_2, count: 10, marks_each: 3, internal_or: false }
+      - { code: E, title: "Long Answer (Internal OR)", question_type: long, count: 4, marks_each: 5, internal_or: true }
+
+  153-Biology:
+    code: "153"
+    name: Biology
+    total_marks: 70
+    practical_marks: 30
+    sections:
+      - { code: A, title: "Multiple Choice Questions", question_type: mcq, count: 5, marks_each: 1, internal_or: false }
+      - { code: B, title: "Very Short Answer", question_type: very_short, count: 5, marks_each: 1, internal_or: false }
+      - { code: C, title: "Short Answer I", question_type: short_1, count: 5, marks_each: 2, internal_or: false }
+      - { code: D, title: "Short Answer II", question_type: short_2, count: 10, marks_each: 3, internal_or: false }
+      - { code: E, title: "Long Answer (Internal OR)", question_type: long, count: 4, marks_each: 5, internal_or: true }
+
+  131-Math:
+    code: "131"
+    name: Mathematics
+    total_marks: 100
+    practical_marks: 0
+    sections:
+      - { code: A, title: "Multiple Choice Questions", question_type: mcq, count: 5, marks_each: 1, internal_or: false }
+      - { code: B, title: "Very Short Answer", question_type: very_short, count: 5, marks_each: 1, internal_or: false }
+      - { code: C, title: "Short Answer I", question_type: short_1, count: 5, marks_each: 2, internal_or: false }
+      - { code: D, title: "Short Answer II", question_type: short_2, count: 8, marks_each: 5, internal_or: false }
+      - { code: E, title: "Long Answer (Internal OR)", question_type: long, count: 5, marks_each: 8, internal_or: true }
+
+  117-English:
+    code: "117"
+    name: English
+    total_marks: 100
+    practical_marks: 0
+    sections:
+      - { code: A, title: "Reading Comprehension", question_type: short_2, count: 5, marks_each: 3, internal_or: false }
+      - { code: B, title: "Writing Skills", question_type: long, count: 2, marks_each: 10, internal_or: true }
+      - { code: C, title: "Grammar & Translation", question_type: short_1, count: 10, marks_each: 2, internal_or: false }
+      - { code: D, title: "Translation Passage", question_type: short_2, count: 1, marks_each: 5, internal_or: false }
+      - { code: E, title: "Literature (Flamingo & Vistas)", question_type: long, count: 8, marks_each: 5, internal_or: true }
+
+  101-Hindi:
+    code: "101"
+    name: Hindi
+    total_marks: 100
+    practical_marks: 0
+    sections:
+      - { code: A, title: "Gadya & Padya Vikas (MCQ)", question_type: mcq, count: 10, marks_each: 1, internal_or: false }
+      - { code: B, title: "Gadyansh & Padyansh", question_type: short_2, count: 4, marks_each: 5, internal_or: true }
+      - { code: C, title: "Sahityik Parichay & Kahani", question_type: long, count: 4, marks_each: 5, internal_or: true }
+      - { code: D, title: "Sanskrit Digdarshika", question_type: short_2, count: 2, marks_each: 7, internal_or: false }
+      - { code: E, title: "Vyakaran & Nibandh", question_type: long, count: 4, marks_each: 9, internal_or: true }
+
+  102-General-Hindi:
+    code: "102"
+    name: General Hindi
+    total_marks: 100
+    practical_marks: 0
+    sections:
+      - { code: A, title: "Gadya & Padya Vikas (MCQ)", question_type: mcq, count: 10, marks_each: 1, internal_or: false }
+      - { code: B, title: "Gadyansh & Padyansh", question_type: short_2, count: 4, marks_each: 5, internal_or: true }
+      - { code: C, title: "Sahityik Parichay & Kahani", question_type: long, count: 4, marks_each: 5, internal_or: true }
+      - { code: D, title: "Sanskrit Digdarshika", question_type: short_2, count: 2, marks_each: 7, internal_or: false }
+      - { code: E, title: "Vyakaran & Nibandh", question_type: long, count: 4, marks_each: 9, internal_or: true }
