@@ -1,4 +1,4 @@
-"""Cloud CLI orchestrating Stages 1 -> 4 for the UPMSP Phase 2 RAG backend."""
+"""Cloud CLI orchestrating Stages 1 -> 4, SymPy verification, and dual PDF/JSON export."""
 
 from __future__ import annotations
 
@@ -21,13 +21,26 @@ from rag_backend.stage3_dedup_gapfill.deduplicator import cluster_duplicates, wr
 from rag_backend.stage3_dedup_gapfill.embedder import MultilingualEmbedder
 from rag_backend.stage3_dedup_gapfill.gap_filler import find_unit_gaps, generate_synthetic_questions
 from rag_backend.stage4_mock_engine.csp_solver import InsufficientPoolError, solve_mock_paper
-from rag_backend.stage4_mock_engine.exporter import export_subject_mocks
-from rag_backend.stage4_mock_engine.schemas import Question
+from rag_backend.stage4_mock_engine.exporter import export_subject_mocks, verification_scorecard
+from rag_backend.stage4_mock_engine.pdf_exporter import export_mock_pdf
+from rag_backend.stage4_mock_engine.schemas import MockPaper, Question
+from rag_backend.stage4_mock_engine.solution_generator import generate_and_verify_answer_key
+
+
+def _attach_answer_keys(paper: MockPaper) -> None:
+    for sec in paper.sections:
+        for q in sec.questions:
+            if q.answer_key is None:
+                q.answer_key = generate_and_verify_answer_key(q)
+        for slot in sec.or_slots:
+            if slot.primary.answer_key is None:
+                slot.primary.answer_key = generate_and_verify_answer_key(slot.primary)
+            if slot.alternative.answer_key is None:
+                slot.alternative.answer_key = generate_and_verify_answer_key(slot.alternative)
 
 
 def run_subject(subject_id: str, run_gap_fill: bool, offline_mocks: int) -> Dict[str, Any]:
-    reg = load_registry()
-    bps = load_blueprints()
+    reg, bps = load_registry(), load_blueprints()
     subj = reg.get_subject(subject_id)
     unit_titles = [u.title for u in subj.units]
     raw_dir = DEFAULT_TMP_PDF_DIR / subj.id
@@ -52,24 +65,25 @@ def run_subject(subject_id: str, run_gap_fill: bool, offline_mocks: int) -> Dict
     clusters: List[Dict[str, Any]] = []
     clustered = tagged
     if tagged:
-        vecs = MultilingualEmbedder().encode([q["text"] for q in tagged])
-        clustered, clusters = cluster_duplicates(tagged, vecs, threshold=0.85)
+        clustered, clusters = cluster_duplicates(tagged, MultilingualEmbedder().encode([q["text"] for q in tagged]))
     if run_gap_fill:
         for unit, needed in find_unit_gaps(clustered, unit_titles).items():
             clustered.extend(generate_synthetic_questions(subj.id, unit, needed))
     proc_dir = DEFAULT_PROCESSED_DIR / subj.id
     proc_dir.mkdir(parents=True, exist_ok=True)
-    (proc_dir / "question_bank.json").write_text(
-        json.dumps(clustered, indent=2, ensure_ascii=False), encoding="utf-8"
-    )
+    (proc_dir / "question_bank.json").write_text(json.dumps(clustered, indent=2, ensure_ascii=False), encoding="utf-8")
     write_high_probability_report(subj.id, clusters, proc_dir / "high_probability_2027.json")
     pool = [Question.model_validate(q) for q in clustered]
-    mocks = []
-    solved: List[str] = []
+    mocks, solved = [], []
     for _ in range(offline_mocks):
         try:
             paper = solve_mock_paper(subj.id, pool, bps, solved_question_ids=solved)
+            _attach_answer_keys(paper)
             mocks.append(paper)
+            try:
+                export_mock_pdf(paper)
+            except Exception:
+                pass
             for s in paper.sections:
                 solved.extend(q.id for q in s.questions)
                 for slot in s.or_slots:
@@ -77,7 +91,8 @@ def run_subject(subject_id: str, run_gap_fill: bool, offline_mocks: int) -> Dict
         except InsufficientPoolError:
             break
     export_subject_mocks(subj.id, mocks, rankings=clusters[:100])
-    return {"subject": subj.id, "ocr_pages": ocr_pages, "questions": len(clustered), "clusters": len(clusters), "mocks": len(mocks)}
+    sc = verification_scorecard(mocks)
+    return {"subject": subj.id, "ocr_pages": ocr_pages, "questions": len(clustered), "clusters": len(clusters), "mocks": len(mocks), **sc}
 
 
 def main(argv: List[str] | None = None) -> int:
@@ -91,9 +106,16 @@ def main(argv: List[str] | None = None) -> int:
     reg = load_registry()
     targets = reg.subjects if args.subject == "all" else [reg.get_subject(args.subject)]
     results = [run_subject(s.id, args.run_gap_fill, args.generate_offline_mocks) for s in targets]
-    lines = ["### Phase 2 RAG Pipeline Summary", "", "| Subject | OCR Pages | Questions | Clusters | Mocks |", "| --- | ---: | ---: | ---: | ---: |"]
+    lines = [
+        "### Phase 2 RAG & Verification Scorecard", "",
+        "| Subject | OCR Pages | Questions | Clusters | Mocks | Verified | Needs Review | N/A |",
+        "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
+    ]
     for row in results:
-        lines.append(f"| `{row['subject']}` | {row['ocr_pages']} | {row['questions']} | {row['clusters']} | {row['mocks']} |")
+        lines.append(
+            f"| `{row['subject']}` | {row['ocr_pages']} | {row['questions']} | {row['clusters']} | "
+            f"{row['mocks']} | {row['verified']} | {row['needs_review']} | {row['not_applicable']} |"
+        )
     summary = "\n".join(lines) + "\n"
     print(summary)
     if os.environ.get("GITHUB_STEP_SUMMARY"):

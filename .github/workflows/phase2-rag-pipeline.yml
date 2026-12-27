@@ -38,10 +38,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Install Tesseract OCR (eng+hin) and Poppler
+      - name: Install Tesseract OCR (eng+hin), Poppler, WeasyPrint deps & Noto Devanagari fonts
         run: |
           sudo apt-get update
-          sudo apt-get install -y tesseract-ocr tesseract-ocr-hin poppler-utils
+          sudo apt-get install -y \
+            tesseract-ocr tesseract-ocr-hin poppler-utils \
+            libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz0b libgdk-pixbuf-2.0-0 \
+            fonts-noto-core fonts-lohit-deva
 
       - name: Setup Python 3.12
         uses: actions/setup-python@v5
@@ -50,13 +53,13 @@ jobs:
           cache: pip
           cache-dependency-path: rag_backend/requirements.txt
 
-      - name: Install Phase 2 dependencies (CPU-only PyTorch)
+      - name: Install Phase 2 dependencies (CPU-only PyTorch, SymPy, WeasyPrint)
         run: pip install -r rag_backend/requirements.txt
 
       - name: Fetch PDFs into ephemeral /tmp/upmsp_pdfs
         run: python -m content_pipeline.cli fetch-validate --subject "${{ inputs.subject }}"
 
-      - name: Run Stages 1-4 RAG & CSP Mock Pipeline
+      - name: Run Stages 1-4 RAG, SymPy Verification & Dual PDF/JSON Export
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
@@ -68,6 +71,14 @@ jobs:
             --subject "${{ inputs.subject }}" \
             $GAP_FLAG \
             --generate-offline-mocks "${{ inputs.generate_offline_mocks }}"
+
+      - name: Upload printable PDF mock papers as artifact (never committed to Git)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mock-papers-pdfs
+          path: /tmp/mock_pdfs/*.pdf
+          if-no-files-found: ignore
 
       - name: Run Phase 2 pytest suite
         run: pytest rag_backend/tests -v
@@ -84,14 +95,14 @@ jobs:
 
       - name: Clean ephemeral PDFs
         if: always()
-        run: rm -rf /tmp/upmsp_pdfs
+        run: rm -rf /tmp/upmsp_pdfs /tmp/mock_pdfs
 
-      - name: Auto-commit lightweight processed banks & offline mocks
+      - name: Auto-commit lightweight processed banks & offline JSON mocks
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add rag_backend/data/processed/ mobile/assets/mock_banks/
           if ! git diff --cached --quiet; then
-            git commit -m "feat(rag): update processed banks & offline mocks (${{ inputs.subject }})"
+            git commit -m "feat(rag): update verified mocks & banks (${{ inputs.subject }})"
             git push
           fi

@@ -1,8 +1,8 @@
-"""Strict Pydantic v2 schemas for the UPMSP mock test engine and API."""
+"""Strict Pydantic v2 schemas for mock papers, answer keys, and verification."""
 
 from __future__ import annotations
 
-from typing import Dict, List, Optional
+from typing import Dict, List, Literal, Optional
 
 from pydantic import BaseModel, Field
 
@@ -10,6 +10,38 @@ from pydantic import BaseModel, Field
 class SourceRef(BaseModel):
     year: str = ""
     set_code: str = ""
+
+
+class SolutionStep(BaseModel):
+    step_number: int
+    explanation: str
+    formula_or_equation: str = ""
+    step_marks: float = 0.0
+
+
+class VerificationSpec(BaseModel):
+    variables: Dict[str, str] = Field(default_factory=dict)
+    expression: str = ""
+    claimed_numeric_value: Optional[float] = None
+    claimed_symbolic_expr: Optional[str] = None
+    unit: str = ""
+    expected_unit: str = ""
+
+
+class VerificationResult(BaseModel):
+    status: Literal["verified", "needs_review", "not_applicable"] = "not_applicable"
+    verifier_method: Literal["sympy", "none"] = "none"
+    expected_value: Optional[str] = None
+    computed_value: Optional[str] = None
+    notes: str = ""
+
+
+class AnswerKey(BaseModel):
+    steps: List[SolutionStep] = Field(default_factory=list)
+    final_answer: str = ""
+    is_numerical: bool = False
+    verification: VerificationResult = Field(default_factory=VerificationResult)
+    verification_spec: Optional[VerificationSpec] = None
 
 
 class Question(BaseModel):
@@ -27,6 +59,7 @@ class Question(BaseModel):
     confidence: float = 0.75
     options: List[str] = Field(default_factory=list)
     answer_index: Optional[int] = None
+    answer_key: Optional[AnswerKey] = None
 
 
 class QuestionCluster(BaseModel):

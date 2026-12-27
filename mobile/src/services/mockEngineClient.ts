@@ -1,7 +1,29 @@
 /**
  * Typed Expo client for the Phase 2 Cloud FastAPI mock engine.
- * Calls the cloud API when configured/online and falls back to offline mock packs.
+ * Keeps answer_key hidden during timed mocks; reveals steps & badges on review.
  */
+
+export interface SolutionStep {
+  step_number: number;
+  explanation: string;
+  formula_or_equation: string;
+  step_marks: number;
+}
+
+export interface VerificationResult {
+  status: 'verified' | 'needs_review' | 'not_applicable';
+  verifier_method: 'sympy' | 'none';
+  expected_value?: string | null;
+  computed_value?: string | null;
+  notes: string;
+}
+
+export interface AnswerKey {
+  steps: SolutionStep[];
+  final_answer: string;
+  is_numerical: boolean;
+  verification: VerificationResult;
+}
 
 export interface MockQuestion {
   id: string;
@@ -16,6 +38,7 @@ export interface MockQuestion {
   is_synthetic: boolean;
   options?: string[];
   answer_index?: number | null;
+  answer_key?: AnswerKey | null;
 }
 
 export interface OrSlot {
@@ -70,6 +93,14 @@ export function getOfflineMock(subjectId: string, index = 0): MockPaper | null {
   return list[index % list.length] ?? null;
 }
 
+export function getReviewAnswerKey(
+  question: MockQuestion,
+  isReviewMode: boolean
+): AnswerKey | null {
+  if (!isReviewMode || !question.answer_key) return null;
+  return question.answer_key;
+}
+
 export async function generateMockPaper(
   request: MockRequest,
   apiBaseUrl?: string
@@ -81,9 +112,7 @@ export async function generateMockPaper(
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(request),
       });
-      if (res.ok) {
-        return (await res.json()) as MockPaper;
-      }
+      if (res.ok) return (await res.json()) as MockPaper;
     } catch {
       // Offline fallback below
     }
