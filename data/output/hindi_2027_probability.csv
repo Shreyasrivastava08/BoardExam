@@ -1,0 +1,28 @@
+﻿id,subject,chapter,marks,question_type,bloom_level,difficulty,repeat_count,years_asked,set_codes,probability_score,probability_tier,is_synthetic,representative_en,representative_hi
+185,Hindi,Padyansh par Aadharit Prashn,5,Short,Understand,Medium,2,2025,SET01,86.33,High,False,,दिए गए पद्यांश पर आधारित प्रश्नों के उत्तर दीजिए और उसकी संदर्भ व्याख्या लिखिए
+187,Hindi,Kahani evam Khandkavya,5,Long,Understand,Medium,1,2025,SET01,72.33,High,False,,पंचलाइट कहानी का सारांश लिखिए अथवा 'बहादुर' कहानी के मुख्य पात्र का चरित्र-चित्रण लिखिए
+186,Hindi,Sahityik Parichay evam Kritiyan,4,Short,Remember,Easy,1,2025,SET01,70.13,High,False,,'वासुदेव शरण अग्रवाल' का जीवन परिचय देते हुए उनकी कृतियों का उल्लेख कीजिए
+184,Hindi,Hindi Padya Sahitya ka Vikas,1,MCQ,Remember,Easy,1,2025,SET01,61.87,Medium,False,,महादेवी वर्मा की रचना 'यामा' किस विधा की रचना है: (i) नाटक (ii) उपन्यास (iii) कविता संग्रह (iv) आत्मकथा
+183,Hindi,Hindi Gadya Sahitya ka Vikas,1,MCQ,Remember,Easy,1,2025,SET01,61.87,Medium,False,,'प्रसाद' उपन्यास के रचनाकार हैं: (i) जयशंकर प्रसाद (ii) मुंशी प्रेमचंद (iii) भगवतीचरण वर्मा (iv) यशपाल
+202,Hindi,Sanskrit Digdarshika,7,Long,Analyze,Hard,0,,,47.67,Medium,True,,निम्नलिखित में से किसी एक श्लोक का संदर्भ सहित हिन्दी में अनुवाद कीजिए: 'सुभाषितरत्नानि' पाठ से।
+201,Hindi,Sanskrit Digdarshika,7,Long,Understand,Medium,0,,,47.67,Medium,True,,संस्कृत दिग्दर्शिका के पाठ 'संस्कृतभाषायाः महत्त्वम्' का संदर्भ सहित हिन्दी में अनुवाद कीजिए।
+200,Hindi,Kahani evam Khandkavya,5,Long,Analyze,Hard,0,,,46.33,Medium,True,,श्रवण कुमार खंडकाव्य के आधार पर दशरथ का चरित्र-चित्रण कीजिए।
+199,Hindi,Kahani evam Khandkavya,5,Long,Understand,Medium,0,,,46.33,Medium,True,,'पंचलाइट' कहानी के उद्देश्य पर प्रकाश डालिए।
+198,Hindi,Sahityik Parichay evam Kritiyan,5,Long,Remember,Easy,0,,,46.33,Medium,True,,महादेवी वर्मा जी के संस्मरण और रेखाचित्र साहित्य पर प्रकाश डालते हुए उनकी किसी एक प्रसिद्ध काव्य कृति का नाम लिखिए।
+197,Hindi,Sahityik Parichay evam Kritiyan,5,Long,Understand,Medium,0,,,46.33,Medium,True,,वाग्योग और संस्कृति के संदर्भ में आचार्य हजारीप्रसाद द्विवेदी जी का साहित्यिक परिचय देते हुए उनकी प्रमुख कृतियों का उल्लेख कीजिए।
+195,Hindi,Padyansh par Aadharit Prashn,5,Long,Understand,Medium,0,,,46.33,Medium,True,,"दिए गए पद्यांश के आधार पर रेखांकित अंश की व्याख्या कीजिए और पूछे गए प्रश्न का उत्तर दीजिए: 'दुर्बलता का ही चिन्ह विशेष शपथ है, पर अब तो अबला जन के लिए कौन पथ है?'"
+194,Hindi,Gadyansh par Aadharit Prashn,5,Long,Analyze,Hard,0,,,46.33,Medium,True,,गद्यांश के अनुसार राष्ट्र के निर्माण में जन का क्या योगदान है और संस्कृति का क्या महत्व है? विश्लेषण कीजिए।
+193,Hindi,Gadyansh par Aadharit Prashn,5,Long,Understand,Medium,0,,,46.33,Medium,True,,दिए गए गद्यांश के रेखांकित अंश की व्याख्या कीजिए और पृथ्वी के सच्चे रूप को स्पष्ट कीजिए।
+209,Hindi,Nibandh Lekhan,9,Long,Apply,Easy,0,,,46.0,Medium,True,,'विद्यार्थी जीवन और अनुशासन' विषय पर रूपरेखा सहित एक निबंध लिखिए।
+208,Hindi,Nibandh Lekhan,9,Long,Analyze,Hard,0,,,46.0,Medium,True,,वर्तमान समय में 'भारतीय संस्कृति और वैश्वीकरण' विषय पर एक विस्तृत निबंध लिखिए।
+207,Hindi,Nibandh Lekhan,9,Long,Create,Medium,0,,,46.0,Medium,True,,निम्नलिखित में से किसी एक विषय पर अपनी भाषा शैली में निबंध लिखिए: 'पर्यावरण संरक्षण और हमारी जिम्मेदारी'
+206,Hindi,Vyakaran evam Anuvad,2,Short,Analyze,Hard,0,,,45.4,Medium,True,,निम्नलिखित वाक्यों में से किन्हीं दो वाक्यों को शुद्ध करके लिखिए: (क) कृपा करके मेरे घर आने की कृपा करें। (x) यह पुस्तक हमारी है। (ग) सूर्य पूर्व में निकलता है। (घ) अनेकों छात्र उपस्थित थे।
+204,Hindi,Vyakaran evam Anuvad,2,Short,Apply,Medium,0,,,45.4,Medium,True,,निम्नलिखित मुहावरों और लोकोक्तियों में से किसी एक का अर्थ लिखकर वाक्य में प्रयोग कीजिए: (क) अगाध जल मछली गगरी छलकत जाए (ख) सावन हरे न भादों सूखे
+190,Hindi,Hindi Padya Sahitya ka Vikas,5,Long,Understand,Medium,0,,,44.67,Medium,True,,रीतिकाल की प्रमुख विशेषताओं का उल्लेख कीजिए।
+188,Hindi,Hindi Gadya Sahitya ka Vikas,5,Long,Understand,Medium,0,,,44.67,Medium,True,,हिंदी गद्य के विकास में भारतेंदु युग के योगदान का संक्षिप्त परिचय दीजिए।
+205,Hindi,Vyakaran evam Anuvad,1,MCQ,Remember,Easy,0,,,43.2,Medium,True,,निम्नलिखित शब्दों के संधि-विच्छेद के सही विकल्प का चयन कीजिए: 'स्वागतम्' का सही संधि-विच्छेद है:
+203,Hindi,Sanskrit Digdarshika,2,Very Short,Remember,Easy,0,,,41.07,Medium,True,,निम्नलिखित में से किसी एक प्रश्न का उत्तर संस्कृत में दीजिए: 'कस्य तेजसः प्रभावेण सर्वे जनाः सुखिनः अभवन्?'
+196,Hindi,Padyansh par Aadharit Prashn,2,Short,Analyze,Hard,0,,,39.73,Low,True,,पद्यांश में प्रयुक्त 'मेघ गर्जन' और 'चंचला' शब्दों का काव्य सौंदर्य की दृष्टि से आशय स्पष्ट कीजिए।
+192,Hindi,Gadyansh par Aadharit Prashn,2,Very Short,Remember,Easy,0,,,39.73,Low,True,,द दिए गए गद्यांश के आधार पर लेखक का नाम और पाठ का शीर्षक लिखिए: राष्ट्र का स्वरूप पाठ के लेखक कौन हैं?
+191,Hindi,Hindi Padya Sahitya ka Vikas,2,Very Short,Remember,Easy,0,,,38.07,Low,True,,छायावाद युग के किन्हीं दो प्रमुख कवियों और उनकी रचनाओं के नाम लिखिए।
+189,Hindi,Hindi Gadya Sahitya ka Vikas,2,Very Short,Remember,Easy,0,,,38.07,Low,True,,शुक्ल युग (छायावादोत्तर युग) के प्रमुख गद्यकारों के नाम लिखिए।

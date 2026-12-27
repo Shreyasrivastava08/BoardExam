@@ -1,0 +1,504 @@
+{
+  "metadata": {
+    "slug": "english",
+    "code": "117",
+    "subject": "English",
+    "display_name": "Class 12 English",
+    "target_year": 2027,
+    "max_marks": 100,
+    "duration": "3 hours 15 minutes",
+    "language_mode": "en",
+    "generated_at": "2026-12-27T11:51:20.605573+00:00",
+    "total_papers_analyzed": 1
+  },
+  "chapters": [
+    {
+      "name": "Reading Comprehension",
+      "weightage": 15,
+      "high_prob_count": 2
+    },
+    {
+      "name": "Writing Skills",
+      "weightage": 20,
+      "high_prob_count": 1
+    },
+    {
+      "name": "Grammar",
+      "weightage": 25,
+      "high_prob_count": 1
+    },
+    {
+      "name": "Literature - Flamingo (Prose and Poetry)",
+      "weightage": 25,
+      "high_prob_count": 2
+    },
+    {
+      "name": "Literature - Vistas (Supplementary)",
+      "weightage": 15,
+      "high_prob_count": 0
+    }
+  ],
+  "questions": [
+    {
+      "id": 173,
+      "chapter": "Literature - Flamingo (Prose and Poetry)",
+      "marks": 8,
+      "question_type": "Long",
+      "bloom_level": "Evaluate",
+      "difficulty": "Hard",
+      "probability_score": 92.0,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Write the central idea of the poem 'Keeping Quiet' by Pablo Neruda.",
+      "text_hi": "",
+      "is_synthetic": false
+    },
+    {
+      "id": 170,
+      "chapter": "Writing Skills",
+      "marks": 10,
+      "question_type": "Long",
+      "bloom_level": "Create",
+      "difficulty": "Hard",
+      "probability_score": 90.2,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Write an article in 100-150 words on 'Digital Education in Rural India'.",
+      "text_hi": "",
+      "is_synthetic": false
+    },
+    {
+      "id": 172,
+      "chapter": "Literature - Flamingo (Prose and Poetry)",
+      "marks": 4,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 89.8,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Why did Franz feel sorry for not learning his French lessons in 'The Last Lesson'?",
+      "text_hi": "",
+      "is_synthetic": false
+    },
+    {
+      "id": 171,
+      "chapter": "Grammar",
+      "marks": 2,
+      "question_type": "Very Short",
+      "bloom_level": "Apply",
+      "difficulty": "Medium",
+      "probability_score": 85.4,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Change into indirect speech: He said to me, 'Are you preparing for the board exam?'",
+      "text_hi": "",
+      "is_synthetic": false
+    },
+    {
+      "id": 169,
+      "chapter": "Reading Comprehension",
+      "marks": 3,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Easy",
+      "probability_score": 84.0,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Explain the meaning of the phrase 'a blessing in disguise' as used in the passage.",
+      "text_hi": "",
+      "is_synthetic": false
+    },
+    {
+      "id": 168,
+      "chapter": "Reading Comprehension",
+      "marks": 3,
+      "question_type": "Short",
+      "bloom_level": "Analyze",
+      "difficulty": "Medium",
+      "probability_score": 84.0,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Read the unseen passage and answer: What is the central theme of the author's argument?",
+      "text_hi": "",
+      "is_synthetic": false
+    },
+    {
+      "id": 176,
+      "chapter": "Writing Skills",
+      "marks": 5,
+      "question_type": "Short",
+      "bloom_level": "Apply",
+      "difficulty": "Medium",
+      "probability_score": 50.2,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "You are Ankit/Ankita, the Cultural Secretary of your school. Draft a formal invitation for the Annual Sports Day to be held next week, inviting parents and local dignitaries.",
+      "text_hi": "",
+      "is_synthetic": true
+    },
+    {
+      "id": 175,
+      "chapter": "Writing Skills",
+      "marks": 10,
+      "question_type": "Long",
+      "bloom_level": "Evaluate",
+      "difficulty": "Medium",
+      "probability_score": 50.2,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Write an article on the topic 'Impact of Social Media on Youth' in about 150-200 words, based on your own ideas and experiences.",
+      "text_hi": "",
+      "is_synthetic": true
+    },
+    {
+      "id": 179,
+      "chapter": "Literature - Flamingo (Prose and Poetry)",
+      "marks": 4,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 49.8,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "What does the poetess Kamala Das mean by 'an old familiar ache, my childhood's fear'? Explain with reference to the poem 'My Mother at Sixty-six'.",
+      "text_hi": "",
+      "is_synthetic": true
+    },
+    {
+      "id": 181,
+      "chapter": "Literature - Vistas (Supplementary)",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Evaluate",
+      "difficulty": "Hard",
+      "probability_score": 48.4,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "What inference can be drawn about life and death from the story 'The Enemy'? Discuss in the context of Dr. Sadao's dilemma.",
+      "text_hi": "",
+      "is_synthetic": true
+    },
+    {
+      "id": 180,
+      "chapter": "Literature - Vistas (Supplementary)",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Analyze",
+      "difficulty": "Medium",
+      "probability_score": 48.4,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "How does the story 'The Tiger King' serve as a satire on the conceit of those in power?",
+      "text_hi": "",
+      "is_synthetic": true
+    },
+    {
+      "id": 174,
+      "chapter": "Reading Comprehension",
+      "marks": 5,
+      "question_type": "Short",
+      "bloom_level": "Analyze",
+      "difficulty": "Medium",
+      "probability_score": 48.4,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Read the following passage carefully and answer the questions that follow: What does the author mean by the phrase 'silent revolution' in the context of modern education?",
+      "text_hi": "",
+      "is_synthetic": true
+    },
+    {
+      "id": 178,
+      "chapter": "Grammar",
+      "marks": 2,
+      "question_type": "MCQ",
+      "bloom_level": "Understand",
+      "difficulty": "Easy",
+      "probability_score": 45.4,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Choose the correct indirect speech for the given sentence: He said to me, 'Where are you going?'",
+      "text_hi": "",
+      "is_synthetic": true
+    },
+    {
+      "id": 177,
+      "chapter": "Grammar",
+      "marks": 2,
+      "question_type": "Short",
+      "bloom_level": "Apply",
+      "difficulty": "Medium",
+      "probability_score": 45.4,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Combine the following pair of sentences into a simple sentence: 'The sun rose. The fog disappeared.'",
+      "text_hi": "",
+      "is_synthetic": true
+    },
+    {
+      "id": 182,
+      "chapter": "Literature - Vistas (Supplementary)",
+      "marks": 3,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Easy",
+      "probability_score": 44.0,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "What did the Third Level at Grand Central Station refer to, and how was it an escape for Charley?",
+      "text_hi": "",
+      "is_synthetic": true
+    }
+  ],
+  "mock_paper_2027": {
+    "duration": "3 hours 15 minutes",
+    "total_marks": 100,
+    "sections": [
+      {
+        "code": "A",
+        "title": "Reading Comprehension",
+        "total_marks": 15,
+        "questions": [
+          {
+            "question_no": "A.1",
+            "marks": 3,
+            "cluster_id": 173,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "A.2",
+            "marks": 3,
+            "cluster_id": 170,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "A.3",
+            "marks": 3,
+            "cluster_id": 172,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "A.4",
+            "marks": 3,
+            "cluster_id": 171,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "A.5",
+            "marks": 3,
+            "cluster_id": 169,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          }
+        ]
+      },
+      {
+        "code": "B",
+        "title": "Writing (Article & Letter)",
+        "total_marks": 20,
+        "questions": [
+          {
+            "question_no": "B.1",
+            "marks": 10,
+            "cluster_id": 168,
+            "or_cluster_id": 175,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "B.2",
+            "marks": 10,
+            "cluster_id": 176,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          }
+        ]
+      },
+      {
+        "code": "C",
+        "title": "Grammar & Translation",
+        "total_marks": 20,
+        "questions": [
+          {
+            "question_no": "C.1",
+            "marks": 2,
+            "cluster_id": 179,
+            "or_cluster_id": null,
+            "status": "relaxed:partial"
+          },
+          {
+            "question_no": "C.2",
+            "marks": 2,
+            "cluster_id": 181,
+            "or_cluster_id": null,
+            "status": "relaxed:partial"
+          },
+          {
+            "question_no": "C.3",
+            "marks": 2,
+            "cluster_id": 180,
+            "or_cluster_id": null,
+            "status": "relaxed:partial"
+          },
+          {
+            "question_no": "C.4",
+            "marks": 2,
+            "cluster_id": 174,
+            "or_cluster_id": null,
+            "status": "relaxed:partial"
+          },
+          {
+            "question_no": "C.5",
+            "marks": 2,
+            "cluster_id": 178,
+            "or_cluster_id": null,
+            "status": "relaxed:partial"
+          },
+          {
+            "question_no": "C.6",
+            "marks": 2,
+            "cluster_id": 177,
+            "or_cluster_id": null,
+            "status": "relaxed:partial"
+          },
+          {
+            "question_no": "C.7",
+            "marks": 2,
+            "cluster_id": 182,
+            "or_cluster_id": null,
+            "status": "relaxed:partial"
+          },
+          {
+            "question_no": "C.8",
+            "marks": 2,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "C.9",
+            "marks": 2,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "C.10",
+            "marks": 2,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          }
+        ]
+      },
+      {
+        "code": "D",
+        "title": "Literature Short Answer",
+        "total_marks": 20,
+        "questions": [
+          {
+            "question_no": "D.1",
+            "marks": 4,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.2",
+            "marks": 4,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.3",
+            "marks": 4,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.4",
+            "marks": 4,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.5",
+            "marks": 4,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          }
+        ]
+      },
+      {
+        "code": "E",
+        "title": "Literature Long Answer / Central Idea",
+        "total_marks": 24,
+        "questions": [
+          {
+            "question_no": "E.1",
+            "marks": 8,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "E.2",
+            "marks": 8,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "E.3",
+            "marks": 8,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      "Section A: 5/5 filled (relaxed:any_available).",
+      "Section B: 2/2 filled (relaxed:any_available).",
+      "Section B: OR choice unfilled for cluster #176.",
+      "Section C: 7/10 filled (relaxed:partial).",
+      "Section D: 0/5 filled (relaxed:partial).",
+      "Section E: 0/3 filled (relaxed:partial)."
+    ]
+  }
+}

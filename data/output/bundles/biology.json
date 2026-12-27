@@ -1,0 +1,538 @@
+{
+  "metadata": {
+    "slug": "biology",
+    "code": "153",
+    "subject": "Biology",
+    "display_name": "Class 12 Biology",
+    "target_year": 2027,
+    "max_marks": 70,
+    "duration": "3 hours 15 minutes",
+    "language_mode": "bilingual",
+    "generated_at": "2026-12-27T11:49:00.631853+00:00",
+    "total_papers_analyzed": 1
+  },
+  "chapters": [
+    {
+      "name": "Reproduction",
+      "weightage": 14,
+      "high_prob_count": 2
+    },
+    {
+      "name": "Genetics and Evolution",
+      "weightage": 18,
+      "high_prob_count": 2
+    },
+    {
+      "name": "Biology and Human Welfare",
+      "weightage": 14,
+      "high_prob_count": 1
+    },
+    {
+      "name": "Biotechnology and Its Applications",
+      "weightage": 10,
+      "high_prob_count": 1
+    },
+    {
+      "name": "Ecology and Environment",
+      "weightage": 14,
+      "high_prob_count": 0
+    }
+  ],
+  "questions": [
+    {
+      "id": 140,
+      "chapter": "Genetics and Evolution",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Remember",
+      "difficulty": "Medium",
+      "probability_score": 92.0,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Describe Watson and Crick's double helix model of DNA.",
+      "text_hi": "वाटसन तथा क्रिक के DNA द्वि-कुण्डलित मॉडल का वर्णन कीजिए।",
+      "is_synthetic": false
+    },
+    {
+      "id": 139,
+      "chapter": "Reproduction",
+      "marks": 3,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 85.6,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Explain the structure of a mature embryo sac in flowering plants.",
+      "text_hi": "पुष्पी पादपों में एक परिपक्व भ्रूणकोष की संरचना का वर्णन कीजिए।",
+      "is_synthetic": false
+    },
+    {
+      "id": 138,
+      "chapter": "Biology and Human Welfare",
+      "marks": 2,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 83.4,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Differentiate between innate immunity and acquired immunity.",
+      "text_hi": "जन्मजात प्रतिरक्षा तथा उपार्जित प्रतिरक्षा में अंतर स्पष्ट कीजिए।",
+      "is_synthetic": false
+    },
+    {
+      "id": 137,
+      "chapter": "Genetics and Evolution",
+      "marks": 1,
+      "question_type": "Very Short",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 83.2,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Define codominance with one suitable example.",
+      "text_hi": "सह-प्रभाविता को एक उपयुक्त उदाहरण सहित परिभाषित कीजिए।",
+      "is_synthetic": false
+    },
+    {
+      "id": 135,
+      "chapter": "Reproduction",
+      "marks": 1,
+      "question_type": "MCQ",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 81.2,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Double fertilization occurs in: (i) Algae (ii) Bryophytes (iii) Angiosperms (iv) Gymnosperms",
+      "text_hi": "द्वि-निषेचन किसमें पाया जाता है: (i) शैवाल (ii) ब्रायोफाइट्स (iii) आवृतबीजी (iv) अनावृतबीजी",
+      "is_synthetic": false
+    },
+    {
+      "id": 136,
+      "chapter": "Biotechnology and Its Applications",
+      "marks": 1,
+      "question_type": "MCQ",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 79.2,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Which enzyme joins DNA fragments? (i) Helicase (ii) Ligase (iii) Polymerase (iv) Lipase",
+      "text_hi": "कौन-सा एन्जाइम DNA खंडों को आपस में जोड़ता है? (i) हेलिकैस (ii) लाइगेस (iii) पॉलिमरेज़ (iv) लाइपेज़",
+      "is_synthetic": false
+    },
+    {
+      "id": 142,
+      "chapter": "Genetics and Evolution",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 52.0,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Explain the mechanism of sex determination in honeybees with the help of a suitable cross.",
+      "text_hi": "मधुमक्खियों में लिंग निर्धारण की क्रियाविधि को एक उपयुक्त संकरण की सहायता से समझाइए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 148,
+      "chapter": "Ecology and Environment",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Analyze",
+      "difficulty": "Medium",
+      "probability_score": 50.0,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "What is meant by Global Warming? Mention two major greenhouse gases and discuss the major causes and consequences of global warming.",
+      "text_hi": "वैश्विक तापन (ग्लोबल वार्मिंग) से क्या तात्पर्य है? दो प्रमुख ग्रीनहाउस गैसों का उल्लेख कीजिए तथा वैश्विक तापन के प्रमुख कारणों और परिणामों की चर्चा कीजिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 147,
+      "chapter": "Ecology and Environment",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 50.0,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Define ecological succession and explain the difference between primary and secondary succession with suitable examples.",
+      "text_hi": "पारिस्थितिक अनुक्रमण को परिभाषित कीजिए और उपयुक्त उदाहरणों के साथ प्राथमिक और द्वितीयक अनुक्रमण के बीच अंतर स्पष्ट कीजिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 143,
+      "chapter": "Biology and Human Welfare",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 50.0,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Explain the life cycle of the malarial parasite Plasmodium in the human body and the mosquito host.",
+      "text_hi": "मानव शरीर और मच्छर के परपोषी में मलेरिया परजीवी प्लाज्डियम के जीवन चक्र को समझाइए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 141,
+      "chapter": "Reproduction",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 50.0,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Describe the process of double fertilization in angiosperm plants with a suitable diagram.",
+      "text_hi": "आवृतबीजी पौधों में दोहरा निषेचन (डबल फर्टिलाइजेशन) की प्रक्रिया का सचित्र वर्णन कीजिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 146,
+      "chapter": "Biotechnology and Its Applications",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Analyze",
+      "difficulty": "Hard",
+      "probability_score": 48.0,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "What are transgenic animals? Give two examples and explain their importance in human health.",
+      "text_hi": "पारजीवी जंतु क्या हैं? दो उदाहरण दीजिए और मानव स्वास्थ्य में उनके महत्व को समझाइए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 149,
+      "chapter": "Ecology and Environment",
+      "marks": 3,
+      "question_type": "Short",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 45.6,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Explain the term 'Biodiversity Hotspots'. Name any two biodiversity hotspots found in India.",
+      "text_hi": "जैविक विविधता तप्त स्थल ('बायोडायवर्सिटी हॉटस्पॉट') पद को समझाइए। भारत में पाए जाने वाले किन्हीं दो जैव विविधता तप्त स्थलों के नाम लिखिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 144,
+      "chapter": "Biology and Human Welfare",
+      "marks": 3,
+      "question_type": "Short",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 45.6,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "What are Interferons? Explain their role in providing innate immunity.",
+      "text_hi": "इंटरफेरॉन क्या हैं? जन्मजात प्रतिरक्षा प्रदान करने में उनकी भूमिका की व्याख्या कीजिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 145,
+      "chapter": "Biotechnology and Its Applications",
+      "marks": 3,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 43.6,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Explain the role of Bacillus thuringiensis in producing insect-resistant cotton plants.",
+      "text_hi": "कीट-प्रतिरोधी कपास पौधों के उत्पादन में बैसिलस थुरिंजिएन्सेस की भूमिका की व्याख्या कीजिए।",
+      "is_synthetic": true
+    }
+  ],
+  "mock_paper_2027": {
+    "duration": "3 hours 15 minutes",
+    "total_marks": 70,
+    "sections": [
+      {
+        "code": "A",
+        "title": "Multiple Choice Questions (MCQ)",
+        "total_marks": 6,
+        "questions": [
+          {
+            "question_no": "A.1",
+            "marks": 1,
+            "cluster_id": 140,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "A.2",
+            "marks": 1,
+            "cluster_id": 139,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "A.3",
+            "marks": 1,
+            "cluster_id": 138,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "A.4",
+            "marks": 1,
+            "cluster_id": 137,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "A.5",
+            "marks": 1,
+            "cluster_id": 135,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "A.6",
+            "marks": 1,
+            "cluster_id": 136,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          }
+        ]
+      },
+      {
+        "code": "B",
+        "title": "Very Short Answer Questions",
+        "total_marks": 6,
+        "questions": [
+          {
+            "question_no": "B.1",
+            "marks": 1,
+            "cluster_id": 142,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "B.2",
+            "marks": 1,
+            "cluster_id": 148,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "B.3",
+            "marks": 1,
+            "cluster_id": 147,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "B.4",
+            "marks": 1,
+            "cluster_id": 143,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "B.5",
+            "marks": 1,
+            "cluster_id": 141,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "B.6",
+            "marks": 1,
+            "cluster_id": 146,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          }
+        ]
+      },
+      {
+        "code": "C",
+        "title": "Short Answer Questions (Type I)",
+        "total_marks": 8,
+        "questions": [
+          {
+            "question_no": "C.1",
+            "marks": 2,
+            "cluster_id": 149,
+            "or_cluster_id": null,
+            "status": "relaxed:partial"
+          },
+          {
+            "question_no": "C.2",
+            "marks": 2,
+            "cluster_id": 144,
+            "or_cluster_id": null,
+            "status": "relaxed:partial"
+          },
+          {
+            "question_no": "C.3",
+            "marks": 2,
+            "cluster_id": 145,
+            "or_cluster_id": null,
+            "status": "relaxed:partial"
+          },
+          {
+            "question_no": "C.4",
+            "marks": 2,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          }
+        ]
+      },
+      {
+        "code": "D",
+        "title": "Short Answer / Numerical Questions (Type II)",
+        "total_marks": 30,
+        "questions": [
+          {
+            "question_no": "D.1",
+            "marks": 3,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.2",
+            "marks": 3,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.3",
+            "marks": 3,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.4",
+            "marks": 3,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.5",
+            "marks": 3,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.6",
+            "marks": 3,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.7",
+            "marks": 3,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.8",
+            "marks": 3,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.9",
+            "marks": 3,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.10",
+            "marks": 3,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          }
+        ]
+      },
+      {
+        "code": "E",
+        "title": "Long Answer Questions (with internal OR)",
+        "total_marks": 20,
+        "questions": [
+          {
+            "question_no": "E.1",
+            "marks": 5,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "E.2",
+            "marks": 5,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "E.3",
+            "marks": 5,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "E.4",
+            "marks": 5,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      "Section A: 6/6 filled (relaxed:any_available).",
+      "Section B: 6/6 filled (relaxed:any_available).",
+      "Section C: 3/4 filled (relaxed:partial).",
+      "Section D: 0/10 filled (relaxed:partial).",
+      "Section E: 0/4 filled (relaxed:partial)."
+    ]
+  }
+}

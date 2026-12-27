@@ -1,0 +1,124 @@
+{
+  "files": {
+    "https://upmsp.edu.in/Downloads/ModelPaper/class12/151-Physics.pdf": {
+      "local_path": "D:\\shr\\BoardExam\\data\\syllabus\\151_2025_SET01.pdf",
+      "source": "UPMSP_ModelPaper",
+      "subject": "physics",
+      "verified": true,
+      "note": "ok",
+      "fetched_at": "2026-12-27T10:48:48.914757+00:00"
+    },
+    "local://mock/151_2025_346FS.pdf": {
+      "local_path": "D:\\shr\\BoardExam\\data\\raw_pdfs\\physics\\151_2025_346FS.pdf",
+      "source": "Tier3_Mock",
+      "subject": "physics",
+      "verified": true,
+      "note": "ok",
+      "fetched_at": "2026-12-27T10:49:00.757453+00:00"
+    },
+    "https://www.upmsp.edu.in/Downloads/Syllabus/Class12/151-Physics-Class-12.pdf": {
+      "local_path": "D:\\shr\\BoardExam\\data\\syllabus\\151-Physics-Class-12.pdf",
+      "source": "UPMSP_Syllabus_PDF",
+      "subject": "physics",
+      "verified": true,
+      "note": "ok",
+      "fetched_at": "2026-12-27T10:53:52.345995+00:00"
+    },
+    "https://static.zollege.in/public/image/up_board_class_12_physics_2026_set_346_dx_zollege_questions_a82537be635fcac9c6c128c05a7a5ffd.pdf": {
+      "local_path": "D:\\shr\\BoardExam\\data\\raw_pdfs\\physics\\151_2026_SET01.pdf",
+      "source": "Zollege",
+      "subject": "physics",
+      "verified": true,
+      "note": "ok",
+      "fetched_at": "2026-12-27T10:54:18.318789+00:00"
+    },
+    "https://static.zollege.in/public/image/up_board_class_12_physics_2026_set_346_dx_zollege_solutions_6538cac371e55523f486dd3be45d73b6.pdf": {
+      "local_path": "D:\\shr\\BoardExam\\data\\raw_pdfs\\physics\\151_2026_SET02.pdf",
+      "source": "Zollege",
+      "subject": "physics",
+      "verified": true,
+      "note": "ok",
+      "fetched_at": "2026-12-27T10:54:20.302619+00:00"
+    },
+    "https://upmsp.edu.in/Downloads/ModelPaper/class12/152-Chemistry.pdf": {
+      "local_path": "D:\\shr\\BoardExam\\data\\syllabus\\152_2025_SET01.pdf",
+      "source": "UPMSP_ModelPaper",
+      "subject": "chemistry",
+      "verified": true,
+      "note": "ok",
+      "fetched_at": "2026-12-27T11:36:30.014218+00:00"
+    },
+    "local://mock/152_2025_SET01.pdf": {
+      "local_path": "D:\\shr\\BoardExam\\data\\raw_pdfs\\chemistry\\152_2025_SET01.pdf",
+      "source": "Tier3_Mock",
+      "subject": "chemistry",
+      "verified": true,
+      "note": "ok",
+      "fetched_at": "2026-12-27T11:40:36.527041+00:00"
+    },
+    "https://upmsp.edu.in/Downloads/ModelPaper/class12/153-Biology.pdf": {
+      "local_path": "D:\\shr\\BoardExam\\data\\syllabus\\153_2025_SET01.pdf",
+      "source": "UPMSP_ModelPaper",
+      "subject": "biology",
+      "verified": true,
+      "note": "ok",
+      "fetched_at": "2026-12-27T11:48:05.003357+00:00"
+    },
+    "local://mock/153_2025_SET01.pdf": {
+      "local_path": "D:\\shr\\BoardExam\\data\\raw_pdfs\\biology\\153_2025_SET01.pdf",
+      "source": "Tier3_Mock",
+      "subject": "biology",
+      "verified": true,
+      "note": "ok",
+      "fetched_at": "2026-12-27T11:48:08.665994+00:00"
+    },
+    "https://upmsp.edu.in/Downloads/ModelPaper/class12/131-Math.pdf": {
+      "local_path": "D:\\shr\\BoardExam\\data\\syllabus\\131_2025_SET01.pdf",
+      "source": "UPMSP_ModelPaper",
+      "subject": "maths",
+      "verified": true,
+      "note": "ok",
+      "fetched_at": "2026-12-27T11:49:07.035169+00:00"
+    },
+    "local://mock/131_2025_SET01.pdf": {
+      "local_path": "D:\\shr\\BoardExam\\data\\raw_pdfs\\maths\\131_2025_SET01.pdf",
+      "source": "Tier3_Mock",
+      "subject": "maths",
+      "verified": true,
+      "note": "ok",
+      "fetched_at": "2026-12-27T11:49:10.569741+00:00"
+    },
+    "https://upmsp.edu.in/Downloads/ModelPaper/class12/117-English.pdf": {
+      "local_path": "D:\\shr\\BoardExam\\data\\syllabus\\117_2025_SET01.pdf",
+      "source": "UPMSP_ModelPaper",
+      "subject": "english",
+      "verified": true,
+      "note": "ok",
+      "fetched_at": "2026-12-27T11:50:20.039762+00:00"
+    },
+    "local://mock/117_2025_SET01.pdf": {
+      "local_path": "D:\\shr\\BoardExam\\data\\raw_pdfs\\english\\117_2025_SET01.pdf",
+      "source": "Tier3_Mock",
+      "subject": "english",
+      "verified": true,
+      "note": "ok",
+      "fetched_at": "2026-12-27T11:50:23.698652+00:00"
+    },
+    "https://upmsp.edu.in/Downloads/ModelPaper/class12/101-Hindi.pdf": {
+      "local_path": "D:\\shr\\BoardExam\\data\\syllabus\\101_2025_SET01.pdf",
+      "source": "UPMSP_ModelPaper",
+      "subject": "hindi",
+      "verified": true,
+      "note": "ok",
+      "fetched_at": "2026-12-27T11:51:25.770797+00:00"
+    },
+    "local://mock/101_2025_SET01.pdf": {
+      "local_path": "D:\\shr\\BoardExam\\data\\raw_pdfs\\hindi\\101_2025_SET01.pdf",
+      "source": "Tier3_Mock",
+      "subject": "hindi",
+      "verified": true,
+      "note": "ok",
+      "fetched_at": "2026-12-27T11:51:29.986483+00:00"
+    }
+  }
+}

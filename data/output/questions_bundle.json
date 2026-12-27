@@ -1,0 +1,944 @@
+{
+  "metadata": {
+    "subject": "Physics",
+    "target_year": 2027,
+    "generated_at": "2026-12-27T11:13:10.798314+00:00",
+    "total_papers_analyzed": 3
+  },
+  "chapters": [
+    {
+      "name": "Electrostatics",
+      "weightage": 8,
+      "high_prob_count": 7
+    },
+    {
+      "name": "Current Electricity",
+      "weightage": 7,
+      "high_prob_count": 4
+    },
+    {
+      "name": "Magnetic Effects of Current and Magnetism",
+      "weightage": 8,
+      "high_prob_count": 3
+    },
+    {
+      "name": "Electromagnetic Induction and Alternating Currents",
+      "weightage": 8,
+      "high_prob_count": 4
+    },
+    {
+      "name": "Electromagnetic Waves",
+      "weightage": 4,
+      "high_prob_count": 2
+    },
+    {
+      "name": "Optics",
+      "weightage": 13,
+      "high_prob_count": 5
+    },
+    {
+      "name": "Dual Nature of Matter and Radiation",
+      "weightage": 6,
+      "high_prob_count": 3
+    },
+    {
+      "name": "Atoms and Nuclei",
+      "weightage": 8,
+      "high_prob_count": 5
+    },
+    {
+      "name": "Electronic Devices",
+      "weightage": 8,
+      "high_prob_count": 3
+    }
+  ],
+  "questions": [
+    {
+      "id": 6,
+      "chapter": "Electronic Devices",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Understand",
+      "difficulty": "Hard",
+      "probability_score": 88.54,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Explain the working of a p-n junction diode as a full-wave rectifier.",
+      "text_hi": "पूर्ण-तरंग दिष्टकारी के रूप में p-n संधि डायोड की कार्यप्रणाली समझाइए।",
+      "is_synthetic": false
+    },
+    {
+      "id": 5,
+      "chapter": "Optics",
+      "marks": 3,
+      "question_type": "Short",
+      "bloom_level": "Apply",
+      "difficulty": "Hard",
+      "probability_score": 87.6,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Derive the lens maker's formula for a thin convex lens placed in air.",
+      "text_hi": "वायु में रखे एक पतले उत्तल लेंस के लिए लेंस निर्माता सूत्र का व्युत्पन्न कीजिए।",
+      "is_synthetic": false
+    },
+    {
+      "id": 36,
+      "chapter": "Optics",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Analyze",
+      "difficulty": "Hard",
+      "probability_score": 85.0,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "Derive the formula n/v - 1/u = (n - 1)/R due to refraction of light on a spherical surface. OR Draw a circuit diagram of p-n junction full wave rectifier and describe its working. Also, give the graphical representation of input and output current.",
+      "text_hi": "गोलीय पृष्ठ पर प्रकाश के अपवर्तन के कारण सूत्र n/v - 1/u = (n - 1)/R को व्युत्पन्न कीजिए। अथवा p-n संधि पूर्ण तरंग दिष्टकारी का परिपथ आरेख खींचिए और इसकी कार्यप्रणाली का वर्णन कीजिए। साथ ही, इनपुट और आउटपुट धारा का ग्राफिय निरूपण दीजिए।",
+      "is_synthetic": false
+    },
+    {
+      "id": 31,
+      "chapter": "Optics",
+      "marks": 4,
+      "question_type": "Long",
+      "bloom_level": "Analyze",
+      "difficulty": "Hard",
+      "probability_score": 82.8,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "Option 1: Write the 'lens maker' formula for a thin lens. The refractive index of the material of a thin lens is n and its focal length is f. The lens is placed in a medium of refractive index n. Find the focal length of the lens in the medium. OR Option 2: What is the difference between unpolarized and polarized light? Two polaroids A and B are placed such that light polarized by A cannot pass through B. Can some light be obtained by using a third polaroid?",
+      "text_hi": "विकल्प 1: किसी पतले लेंस के लिए 'लेंस निर्माता' सूत्र लिखिए। एक पतले लेंस के पदार्थ का अपवर्तनांक n तथा उसकी फोकस दूरी f है। लेंस को n अपवर्तनांक के माध्यम में रखा जाता है। माध्यम में लेंस की फोकस दूरी ज्ञात कीजिए। अथवा विकल्प 2: अध्रुवित प्रकाश तथा ध्रुवित प्रकाश में क्या अन्तर है? दो पोलेरॉइड A तथा B इस प्रकार रखे हैं कि A द्वारा ध्रुवित प्रकाश B से नहीं गुजर सकता। क्या तीसरे पोलेरॉइड का उपयोग करने पर कुछ प्रकाश प्राप्त किया जा सकता है?",
+      "is_synthetic": false
+    },
+    {
+      "id": 35,
+      "chapter": "Electromagnetic Induction and Alternating Currents",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 81.54,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "L, C and R are connected in series with an alternating current source. When there will be resonance in the circuit? What will be the nature of impedance during resonance? OR State the Faraday's laws of electromagnetic induction. Define self induction, state the Lenz's law regarding direction of self induced current. In a coil, due to change of current at the rate of 1 A/s an e.m.f. of 1 V is produced. What will be the coefficient of self inductance of the coil?",
+      "text_hi": "L, C तथा R को प्रत्यावर्ती धारा स्रोत के साथ श्रेणीक्रम में जोड़ा गया है। परिपथ में अनुनाद कब होगा? अनुनाद के दौरान प्रतिबाधा की प्रकृति क्या होगी? अथवा फैराडे के विद्युत चुम्बकीय प्रेरण के नियमों को लिखिए। स्वप्रेरण को परिभाषित कीजिए, स्वप्रेरित धारा की दिशा के संबंध में लेंज का नियम बताइए। एक कुंडली में 1 A/s की दर से धारा परिवर्तन के कारण 1 V का वि.वा.बल उत्पन्न होता है। कुंडली का स्वप्रेरकत्व गुणांक क्या होगा?",
+      "is_synthetic": false
+    },
+    {
+      "id": 33,
+      "chapter": "Electrostatics",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Apply",
+      "difficulty": "Hard",
+      "probability_score": 81.54,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "Option 1: Write down the definition of electric dipole moment. Derive the formula for the electric field intensity at an axial point of an electric-dipole. OR Option 2: In the given combination of capacitors (connected across a 22 V supply), find out (i) the total capacitance, (ii) the charge on the 4 \\mu F capacitor and (iii) the total stored energy. The network contains capacitors of 4 \\mu F, 2 \\mu F, 1 \\mu F, 2 \\mu F, 1 \\mu F and 12 \\mu F.",
+      "text_hi": "विकल्प 1: वैद्युत द्विध्रुव आघूर्ण की परिभाषा लिखिए। एक वैद्युत द्विध्रुव के अक्षीय बिन्दु पर वैद्युत क्षेत्र की तीव्रता का सूत्र व्युत्पन्न कीजिए। अथवा विकल्प 2: संधारित्रों के दिए गए संयोजन में (22 V आपूर्ति से जुड़ा हुआ), ज्ञात कीजिए (i) कुल धारिता, (ii) 4 \\mu F संधारित्र पर आवेश और (iii) कुल संचित ऊर्जा। नेटवर्क में 4 \\mu F, 2 \\mu F, 1 \\mu F, 2 \\mu F, 1 \\mu F और 12 \\mu F के संधारित्र शामिल हैं।",
+      "is_synthetic": false
+    },
+    {
+      "id": 4,
+      "chapter": "Current Electricity",
+      "marks": 2,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 81.25,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Define drift velocity of free electrons and relate it to electric current.",
+      "text_hi": "मुक्त इलेक्ट्रॉनों के अपवाह वेग को परिभाषित कीजिए और इसे वैद्युत धारा से संबंधित कीजिए।",
+      "is_synthetic": false
+    },
+    {
+      "id": 34,
+      "chapter": "Current Electricity",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Apply",
+      "difficulty": "Hard",
+      "probability_score": 80.85,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "Option 1: Depict the series and the parallel combination of cells. When is the series and when is the parallel combination suitable? A cell of e.m.f. E and internal resistance r is connected with an external resistance R. Draw a graph between the voltage V across R and the current i flowing in it. OR Option 2: State Ampere's circuital law and, on its basis, find the formula for the magnetic field produced at a point due to an infinitely long straight current-carrying wire. A current of 10^-4 A flows in a rectangular coil of dimensions 1.0 cm x 1.5 cm. The plane of the coil is parallel to a magnetic field of 0.6 N/A m. The coil has 30 turns. Calculate the torque acting on the coil.",
+      "text_hi": "विकल्प 1: सेलों के श्रेणी तथा समान्तर संयोजन को दर्शाइए। श्रेणी तथा समान्तर संयोजन कब उपयुक्त होते हैं? वि.वा.बल E तथा आंतरिक प्रतिरोध r का एक सेल बाह्य प्रतिरोध R के साथ जुड़ा है। R के सिरों के बीच वोल्टता V और इसमें प्रवाहित धारा i के बीच एक ग्राफ खींचिए। अथवा विकल्प 2: एम्पीयर के परिपथीय नियम को लिखिए और इसके आधार पर, अनन्त लंबाई के सीधे धारावाही तार के कारण किसी बिंदु पर उत्पन्न चुंबकीय क्षेत्र का सूत्र ज्ञात कीजिए। 1.0 cm x 1.5 cm विमाओं की एक आयताकार कुंडली में 10^-4 A की धारा प्रवाहित होती है। कुंडली का तल 0.6 N/A m के चुंबकीय क्षेत्र के समांतर है। कुंडली में 30 फेरे हैं। कुंडली पर लगने वाले बल आघूर्ण की गणना कीजिए।",
+      "is_synthetic": false
+    },
+    {
+      "id": 3,
+      "chapter": "Electrostatics",
+      "marks": 1,
+      "question_type": "Very Short",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 79.74,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "State Gauss's law in electrostatics and write its mathematical formula.",
+      "text_hi": "स्थिरवैद्युतिकी में गॉस का नियम लिखिए और इसका गणितीय सूत्र लिखिए।",
+      "is_synthetic": false
+    },
+    {
+      "id": 2,
+      "chapter": "Electromagnetic Induction and Alternating Currents",
+      "marks": 1,
+      "question_type": "MCQ",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 79.74,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Lenz's law is based on conservation of: (i) Charge (ii) Energy (iii) Mass (iv) Momentum",
+      "text_hi": "लेन्ज का नियम किसके संरक्षण पर आधारित है: (i) आवेश (ii) ऊर्जा (iii) द्रव्यमान (iv) संवेग",
+      "is_synthetic": false
+    },
+    {
+      "id": 1,
+      "chapter": "Electrostatics",
+      "marks": 1,
+      "question_type": "MCQ",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 79.74,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "The SI unit of electric field intensity is: (i) N/C (ii) J/C (iii) V·m (iv) C/N",
+      "text_hi": "वैद्युत क्षेत्र की तीव्रता का SI मात्रक है: (i) N/C (ii) J/C (iii) V·m (iv) C/N",
+      "is_synthetic": false
+    },
+    {
+      "id": 25,
+      "chapter": "Magnetic Effects of Current and Magnetism",
+      "marks": 4,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 79.34,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "Find the formula for the couple acting on a magnetic dipole placed in a magnetic field. On its basis, define magnetic dipole moment.",
+      "text_hi": "चुंबकीय क्षेत्र में रखे चुंबकीय द्विध्रुव पर कार्य करने वाले बल युग्म का सूत्र ज्ञात कीजिए। इसके आधार पर चुंबकीय द्विध्रुव आघूर्ण को परिभाषित कीजिए।",
+      "is_synthetic": false
+    },
+    {
+      "id": 24,
+      "chapter": "Electromagnetic Induction and Alternating Currents",
+      "marks": 4,
+      "question_type": "Short",
+      "bloom_level": "Apply",
+      "difficulty": "Medium",
+      "probability_score": 79.34,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "Give formula for power loss in an alternating circuit. Find the e.m.f. of source in the circuit and the phase difference between resultant potential and the current flowing in the circuit. (Series R-L-C driven by an AC source with VR = 40 V across the resistor, VL = 50 V across the inductor and VC = 20 V across the capacitor.)",
+      "text_hi": "प्रत्यावर्ती परिपथ में शक्ति क्षय का सूत्र दीजिए। परिपथ में स्रोत का विद्युत वाहक बल तथा परिणामी विभव और परिपथ में बहने वाली धारा के बीच कलान्तर ज्ञात कीजिए। (श्रेणीबद्ध R-L-C परिपथ जो एक AC स्रोत से जुड़ा है, जिसमें प्रतिरोधक पर VR = 40 V, प्रेरक पर VL = 50 V और संधारित्र पर VC = 20 V है।)",
+      "is_synthetic": false
+    },
+    {
+      "id": 23,
+      "chapter": "Atoms and Nuclei",
+      "marks": 4,
+      "question_type": "Long",
+      "bloom_level": "Analyze",
+      "difficulty": "Hard",
+      "probability_score": 79.34,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "An atom makes a transition on receiving energy from an external source, as shown in the figure. Depict the lines of possible spectrum and calculate the wavelength of any two spectral lines. (Energy levels: n = 1 at 0, n = 2 at 4.86 eV, n = 3 at 6.67 eV, n = 4 at 8.80 eV)",
+      "text_hi": "चित्र में दर्शाये अनुसार एक बाह्य स्रोत से ऊर्जा प्राप्त करके एक परमाणु संक्रमण करता है। संभावित स्पेक्ट्रम की रेखाओं को प्रदर्शित कीजिए और किन्हीं दो स्पेक्ट्रमी रेखाओं की तरंगदैर्ध्य की गणना कीजिए। (ऊर्जा स्तर: n = 1 पर 0, n = 2 पर 4.86 eV, n = 3 पर 6.67 eV, n = 4 पर 8.80 eV)",
+      "is_synthetic": false
+    },
+    {
+      "id": 19,
+      "chapter": "Optics",
+      "marks": 2,
+      "question_type": "Short",
+      "bloom_level": "Apply",
+      "difficulty": "Medium",
+      "probability_score": 78.4,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "An object is placed between centre of curvature and infinity in front of a concave mirror. Draw ray diagram for image.",
+      "text_hi": "",
+      "is_synthetic": false
+    },
+    {
+      "id": 26,
+      "chapter": "Dual Nature of Matter and Radiation",
+      "marks": 4,
+      "question_type": "Short",
+      "bloom_level": "Analyze",
+      "difficulty": "Medium",
+      "probability_score": 77.95,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "What are matter waves? Write the de-Broglie formula for matter waves. The de-Broglie wavelength for a photon and an electron are same. Which will have greater energy?",
+      "text_hi": "द्रव्य तरंगें क्या हैं? द्रव्य तरंगों के लिए डी-ब्रॉग्ली का सूत्र लिखिए। एक फोटॉन और एक इलेक्ट्रॉन की डी-ब्रॉग्ली तरंगदैर्ध्य समान हैं। किसकी ऊर्जा अधिक होगी?",
+      "is_synthetic": false
+    },
+    {
+      "id": 30,
+      "chapter": "Magnetic Effects of Current and Magnetism",
+      "marks": 3,
+      "question_type": "Short",
+      "bloom_level": "Apply",
+      "difficulty": "Medium",
+      "probability_score": 77.14,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "How can a galvanometer be converted into a voltmeter? Explain with the help of a circuit diagram.",
+      "text_hi": "एक गैल्वेनोमीटर को वोल्टमीटर में कैसे परिवर्तित किया जा सकता है? परिपथ आरेख की सहायता से समझाइए।",
+      "is_synthetic": false
+    },
+    {
+      "id": 22,
+      "chapter": "Atoms and Nuclei",
+      "marks": 3,
+      "question_type": "Short",
+      "bloom_level": "Apply",
+      "difficulty": "Medium",
+      "probability_score": 77.14,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "What are isotone nuclei? In a nucleus average mass of nucleons is 1.67 × 10^{-27} Kg. Find the density of nucleus. [Given R_0 = 1.2 × 10^{-15} m.]",
+      "text_hi": "समन्यूट्रॉनिक नाभिक क्या होते हैं? एक नाभिक में न्यूक्लियनों का औसत द्रव्यमान 1.67 × 10^{-27} किग्रा है। नाभिक का घनत्व ज्ञात कीजिए। [दिया है R_0 = 1.2 × 10^{-15} मी.]",
+      "is_synthetic": false
+    },
+    {
+      "id": 27,
+      "chapter": "Electromagnetic Waves",
+      "marks": 4,
+      "question_type": "Long",
+      "bloom_level": "Apply",
+      "difficulty": "Hard",
+      "probability_score": 76.57,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "Write down the difference between displacement current and conduction current. The equation of an electromagnetic wave is By = 2 * 10^-7 sin(500x + 1.5 * 10^11t) Tesla. Find the equation of the electric field of the wave, the direction of propagation and the wavelength of the wave.",
+      "text_hi": "विस्थापन धारा और चालन धारा के बीच अंतर लिखिए। एक विद्युत चुम्बकीय तरंग का समीकरण By = 2 * 10^-7 sin(500x + 1.5 * 10^11t) टेस्ला है। तरंग के विद्युत क्षेत्र का समीकरण, संचरण की दिशा और तरंग की तरंगदैर्ध्य ज्ञात कीजिए।",
+      "is_synthetic": false
+    },
+    {
+      "id": 32,
+      "chapter": "Current Electricity",
+      "marks": 3,
+      "question_type": "Short",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 76.45,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "Define current density (J) and write its unit. Prove that J = sigma E, where sigma is the specific conductivity (conductivity) of the conductor and E is the electric field inside the conductor.",
+      "text_hi": "धारा घनत्व (J) को परिभाषित कीजिए तथा इसका मात्रक लिखिए। सिद्ध कीजिए कि J = sigma E, जहाँ sigma चालक की विशिष्ट चालकता (चालकता) तथा E चालक के भीतर वैद्युत क्षेत्र है।",
+      "is_synthetic": false
+    },
+    {
+      "id": 12,
+      "chapter": "Optics",
+      "marks": 1,
+      "question_type": "MCQ",
+      "bloom_level": "Analyze",
+      "difficulty": "Medium",
+      "probability_score": 76.2,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "Convex lens of focal length f_1 is placed in contact with a concave lens of focal length f_2. For f_1 > f_2 combination will behave:\n(A) As a convex lens\n(B) As a concave lens\n(C) As a plane glass plate\n(D) None of these",
+      "text_hi": "फोकस दूरी f_1 का एक उत्तल लेंस फोकस दूरी f_2 के एक अवतल लेंस के संपर्क में रखा गया है। f_1 > f_2 के लिए संयोजन व्यवहार करेगा:\n(A) उत्तल लेंस की तरह\n(B) अवतल लेंस की तरह\n(C) समतल कांच की प्लेट की तरह\n(D) इनमें से कोई नहीं",
+      "is_synthetic": false
+    },
+    {
+      "id": 28,
+      "chapter": "Electronic Devices",
+      "marks": 2,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 74.94,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "What is the need of doping of intrinsic semiconductors? Ideal diodes are used in the given circuits. Find the value of current in both the circuits.",
+      "text_hi": "नैज अर्द्धचालकों में अपमार्जन (डोपिंग) की क्या आवश्यकता है? दिये गये परिपथों में आदर्श डायोड प्रयुक्त हैं। दोनों परिपथों में धारा का मान ज्ञात कीजिए।",
+      "is_synthetic": false
+    },
+    {
+      "id": 21,
+      "chapter": "Electrostatics",
+      "marks": 2,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Easy",
+      "probability_score": 74.94,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "Explain the meaning of the electrical capacity of a conductor. How capacity of a conductor can be increased?",
+      "text_hi": "चालक की वैद्युत धारिता का अर्थ समझाइए। चालक की धारिता कैसे बढ़ायी जा सकती है?",
+      "is_synthetic": false
+    },
+    {
+      "id": 20,
+      "chapter": "Electrostatics",
+      "marks": 2,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 74.94,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "State Gauss' law in electrostatics. Charge inside a Gaussian surface is zero. Comment on the electric field intensity at each point of the surface.",
+      "text_hi": "स्थिरवैद्युतिकी में गाउस का नियम लिखिए। एक गाउसीय पृष्ठ के भीतर आवेश शून्य है। पृष्ठ के प्रत्येक बिन्दु पर वैद्युत क्षेत्र की तीव्रता पर टिप्पणी कीजिए।",
+      "is_synthetic": false
+    },
+    {
+      "id": 18,
+      "chapter": "Atoms and Nuclei",
+      "marks": 2,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 74.94,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "Radiation of some definite frequency are either absorbed or emitted by the atoms. Explain the reason.",
+      "text_hi": "",
+      "is_synthetic": false
+    },
+    {
+      "id": 14,
+      "chapter": "Atoms and Nuclei",
+      "marks": 2,
+      "question_type": "Short",
+      "bloom_level": "Apply",
+      "difficulty": "Medium",
+      "probability_score": 74.94,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "In a nuclear fusion reaction mass defect is 0.2%. What will be amount of energy released in the fusion of 1 kg mass?",
+      "text_hi": "",
+      "is_synthetic": false
+    },
+    {
+      "id": 17,
+      "chapter": "Electrostatics",
+      "marks": 1,
+      "question_type": "Very Short",
+      "bloom_level": "Understand",
+      "difficulty": "Easy",
+      "probability_score": 72.74,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "Electric field lines do not intersect. Why?",
+      "text_hi": "",
+      "is_synthetic": false
+    },
+    {
+      "id": 15,
+      "chapter": "Atoms and Nuclei",
+      "marks": 1,
+      "question_type": "Very Short",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 72.74,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "What is the phenomena of radioactivity?",
+      "text_hi": "",
+      "is_synthetic": false
+    },
+    {
+      "id": 13,
+      "chapter": "Electronic Devices",
+      "marks": 1,
+      "question_type": "Very Short",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 72.74,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "On increasing temperature of a semiconductor, what will be effect on its conductivity?",
+      "text_hi": "",
+      "is_synthetic": false
+    },
+    {
+      "id": 11,
+      "chapter": "Electromagnetic Induction and Alternating Currents",
+      "marks": 1,
+      "question_type": "MCQ",
+      "bloom_level": "Understand",
+      "difficulty": "Easy",
+      "probability_score": 72.74,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "In L-C-R circuit power factor will be 1, if:\n(A) \\omega L = \\omega C\n(B) \\omega L = \\frac{1}{\\omega C}\n(C) \\left(\\omega L - \\frac{1}{\\omega C}\\right) = R\n(D) None of these",
+      "text_hi": "L-C-R परिपथ में शक्ति गुणांक 1 होगा, यदि:\n(A) \\omega L = \\omega C\n(B) \\omega L = \\frac{1}{\\omega C}\n(C) \\left(\\omega L - \\frac{1}{\\omega C}\\right) = R\n(D) इनमें से कोई नहीं",
+      "is_synthetic": false
+    },
+    {
+      "id": 10,
+      "chapter": "Magnetic Effects of Current and Magnetism",
+      "marks": 1,
+      "question_type": "MCQ",
+      "bloom_level": "Apply",
+      "difficulty": "Medium",
+      "probability_score": 72.74,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "Following charged particles are projected perpendicular to a uniform magnetic field with same velocity. Which one will experience maximum force?\n(A) electron\n(B) proton\n(C) \\alpha particle\n(D) deuteron",
+      "text_hi": "समान वेग से एक समरूप चुम्बकीय क्षेत्र के लम्बवत् निम्नलिखित आवेशित कण प्रक्षेपित किये जाते हैं। किस पर अधिकतम बल लगेगा?\n(A) इलेक्ट्रॉन\n(B) प्रोटॉन\n(C) \\alpha कण\n(D) ड्यूट्रॉन",
+      "is_synthetic": false
+    },
+    {
+      "id": 7,
+      "chapter": "Electrostatics",
+      "marks": 1,
+      "question_type": "MCQ",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 72.74,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "In the followings, dimension of electric field is:\n(A) [MLT^2A]\n(B) [MLT^{-1}A^{-1}]\n(C) [MLT^{-3}A^{-1}]\n(D) [ML^2T^{-3}A^{-1}]",
+      "text_hi": "",
+      "is_synthetic": false
+    },
+    {
+      "id": 29,
+      "chapter": "Electromagnetic Waves",
+      "marks": 2,
+      "question_type": "Short",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 72.17,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "State the important characteristics of electromagnetic waves.",
+      "text_hi": "विद्युत चुम्बकीय तरंगों के मुख्य अभिलक्षणों को लिखिए।",
+      "is_synthetic": false
+    },
+    {
+      "id": 9,
+      "chapter": "Current Electricity",
+      "marks": 1,
+      "question_type": "MCQ",
+      "bloom_level": "Apply",
+      "difficulty": "Medium",
+      "probability_score": 72.05,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "Two resistances are connected in parallel. Equivalent resistance of combination is 6/5 \\Omega. When one resistance is broken out, resistance becomes 2 \\Omega. The resistance of broken wire was:",
+      "text_hi": "",
+      "is_synthetic": false
+    },
+    {
+      "id": 16,
+      "chapter": "Dual Nature of Matter and Radiation",
+      "marks": 1,
+      "question_type": "Very Short",
+      "bloom_level": "Understand",
+      "difficulty": "Easy",
+      "probability_score": 71.35,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "Explain the meaning of work function of a photosensitive surface.",
+      "text_hi": "",
+      "is_synthetic": false
+    },
+    {
+      "id": 8,
+      "chapter": "Dual Nature of Matter and Radiation",
+      "marks": 1,
+      "question_type": "MCQ",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 71.35,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2026
+      ],
+      "text_en": "In photoelectric emission, the frequency of incident light is doubled. Kinetic energy of emitted photoelectrons will become:\n(A) double\n(B) somewhat more than double\n(C) less than double\n(D) four times",
+      "text_hi": "",
+      "is_synthetic": false
+    },
+    {
+      "id": 37,
+      "chapter": "Electromagnetic Waves",
+      "marks": 1,
+      "question_type": "MCQ",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 36.97,
+      "probability_tier": "Low",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Which of the following electromagnetic waves has the shortest wavelength? (a) Infrared rays (b) Ultraviolet rays (c) X-rays (d) Microwaves",
+      "text_hi": "निम्नलिखित में से किस विद्युत चुम्बकीय तरंग की तरंगदैर्ध्य सबसे कम होती है? (a) अवरक्त किरणें (b) पराबैंगनी किरणें (c) एक्स-किरणें (d) सूक्ष्म तरंगें",
+      "is_synthetic": true
+    }
+  ],
+  "mock_paper_2027": {
+    "duration": "3 hours 15 minutes",
+    "total_marks": 70,
+    "sections": [
+      {
+        "code": "A",
+        "title": "Multiple Choice Questions (MCQ)",
+        "total_marks": 6,
+        "questions": [
+          {
+            "question_no": "A.1",
+            "marks": 1,
+            "cluster_id": 2,
+            "or_cluster_id": null,
+            "status": "exact"
+          },
+          {
+            "question_no": "A.2",
+            "marks": 1,
+            "cluster_id": 1,
+            "or_cluster_id": null,
+            "status": "exact"
+          },
+          {
+            "question_no": "A.3",
+            "marks": 1,
+            "cluster_id": 12,
+            "or_cluster_id": null,
+            "status": "exact"
+          },
+          {
+            "question_no": "A.4",
+            "marks": 1,
+            "cluster_id": 10,
+            "or_cluster_id": null,
+            "status": "exact"
+          },
+          {
+            "question_no": "A.5",
+            "marks": 1,
+            "cluster_id": 9,
+            "or_cluster_id": null,
+            "status": "exact"
+          },
+          {
+            "question_no": "A.6",
+            "marks": 1,
+            "cluster_id": 8,
+            "or_cluster_id": null,
+            "status": "exact"
+          }
+        ]
+      },
+      {
+        "code": "B",
+        "title": "Very Short Answer Questions",
+        "total_marks": 6,
+        "questions": [
+          {
+            "question_no": "B.1",
+            "marks": 1,
+            "cluster_id": 3,
+            "or_cluster_id": null,
+            "status": "relaxed:question_type"
+          },
+          {
+            "question_no": "B.2",
+            "marks": 1,
+            "cluster_id": 15,
+            "or_cluster_id": null,
+            "status": "relaxed:question_type"
+          },
+          {
+            "question_no": "B.3",
+            "marks": 1,
+            "cluster_id": 13,
+            "or_cluster_id": null,
+            "status": "relaxed:question_type"
+          },
+          {
+            "question_no": "B.4",
+            "marks": 1,
+            "cluster_id": 11,
+            "or_cluster_id": null,
+            "status": "relaxed:question_type"
+          },
+          {
+            "question_no": "B.5",
+            "marks": 1,
+            "cluster_id": 16,
+            "or_cluster_id": null,
+            "status": "relaxed:question_type"
+          },
+          {
+            "question_no": "B.6",
+            "marks": 1,
+            "cluster_id": 37,
+            "or_cluster_id": null,
+            "status": "relaxed:question_type"
+          }
+        ]
+      },
+      {
+        "code": "C",
+        "title": "Short Answer Questions (Type I)",
+        "total_marks": 8,
+        "questions": [
+          {
+            "question_no": "C.1",
+            "marks": 2,
+            "cluster_id": 4,
+            "or_cluster_id": null,
+            "status": "exact"
+          },
+          {
+            "question_no": "C.2",
+            "marks": 2,
+            "cluster_id": 19,
+            "or_cluster_id": null,
+            "status": "exact"
+          },
+          {
+            "question_no": "C.3",
+            "marks": 2,
+            "cluster_id": 28,
+            "or_cluster_id": null,
+            "status": "exact"
+          },
+          {
+            "question_no": "C.4",
+            "marks": 2,
+            "cluster_id": 21,
+            "or_cluster_id": null,
+            "status": "exact"
+          }
+        ]
+      },
+      {
+        "code": "D",
+        "title": "Short Answer / Numerical Questions (Type II)",
+        "total_marks": 30,
+        "questions": [
+          {
+            "question_no": "D.1",
+            "marks": 3,
+            "cluster_id": 6,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "D.2",
+            "marks": 3,
+            "cluster_id": 5,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "D.3",
+            "marks": 3,
+            "cluster_id": 36,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "D.4",
+            "marks": 3,
+            "cluster_id": 31,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "D.5",
+            "marks": 3,
+            "cluster_id": 35,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "D.6",
+            "marks": 3,
+            "cluster_id": 33,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "D.7",
+            "marks": 3,
+            "cluster_id": 34,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "D.8",
+            "marks": 3,
+            "cluster_id": 25,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "D.9",
+            "marks": 3,
+            "cluster_id": 24,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "D.10",
+            "marks": 3,
+            "cluster_id": 23,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          }
+        ]
+      },
+      {
+        "code": "E",
+        "title": "Long Answer Questions (with internal OR)",
+        "total_marks": 20,
+        "questions": [
+          {
+            "question_no": "E.1",
+            "marks": 5,
+            "cluster_id": 26,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "E.2",
+            "marks": 5,
+            "cluster_id": 30,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "E.3",
+            "marks": 5,
+            "cluster_id": 22,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "E.4",
+            "marks": 5,
+            "cluster_id": 27,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      "Section B: 6/6 filled (relaxed:question_type).",
+      "Section D: 10/10 filled (relaxed:any_available).",
+      "Section E: 4/4 filled (relaxed:any_available).",
+      "Section E: OR choice unfilled for cluster #26.",
+      "Section E: OR choice unfilled for cluster #30.",
+      "Section E: OR choice unfilled for cluster #22.",
+      "Section E: OR choice unfilled for cluster #27."
+    ]
+  }
+}

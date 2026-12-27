@@ -1,0 +1,791 @@
+{
+  "metadata": {
+    "slug": "chemistry",
+    "code": "152",
+    "subject": "Chemistry",
+    "display_name": "Class 12 Chemistry",
+    "target_year": 2027,
+    "max_marks": 70,
+    "duration": "3 hours 15 minutes",
+    "language_mode": "bilingual",
+    "generated_at": "2026-12-27T11:47:59.469004+00:00",
+    "total_papers_analyzed": 1
+  },
+  "chapters": [
+    {
+      "name": "Solutions",
+      "weightage": 8,
+      "high_prob_count": 2
+    },
+    {
+      "name": "Electrochemistry",
+      "weightage": 7,
+      "high_prob_count": 1
+    },
+    {
+      "name": "Chemical Kinetics",
+      "weightage": 7,
+      "high_prob_count": 1
+    },
+    {
+      "name": "d and f Block Elements",
+      "weightage": 6,
+      "high_prob_count": 0
+    },
+    {
+      "name": "Coordination Compounds",
+      "weightage": 7,
+      "high_prob_count": 1
+    },
+    {
+      "name": "Haloalkanes and Haloarenes",
+      "weightage": 7,
+      "high_prob_count": 1
+    },
+    {
+      "name": "Alcohols, Phenols and Ethers",
+      "weightage": 7,
+      "high_prob_count": 0
+    },
+    {
+      "name": "Aldehydes, Ketones and Carboxylic Acids",
+      "weightage": 8,
+      "high_prob_count": 0
+    },
+    {
+      "name": "Amines",
+      "weightage": 6,
+      "high_prob_count": 0
+    },
+    {
+      "name": "Biomolecules",
+      "weightage": 7,
+      "high_prob_count": 0
+    }
+  ],
+  "questions": [
+    {
+      "id": 110,
+      "chapter": "Haloalkanes and Haloarenes",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Analyze",
+      "difficulty": "Hard",
+      "probability_score": 90.88,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Describe the mechanism of SN1 and SN2 reactions with suitable examples.",
+      "text_hi": "████████ █████████ █████ SN1 ███ SN2 ████████████ █████████ ██ ██████████ ████████",
+      "is_synthetic": false
+    },
+    {
+      "id": 109,
+      "chapter": "Coordination Compounds",
+      "marks": 3,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 86.47,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Explain Werner's theory of coordination compounds with examples.",
+      "text_hi": "████████ ██████ ████ ███████ ██ ████████████ █████ ████████ ██ ████████ ███████",
+      "is_synthetic": false
+    },
+    {
+      "id": 108,
+      "chapter": "Electrochemistry",
+      "marks": 2,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 84.28,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Write the Nernst equation and explain each term.",
+      "text_hi": "████████ ████████ █████ ███ ████████ ██ ████ ███████",
+      "is_synthetic": false
+    },
+    {
+      "id": 107,
+      "chapter": "Solutions",
+      "marks": 1,
+      "question_type": "Very Short",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 83.2,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "State Raoult's law for a solution containing volatile liquids.",
+      "text_hi": "████████ ██████ ██ █████ ███████ ██ ████ ██████ ██████",
+      "is_synthetic": false
+    },
+    {
+      "id": 105,
+      "chapter": "Solutions",
+      "marks": 1,
+      "question_type": "MCQ",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 83.2,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Which of the following is a colligative property? (i) Viscosity (ii) Osmotic pressure (iii) Density (iv)",
+      "text_hi": "█████████ ███ ██ ███ ████████ █████████? (i) ████████ (ii) ████████ █████ (iii) ██████ (iv) ████",
+      "is_synthetic": false
+    },
+    {
+      "id": 106,
+      "chapter": "Chemical Kinetics",
+      "marks": 1,
+      "question_type": "MCQ",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 82.08,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Unit of rate constant for a first-order reaction is: (i) mol L^-1 s^-1 (ii) s^-1 (iii) L mol^-1 s^-1 (iv)",
+      "text_hi": "█████ ████ ██ ██████████ ██ ███ █████████ ██: (i) mol L^-1 s^-1 (ii) s^-1 (iii) L mol^-1 s^-",
+      "is_synthetic": false
+    },
+    {
+      "id": 128,
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Apply",
+      "difficulty": "Hard",
+      "probability_score": 52.0,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "How will you bring about the following conversions: (i) Propanone to 2-Methylpropan-2-ol, (ii) Benzoic acid to benzaldehyde.",
+      "text_hi": "आप निम्नलिखित परिवर्तन कैसे करेंगे: (i) प्रोपेनोन से 2-मेथिलप्रोपेन-2-ऑल, (ii) बेंजोइक अम्ल से बेंजऐल्डिहाइड।",
+      "is_synthetic": true
+    },
+    {
+      "id": 133,
+      "chapter": "Biomolecules",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Analyze",
+      "difficulty": "Hard",
+      "probability_score": 50.88,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Defend the structural difference between starch and cellulose. Why cannot humans digest cellulose while ruminants can?",
+      "text_hi": "स्टार्च और सेल्युलोज़ की संरचनात्मक भिन्नता की व्याख्या कीजिए। मनुष्य सेल्युलोज़ को क्यों नहीं पचा सकते जबकि शाकाहारी पशु पचा लेते हैं?",
+      "is_synthetic": true
+    },
+    {
+      "id": 124,
+      "chapter": "Alcohols, Phenols and Ethers",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 50.88,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Explain the mechanism of acid-catalyzed hydration of an alkene to yield an alcohol.",
+      "text_hi": "एल्कीन के अम्ल-उत्प्रेरित जलयोजन द्वारा ऐल्कोहॉल प्राप्त करने की क्रिया-विधि समझाइए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 120,
+      "chapter": "Coordination Compounds",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Analyze",
+      "difficulty": "Medium",
+      "probability_score": 50.88,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Explain Valence Bond Theory (VBT) for coordination compounds with a suitable example. Discuss the geometry and magnetic behavior of [NiCl4]2- on the basis of VBT.",
+      "text_hi": "एक उपयुक्त उदाहरण के साथ उपसहसंयोजन यौगिकों के लिए संयोजकता आबंध सिद्धांत (VBT) की व्याख्या कीजिए। VBT के आधार पर [NiCl4]2- की ज्यामिति और चुंबकीय व्यवहार की चर्चा कीजिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 115,
+      "chapter": "Chemical Kinetics",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Apply",
+      "difficulty": "Hard",
+      "probability_score": 50.88,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "The rate constant of a reaction is doubled when the temperature increases from 298 K to 308 K. Calculate the activation energy (Ea) of the reaction. (Given R = 8.314 J K^-1 mol^-1, log 2 = 0.3010)",
+      "text_hi": "तापमान 298 K से 308 K तक बढ़ने पर किसी अभिक्रिया का वेग स्थिरांक दोगुना हो जाता है। अभिक्रिया की सक्रियण ऊर्जा (Ea) की गणना कीजिए। (दिया गया है R = 8.314 J K^-1 mol^-1, log 2 = 0.3010)",
+      "is_synthetic": true
+    },
+    {
+      "id": 113,
+      "chapter": "Electrochemistry",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Apply",
+      "difficulty": "Hard",
+      "probability_score": 50.88,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Calculate the EMF of the cell at 298 K for the following reaction: Mg(s) + 2Ag+ (0.0001 M) -> Mg2+ (0.130 M) + 2Ag(s). Given E° = 3.17 V.",
+      "text_hi": "निम्नलिखित अभिक्रिया के लिए 298 K पर सेल के विद्युत वाहक बल (EMF) की गणना कीजिए: Mg(s) + 2Ag+ (0.0001 M) -> Mg2+ (0.130 M) + 2Ag(s)। दिया गया है E° = 3.17 V।",
+      "is_synthetic": true
+    },
+    {
+      "id": 130,
+      "chapter": "Amines",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Analyze",
+      "difficulty": "Medium",
+      "probability_score": 49.75,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Give chemical tests to distinguish between primary, secondary, and tertiary aliphatic amines.",
+      "text_hi": "प्राथमिक, द्वितीयक तथा तृतीयक एलिफैटिक एमीनों में विभेद करने के लिए रासायनिक परीक्षण दीजिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 117,
+      "chapter": "d and f Block Elements",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Analyze",
+      "difficulty": "Hard",
+      "probability_score": 49.75,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "What is Lanthanoid contraction? Discuss its main causes and consequences.",
+      "text_hi": "लैंथेनॉइड आकुंचन क्या है? इसके मुख्य कारणों और परिणामों की विवेचना कीजिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 127,
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "marks": 3,
+      "question_type": "Short",
+      "bloom_level": "Analyze",
+      "difficulty": "Medium",
+      "probability_score": 47.6,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Explain why carboxylic acids are stronger acids than phenols.",
+      "text_hi": "स्पष्ट कीजिए कि कार्बोक्सिलिक अम्ल फिनॉल की तुलना में अधिक अम्लीय क्यों होते हैं।",
+      "is_synthetic": true
+    },
+    {
+      "id": 111,
+      "chapter": "Solutions",
+      "marks": 3,
+      "question_type": "Short",
+      "bloom_level": "Apply",
+      "difficulty": "Medium",
+      "probability_score": 47.6,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Define molality. Calculate the molality of 2.5 g of ethanoic acid (CH3COOH) in 75 g of benzene.",
+      "text_hi": "मोललता को परिभाषित कीजिए। बेंजीन की 75 ग्राम मात्रा में 2.5 ग्राम एथेनोइक अम्ल (CH3COOH) की मोललता की गणना कीजिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 132,
+      "chapter": "Biomolecules",
+      "marks": 3,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 46.48,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "What is meant by the primary structure of proteins? Explain the difference between alpha-helix and beta-pleated sheet structures.",
+      "text_hi": "प्रोटीन की प्राथमिक संरचना से क्या तात्पर्य है? अल्फा-हेलिक्स और बीटा-प्लीटेड शीट संरचनाओं के बीच अंतर स्पष्ट कीजिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 125,
+      "chapter": "Alcohols, Phenols and Ethers",
+      "marks": 3,
+      "question_type": "Short",
+      "bloom_level": "Apply",
+      "difficulty": "Medium",
+      "probability_score": 46.48,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "How will you distinguish between primary, secondary, and tertiary alcohols using Lucas reagent?",
+      "text_hi": "ल्यूकास अभिकर्मक का उपयोग करके प्राथमिक, द्वितीयक और तृतीयक ऐल्कोहॉल में आप कैसे भेद करेंगे?",
+      "is_synthetic": true
+    },
+    {
+      "id": 112,
+      "chapter": "Electrochemistry",
+      "marks": 3,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 46.48,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "State Kohlrausch's law of independent migration of ions. Explain its one application with a suitable example.",
+      "text_hi": "कोलरॉश के आयनों के स्वतंत्र अभिगमन के नियम को लिखिए। इसके एक अनुप्रयोग को उपयुक्त उदाहरण सहित समझाइए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 126,
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "marks": 2,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 45.4,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Write chemical equations for the Cannizzaro reaction using formaldehyde.",
+      "text_hi": "formaldehyde का उपयोग करके कैटिज़ारो अभिक्रिया के लिए रासायनिक समीकरण लिखिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 129,
+      "chapter": "Amines",
+      "marks": 3,
+      "question_type": "Short",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 45.35,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Write the chemical equation for the carbylamine reaction with a suitable example.",
+      "text_hi": "कार्सिलेमीन अभिक्रिया का रासायनिक समीकरण एक उपयुक्त उदाहरण सहित लिखिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 116,
+      "chapter": "d and f Block Elements",
+      "marks": 3,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 45.35,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Explain why transition metals and their compounds are generally coloured. Give two examples.",
+      "text_hi": "समझाइए कि संक्रमण धातुएँ और उनके यौगिक सामान्यतः रंगीन क्यों होते हैं। दो उदाहरण दीजिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 123,
+      "chapter": "Alcohols, Phenols and Ethers",
+      "marks": 2,
+      "question_type": "Short",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 44.27,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Write the chemical equation for the preparation of phenol from cumene.",
+      "text_hi": "क्यूमीन से फीनॉल बनाने की रासायनिक समीकरण लिखिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 121,
+      "chapter": "Haloalkanes and Haloarenes",
+      "marks": 2,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 44.27,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Explain why haloarenes are much less reactive towards nucleophilic substitution reactions than haloalkanes.",
+      "text_hi": "समझाइए कि हेलोएरीन, हेलोएल्केन की तुलना में नाभिकस्नेही प्रतिस्थापन अभिक्रियाओं के प्रति कम क्रियाशील क्यों होते हैं।",
+      "is_synthetic": true
+    },
+    {
+      "id": 119,
+      "chapter": "Coordination Compounds",
+      "marks": 2,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Easy",
+      "probability_score": 44.27,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Using IUPAC norms, write the systematic names of the following coordination compounds: (i) [Co(NH3)6]Cl3 (ii) [Pt(en)2Cl2]2+",
+      "text_hi": "IUPAC नियमों का उपयोग करते हुए, निम्नलिखित उपसहसंयोजन यौगिकों के व्यवस्थित नाम लिखिए: (i) [Co(NH3)6]Cl3 (ii) [Pt(en)2Cl2]2+",
+      "is_synthetic": true
+    },
+    {
+      "id": 114,
+      "chapter": "Chemical Kinetics",
+      "marks": 2,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Medium",
+      "probability_score": 44.27,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Define pseudo first order reactions with a suitable example.",
+      "text_hi": "आभासी एकाणुक अभिक्रिया (छद्म कोटि की अभिक्रिया) को एक उपयुक्त उदाहरण सहित परिभाषित कीजिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 131,
+      "chapter": "Amines",
+      "marks": 2,
+      "question_type": "Very Short",
+      "bloom_level": "Understand",
+      "difficulty": "Easy",
+      "probability_score": 43.15,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Why are aliphatic amines stronger bases than ammonia? Explain with reason.",
+      "text_hi": "एलिफैटिक एमीन अमोनिया की तुलना में अधिक प्रबल क्षार होते हैं क्यों? कारण सहित स्पष्ट कीजिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 118,
+      "chapter": "d and f Block Elements",
+      "marks": 2,
+      "question_type": "Very Short",
+      "bloom_level": "Apply",
+      "difficulty": "Medium",
+      "probability_score": 43.15,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Out of Cr2+ and Fe2+, which is a stronger reducing agent in aqueous medium and why?",
+      "text_hi": "Cr2+ और Fe2+ में से कौन जलीय माध्यम में एक प्रबल अपचायक है और क्यों?",
+      "is_synthetic": true
+    },
+    {
+      "id": 134,
+      "chapter": "Biomolecules",
+      "marks": 1,
+      "question_type": "MCQ",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 42.08,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Which of the following is a water-soluble vitamin? (a) Vitamin A (b) Vitamin D (c) Vitamin C (d) Vitamin K",
+      "text_hi": "निम्नलिखित में से कौन सा विटामिन जल में घुलनशील है? (a) विटामिन A (b) विटामिन D (c) विटामिन C (d) विटामिन K",
+      "is_synthetic": true
+    },
+    {
+      "id": 122,
+      "chapter": "Haloalkanes and Haloarenes",
+      "marks": 1,
+      "question_type": "Very Short",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 42.08,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "What happens when ethyl chloride is treated with aqueous KOH? Write the chemical equation for the reaction.",
+      "text_hi": "क्या होता है जब एथिल क्लोराइड की अभिक्रिया जलीय KOH के साथ कराई जाती है? अभिक्रिया के लिए रासायनिक समीकरण लिखिए।",
+      "is_synthetic": true
+    }
+  ],
+  "mock_paper_2027": {
+    "duration": "3 hours 15 minutes",
+    "total_marks": 70,
+    "sections": [
+      {
+        "code": "A",
+        "title": "Multiple Choice Questions (MCQ)",
+        "total_marks": 6,
+        "questions": [
+          {
+            "question_no": "A.1",
+            "marks": 1,
+            "cluster_id": 110,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "A.2",
+            "marks": 1,
+            "cluster_id": 109,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "A.3",
+            "marks": 1,
+            "cluster_id": 108,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "A.4",
+            "marks": 1,
+            "cluster_id": 107,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "A.5",
+            "marks": 1,
+            "cluster_id": 105,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "A.6",
+            "marks": 1,
+            "cluster_id": 106,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          }
+        ]
+      },
+      {
+        "code": "B",
+        "title": "Very Short Answer Questions",
+        "total_marks": 6,
+        "questions": [
+          {
+            "question_no": "B.1",
+            "marks": 1,
+            "cluster_id": 128,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "B.2",
+            "marks": 1,
+            "cluster_id": 133,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "B.3",
+            "marks": 1,
+            "cluster_id": 124,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "B.4",
+            "marks": 1,
+            "cluster_id": 120,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "B.5",
+            "marks": 1,
+            "cluster_id": 115,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "B.6",
+            "marks": 1,
+            "cluster_id": 113,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          }
+        ]
+      },
+      {
+        "code": "C",
+        "title": "Short Answer Questions (Type I)",
+        "total_marks": 8,
+        "questions": [
+          {
+            "question_no": "C.1",
+            "marks": 2,
+            "cluster_id": 126,
+            "or_cluster_id": null,
+            "status": "exact"
+          },
+          {
+            "question_no": "C.2",
+            "marks": 2,
+            "cluster_id": 123,
+            "or_cluster_id": null,
+            "status": "exact"
+          },
+          {
+            "question_no": "C.3",
+            "marks": 2,
+            "cluster_id": 121,
+            "or_cluster_id": null,
+            "status": "exact"
+          },
+          {
+            "question_no": "C.4",
+            "marks": 2,
+            "cluster_id": 119,
+            "or_cluster_id": null,
+            "status": "exact"
+          }
+        ]
+      },
+      {
+        "code": "D",
+        "title": "Short Answer / Numerical Questions (Type II)",
+        "total_marks": 30,
+        "questions": [
+          {
+            "question_no": "D.1",
+            "marks": 3,
+            "cluster_id": 130,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "D.2",
+            "marks": 3,
+            "cluster_id": 117,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "D.3",
+            "marks": 3,
+            "cluster_id": 127,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "D.4",
+            "marks": 3,
+            "cluster_id": 111,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "D.5",
+            "marks": 3,
+            "cluster_id": 132,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "D.6",
+            "marks": 3,
+            "cluster_id": 125,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "D.7",
+            "marks": 3,
+            "cluster_id": 112,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "D.8",
+            "marks": 3,
+            "cluster_id": 129,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "D.9",
+            "marks": 3,
+            "cluster_id": 116,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "D.10",
+            "marks": 3,
+            "cluster_id": 114,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          }
+        ]
+      },
+      {
+        "code": "E",
+        "title": "Long Answer Questions (with internal OR)",
+        "total_marks": 20,
+        "questions": [
+          {
+            "question_no": "E.1",
+            "marks": 5,
+            "cluster_id": 131,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "E.2",
+            "marks": 5,
+            "cluster_id": 118,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "E.3",
+            "marks": 5,
+            "cluster_id": 134,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "E.4",
+            "marks": 5,
+            "cluster_id": 122,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      "Section A: 6/6 filled (relaxed:any_available).",
+      "Section B: 6/6 filled (relaxed:any_available).",
+      "Section D: 10/10 filled (relaxed:any_available).",
+      "Section E: 4/4 filled (relaxed:any_available).",
+      "Section E: OR choice unfilled for cluster #131.",
+      "Section E: OR choice unfilled for cluster #118.",
+      "Section E: OR choice unfilled for cluster #134.",
+      "Section E: OR choice unfilled for cluster #122."
+    ]
+  }
+}

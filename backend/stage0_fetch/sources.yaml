@@ -1,0 +1,56 @@
+# Official UPMSP Class 12 subject codes and 3-tier fetch sources.
+tier1_official:
+  name: UPMSP Official Portal
+  model_paper_url: https://upmsp.edu.in/Board_ModelPaper.aspx
+  syllabus_url: https://upmsp.edu.in/Syllabus.html
+  syllabus_pdfs:
+    physics: https://www.upmsp.edu.in/Downloads/Syllabus/Class12/151-Physics-Class-12.pdf
+  subjects:
+    hindi:
+      code: "101"
+      label: "101-Hindi"
+    general_hindi:
+      code: "102"
+      label: "102-General-Hindi"
+    english:
+      code: "117"
+      label: "117-English"
+    math:
+      code: "131"
+      label: "131-Math"
+    physics:
+      code: "151"
+      label: "151-Physics"
+    chemistry:
+      code: "152"
+      label: "152-Chemistry"
+    biology:
+      code: "153"
+      label: "153-Biology"
+
+# Tier 2 PYQ sources ordered easiest -> hardest.
+tier2_pyq_sources:
+  - name: WriteByHand
+    kind: direct
+    description: 2020-2026 all 7 sets UP Board Class 12 Physics archive
+    urls:
+      physics: "https://writebyhand.in/pyq/school/upmsp/class-12-physics"
+  - name: Zollege
+    kind: direct
+    description: 2026 Set 346 DX question paper with solution
+    urls:
+      physics: "https://zollege.in/news/e-737-up-board-class-12-physics-question-paper-2026-set-346-dx-with-solution"
+  - name: Shiksha_Vedantu
+    kind: direct
+    description: Set-indexed educational portals
+    urls:
+      physics: "https://www.vedantu.com/previous-year-question-paper/up-board-class-12-physics"
+  - name: SelfStudys
+    kind: browser
+    description: JS-rendered PDF viewer portal (requires Playwright interception)
+    urls:
+      physics: "https://www.selfstudys.com/books/up-board/class-12/physics/previous-year-paper"
+    download_selectors:
+      - "a:has-text('Download PDF')"
+      - "button:has-text('Download')"
+      - "a[href$='.pdf']"

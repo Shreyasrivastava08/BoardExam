@@ -1,0 +1,30 @@
+# Core
+python-dotenv>=1.0.0
+pydantic>=2.7.0
+pyyaml>=6.0.2
+
+# Stage 0: Automated Paper Fetcher & Optional Notebook Sync
+httpx>=0.27.0
+beautifulsoup4>=4.12.3
+playwright>=1.48.0
+notebooklm-py>=0.1.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# Stage 1: PDF & Gemini OCR
+pymupdf>=1.24.0
+pillow>=10.3.0
+google-genai>=2.30.1
+
+# Stage 3: Embeddings & Clustering
+sentence-transformers>=3.0.0
+scikit-learn>=1.5.0
+numpy>=1.26.0
+
+# Stage 4: PDF Export
+reportlab>=4.2.0
+
+# API
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0

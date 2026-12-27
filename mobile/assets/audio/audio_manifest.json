@@ -1,0 +1,66 @@
+[
+  {
+    "id": "phy_ch1_electrostatics",
+    "subject": "physics",
+    "chapter": "Electrostatics",
+    "title": "Gauss Law & Electric Field Overview",
+    "durationLabel": "08:45",
+    "fileKey": "physics/electrostatics_overview.mp3"
+  },
+  {
+    "id": "phy_ch6_optics",
+    "subject": "physics",
+    "chapter": "Optics",
+    "title": "Ray Optics & Lens Maker Formula",
+    "durationLabel": "11:20",
+    "fileKey": "physics/optics_overview.mp3"
+  },
+  {
+    "id": "phy_ch9_semiconductors",
+    "subject": "physics",
+    "chapter": "Electronic Devices",
+    "title": "p-n Junction Diode & Rectifiers",
+    "durationLabel": "09:10",
+    "fileKey": "physics/semiconductors_overview.mp3"
+  },
+  {
+    "id": "chem_ch1_solutions",
+    "subject": "chemistry",
+    "chapter": "Solutions",
+    "title": "Raoult Law & Colligative Properties",
+    "durationLabel": "10:05",
+    "fileKey": "chemistry/solutions_overview.mp3"
+  },
+  {
+    "id": "bio_ch1_reproduction",
+    "subject": "biology",
+    "chapter": "Reproduction",
+    "title": "Flowering Plants & Double Fertilization",
+    "durationLabel": "09:30",
+    "fileKey": "biology/reproduction_overview.mp3"
+  },
+  {
+    "id": "math_ch3_calculus",
+    "subject": "maths",
+    "chapter": "Calculus",
+    "title": "Integrals & Differential Equations",
+    "durationLabel": "12:15",
+    "fileKey": "maths/calculus_overview.mp3"
+  },
+  {
+    "id": "eng_ch1_flamingo",
+    "subject": "english",
+    "chapter": "Literature - Flamingo (Prose and Poetry)",
+    "title": "The Last Lesson & Keeping Quiet",
+    "durationLabel": "07:50",
+    "fileKey": "english/flamingo_overview.mp3"
+  },
+  {
+    "id": "hin_ch1_gadya",
+    "subject": "hindi",
+    "chapter": "Hindi Gadya Sahitya ka Vikas",
+    "title": "Gadya Sahitya Quick Revision",
+    "durationLabel": "08:15",
+    "fileKey": "hindi/gadya_overview.mp3"
+  }
+]

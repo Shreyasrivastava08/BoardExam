@@ -1,0 +1,595 @@
+{
+  "metadata": {
+    "slug": "maths",
+    "code": "131",
+    "subject": "Maths",
+    "display_name": "Class 12 Mathematics",
+    "target_year": 2027,
+    "max_marks": 100,
+    "duration": "3 hours 15 minutes",
+    "language_mode": "bilingual",
+    "generated_at": "2026-12-27T11:50:11.674929+00:00",
+    "total_papers_analyzed": 1
+  },
+  "chapters": [
+    {
+      "name": "Relations and Functions",
+      "weightage": 10,
+      "high_prob_count": 2
+    },
+    {
+      "name": "Algebra",
+      "weightage": 15,
+      "high_prob_count": 2
+    },
+    {
+      "name": "Calculus",
+      "weightage": 44,
+      "high_prob_count": 2
+    },
+    {
+      "name": "Vectors and Three-Dimensional Geometry",
+      "weightage": 18,
+      "high_prob_count": 0
+    },
+    {
+      "name": "Linear Programming",
+      "weightage": 5,
+      "high_prob_count": 0
+    },
+    {
+      "name": "Probability",
+      "weightage": 8,
+      "high_prob_count": 0
+    }
+  ],
+  "questions": [
+    {
+      "id": 154,
+      "chapter": "Calculus",
+      "marks": 5,
+      "question_type": "Short",
+      "bloom_level": "Apply",
+      "difficulty": "Medium",
+      "probability_score": 92.0,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Solve the differential equation dy/dx = (1 + y^2)/(1 + x^2).",
+      "text_hi": "अवकल समीकरण dy/dx = (1 + y^2)/(1 + x^2) को हल कीजिए।",
+      "is_synthetic": false
+    },
+    {
+      "id": 155,
+      "chapter": "Algebra",
+      "marks": 8,
+      "question_type": "Long",
+      "bloom_level": "Apply",
+      "difficulty": "Hard",
+      "probability_score": 86.07,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Using matrices, solve: x + y + z = 6, y + 3z = 11, x - 2y + z = 0.",
+      "text_hi": "आव्यूहों का प्रयोग करके हल कीजिए: x + y + z = 6, y + 3z = 11, x - 2y + z = 0.",
+      "is_synthetic": false
+    },
+    {
+      "id": 151,
+      "chapter": "Calculus",
+      "marks": 1,
+      "question_type": "MCQ",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 83.2,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Value of integral of sin(x) dx is: (i) cos x + C (ii) -cos x + C (iii) tan x + C (iv) sec x + C",
+      "text_hi": "sin(x) dx का समाकलन मान है: (i) cos x + C (ii) -cos x + C (iii) tan x + C (iv) sec x + C",
+      "is_synthetic": false
+    },
+    {
+      "id": 153,
+      "chapter": "Algebra",
+      "marks": 2,
+      "question_type": "Short",
+      "bloom_level": "Understand",
+      "difficulty": "Easy",
+      "probability_score": 79.47,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Show that the matrix A = [[1, 2], [2, 3]] is symmetric.",
+      "text_hi": "दर्शाइए कि आव्यूह A = [[1, 2], [2, 3]] सममित है।",
+      "is_synthetic": false
+    },
+    {
+      "id": 152,
+      "chapter": "Relations and Functions",
+      "marks": 1,
+      "question_type": "Very Short",
+      "bloom_level": "Apply",
+      "difficulty": "Easy",
+      "probability_score": 76.25,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "Find the principal value of sin^-1(1/2).",
+      "text_hi": "sin^-1(1/2) का मुख्य मान ज्ञात कीजिए।",
+      "is_synthetic": false
+    },
+    {
+      "id": 150,
+      "chapter": "Relations and Functions",
+      "marks": 1,
+      "question_type": "MCQ",
+      "bloom_level": "Understand",
+      "difficulty": "Easy",
+      "probability_score": 76.25,
+      "probability_tier": "High",
+      "repeat_count": 1,
+      "years_asked": [
+        2025
+      ],
+      "text_en": "If f(x) = x^2 on R, then f is: (i) one-one (ii) onto (iii) neither (iv) bijective",
+      "text_hi": "यदि R पर f(x) = x^2 है, तब f है: (i) एकैकी (ii) आच्छादक (iii) न तो (iv) एकैकी आच्छादक",
+      "is_synthetic": false
+    },
+    {
+      "id": 158,
+      "chapter": "Calculus",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Apply",
+      "difficulty": "Medium",
+      "probability_score": 52.0,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Evaluate the definite integral: int_{0}^{pi/2} frac{sin x}{sin x + cos x} dx.",
+      "text_hi": " निश्चित समाकलन का मान ज्ञात कीजिए: int_{0}^{pi/2} frac{sin x}{sin x + cos x} dx.",
+      "is_synthetic": true
+    },
+    {
+      "id": 161,
+      "chapter": "Vectors and Three-Dimensional Geometry",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Analyze",
+      "difficulty": "Hard",
+      "probability_score": 46.68,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Prove that the position vector of the point dividing the line segment joining points A and B internally in the ratio m:n is (mb + na)/(m + n).",
+      "text_hi": "सिद्ध कीजिए कि बिन्दुओं A और B को मिलाने वाले रेखाखंड को m:n के अनुपात में आंतरिक रूप से विभाजित करने वाले बिंदु का स्थिति सदिश (mb + na)/(m + n) होता है।",
+      "is_synthetic": true
+    },
+    {
+      "id": 160,
+      "chapter": "Vectors and Three-Dimensional Geometry",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Apply",
+      "difficulty": "Medium",
+      "probability_score": 46.68,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Find the shortest distance between the lines r = (i + 2j + k) + lambda(i - j + k) and r = (2i - j - k) + mu(2i + j + 2k).",
+      "text_hi": "रेखाओं r = (i + 2j + k) + lambda(i - j + k) और r = (2i - j - k) + mu(2i + j + 2k) के बीच की न्यूनतम दूरी ज्ञात कीजिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 156,
+      "chapter": "Relations and Functions",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Analyze",
+      "difficulty": "Medium",
+      "probability_score": 45.05,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Show that the relation R in the set A = {x ∈ Z : 0 ≤ x ≤ 12}, given by R = {(a, b) : |a - b| is a multiple of 4}, is an equivalence relation. Find the set of all elements related to 1.",
+      "text_hi": "दर्शाइए कि समुच्चय A = {x ∈ Z : 0 ≤ x ≤ 12} में दिए गए निम्नलिखित संबंध R में से प्रत्येक एक तुल्यता संबंध है: R = {(a, b) : |a - b|, 4 का एक गुणज है। समुच्चय 1 से संबंधित सभी अवयवों को ज्ञात कीजिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 167,
+      "chapter": "Probability",
+      "marks": 8,
+      "question_type": "Long",
+      "bloom_level": "Evaluate",
+      "difficulty": "Hard",
+      "probability_score": 44.64,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Bag I contains 3 red and 4 black balls while another Bag II contains 5 red and 6 black balls. One ball is drawn at random from one of the bags and it is found to be red. Find the probability that it was drawn from Bag II.",
+      "text_hi": "थلا I में 3 लाल और 4 काली गेंदें हैं जबकि दूसरे थैले II में 5 लाल और 6 काली गेंदें हैं। इनमें से एक थैले से यादृच्छिक रूप से एक गेंद निकाली जाती है और वह लाल पाई जाती है। प्रायिकता ज्ञात कीजिए कि यह गेंद थैले II से निकाली गई थी।",
+      "is_synthetic": true
+    },
+    {
+      "id": 166,
+      "chapter": "Probability",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Analyze",
+      "difficulty": "Medium",
+      "probability_score": 44.64,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Probabilities of solving a specific problem independently by A and B are 1/2 and 1/3 respectively. If both try to solve the problem independently, find the probability that the problem is solved.",
+      "text_hi": "एक विशेष समस्या को स्वतंत्र रूप से हल करने के लिए A और B की प्रायिकताएँ क्रमशः 1/2 और 1/3 हैं। यदि दोनों स्वतंत्र रूप से समस्या को हल करने का प्रयास करते हैं, तो प्रायिकता ज्ञात कीजिए कि समस्या हल हो जाती है।",
+      "is_synthetic": true
+    },
+    {
+      "id": 164,
+      "chapter": "Linear Programming",
+      "marks": 8,
+      "question_type": "Long",
+      "bloom_level": "Create",
+      "difficulty": "Hard",
+      "probability_score": 44.02,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "A cooperative society of farmers has 50 hectares of land to grow two crops A and B. The profit from crops A and B per hectare are estimated as Rs 10,500 and Rs 9,000 respectively. Formulate this as a linear programming problem to maximize total profit, given specific labor and fertilizer constraints.",
+      "text_hi": "किसानों की एक सहकारी समिति के पास दो फसलें A और B उगाने के लिए 50 हेक्टेयर भूमि है। प्रति हेक्टेयर फसल A और B से लाभ का अनुमान क्रमशः 10,500 रुपये और 9,000 रुपये है। कुल लाभ को अधिकतम करने के लिए इसे एक रैखिक प्रोग्रामिंग समस्या के रूप में तैयार करें।",
+      "is_synthetic": true
+    },
+    {
+      "id": 163,
+      "chapter": "Linear Programming",
+      "marks": 5,
+      "question_type": "Long",
+      "bloom_level": "Apply",
+      "difficulty": "Medium",
+      "probability_score": 44.02,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Find the maximum and minimum values of Z = 3x + 9y subject to the constraints: x + 3y <= 60, x + y >= 10, x <= y, x >= 0, y >= 0.",
+      "text_hi": "विरोधों x + 3y <= 60, x + y >= 10, x <= y, x >= 0, y >= 0 के अंतर्गत Z = 3x + 9y का अधिकतम और न्यूनतम मान ज्ञात कीजिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 159,
+      "chapter": "Vectors and Three-Dimensional Geometry",
+      "marks": 2,
+      "question_type": "Very Short",
+      "bloom_level": "Understand",
+      "difficulty": "Easy",
+      "probability_score": 40.08,
+      "probability_tier": "Medium",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Find the angle between two vectors a and b with magnitudes sqrt(3) and 2 respectively having sqrt(6) as their scalar product.",
+      "text_hi": "दो सदिशों a और b, जिनके परिमाण क्रमशः sqrt(3) और 2 हैं तथा उनका अदिश गुणनफल sqrt(6) है, के बीच का कोण ज्ञात कीजिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 157,
+      "chapter": "Algebra",
+      "marks": 2,
+      "question_type": "Very Short",
+      "bloom_level": "Apply",
+      "difficulty": "Medium",
+      "probability_score": 39.47,
+      "probability_tier": "Low",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "If A is a square matrix of order 3 such that |A| = 5, then find the value of |adj A|.",
+      "text_hi": "यदि A कोटि 3 का एक ऐसा वर्ग आव्यूह है कि |A| = 5, तो |adj A| का मान ज्ञात कीजिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 165,
+      "chapter": "Probability",
+      "marks": 2,
+      "question_type": "Very Short",
+      "bloom_level": "Apply",
+      "difficulty": "Easy",
+      "probability_score": 38.04,
+      "probability_tier": "Low",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "If P(A) = 7/13, P(B) = 9/13 and P(A intersection B) = 4/13, evaluate P(A/B).",
+      "text_hi": "यदि P(A) = 7/13, P(B) = 9/13 और P(A intersection B) = 4/13 हो, तो P(A/B) का मान ज्ञात कीजिए।",
+      "is_synthetic": true
+    },
+    {
+      "id": 162,
+      "chapter": "Linear Programming",
+      "marks": 2,
+      "question_type": "Very Short",
+      "bloom_level": "Remember",
+      "difficulty": "Easy",
+      "probability_score": 37.42,
+      "probability_tier": "Low",
+      "repeat_count": 0,
+      "years_asked": [],
+      "text_en": "Define the terms 'objective function', 'constraints', and 'feasible region' in the context of a Linear Programming Problem.",
+      "text_hi": "रैखिक प्रोग्रामिंग समस्या के संदर्भ में 'उद्देश्य फलन', 'विरोधों' और 'सुसंगत क्षेत्र' को परिभाषित कीजिए।",
+      "is_synthetic": true
+    }
+  ],
+  "mock_paper_2027": {
+    "duration": "3 hours 15 minutes",
+    "total_marks": 100,
+    "sections": [
+      {
+        "code": "A",
+        "title": "Multiple Choice Questions (MCQ)",
+        "total_marks": 5,
+        "questions": [
+          {
+            "question_no": "A.1",
+            "marks": 1,
+            "cluster_id": 154,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "A.2",
+            "marks": 1,
+            "cluster_id": 155,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "A.3",
+            "marks": 1,
+            "cluster_id": 151,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "A.4",
+            "marks": 1,
+            "cluster_id": 153,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "A.5",
+            "marks": 1,
+            "cluster_id": 152,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          }
+        ]
+      },
+      {
+        "code": "B",
+        "title": "Very Short Answer Questions",
+        "total_marks": 5,
+        "questions": [
+          {
+            "question_no": "B.1",
+            "marks": 1,
+            "cluster_id": 150,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "B.2",
+            "marks": 1,
+            "cluster_id": 158,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "B.3",
+            "marks": 1,
+            "cluster_id": 161,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "B.4",
+            "marks": 1,
+            "cluster_id": 160,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "B.5",
+            "marks": 1,
+            "cluster_id": 156,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          }
+        ]
+      },
+      {
+        "code": "C",
+        "title": "Short Answer Questions (Type I)",
+        "total_marks": 16,
+        "questions": [
+          {
+            "question_no": "C.1",
+            "marks": 2,
+            "cluster_id": 167,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "C.2",
+            "marks": 2,
+            "cluster_id": 166,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "C.3",
+            "marks": 2,
+            "cluster_id": 164,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "C.4",
+            "marks": 2,
+            "cluster_id": 163,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "C.5",
+            "marks": 2,
+            "cluster_id": 159,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "C.6",
+            "marks": 2,
+            "cluster_id": 157,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "C.7",
+            "marks": 2,
+            "cluster_id": 165,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          },
+          {
+            "question_no": "C.8",
+            "marks": 2,
+            "cluster_id": 162,
+            "or_cluster_id": null,
+            "status": "relaxed:any_available"
+          }
+        ]
+      },
+      {
+        "code": "D",
+        "title": "Short Answer Questions (Type II)",
+        "total_marks": 50,
+        "questions": [
+          {
+            "question_no": "D.1",
+            "marks": 5,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.2",
+            "marks": 5,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.3",
+            "marks": 5,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.4",
+            "marks": 5,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.5",
+            "marks": 5,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.6",
+            "marks": 5,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.7",
+            "marks": 5,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.8",
+            "marks": 5,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.9",
+            "marks": 5,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "D.10",
+            "marks": 5,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          }
+        ]
+      },
+      {
+        "code": "E",
+        "title": "Long Answer Questions (with internal OR)",
+        "total_marks": 24,
+        "questions": [
+          {
+            "question_no": "E.1",
+            "marks": 8,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "E.2",
+            "marks": 8,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          },
+          {
+            "question_no": "E.3",
+            "marks": 8,
+            "cluster_id": null,
+            "or_cluster_id": null,
+            "status": "unfilled"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      "Section A: 5/5 filled (relaxed:any_available).",
+      "Section B: 5/5 filled (relaxed:any_available).",
+      "Section C: 8/8 filled (relaxed:any_available).",
+      "Section D: 0/10 filled (relaxed:partial).",
+      "Section E: 0/3 filled (relaxed:partial)."
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "UP Board 2027 Physics",
+    "slug": "board-exam-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "boardexam",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.upboard.physics2027",
+      "permissions": [
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-audio",
+        {
+          "enableBackgroundPlayback": true
+        }
+      ],
+      "expo-font",
+      "expo-asset"
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "b3129e6d-8ac0-4204-89f0-04f24ae0fda0"
+      }
+    }
+  }
+}

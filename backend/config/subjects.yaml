@@ -1,0 +1,92 @@
+physics:
+  slug: physics
+  code: "151"
+  display_name: "Class 12 Physics"
+  max_marks: 70
+  duration: "3 hours 15 minutes"
+  language_mode: bilingual
+  units:
+    Electrostatics: 8
+    Current Electricity: 7
+    Magnetic Effects of Current and Magnetism: 8
+    Electromagnetic Induction and Alternating Currents: 8
+    Electromagnetic Waves: 4
+    Optics: 13
+    Dual Nature of Matter and Radiation: 6
+    Atoms and Nuclei: 8
+    Electronic Devices: 8
+chemistry:
+  slug: chemistry
+  code: "152"
+  display_name: "Class 12 Chemistry"
+  max_marks: 70
+  duration: "3 hours 15 minutes"
+  language_mode: bilingual
+  units:
+    Solutions: 8
+    Electrochemistry: 7
+    Chemical Kinetics: 7
+    d and f Block Elements: 6
+    Coordination Compounds: 7
+    Haloalkanes and Haloarenes: 7
+    Alcohols, Phenols and Ethers: 7
+    Aldehydes, Ketones and Carboxylic Acids: 8
+    Amines: 6
+    Biomolecules: 7
+biology:
+  slug: biology
+  code: "153"
+  display_name: "Class 12 Biology"
+  max_marks: 70
+  duration: "3 hours 15 minutes"
+  language_mode: bilingual
+  units:
+    Reproduction: 14
+    Genetics and Evolution: 18
+    Biology and Human Welfare: 14
+    Biotechnology and Its Applications: 10
+    Ecology and Environment: 14
+maths:
+  slug: maths
+  code: "131"
+  display_name: "Class 12 Mathematics"
+  max_marks: 100
+  duration: "3 hours 15 minutes"
+  language_mode: bilingual
+  units:
+    Relations and Functions: 10
+    Algebra: 15
+    Calculus: 44
+    Vectors and Three-Dimensional Geometry: 18
+    Linear Programming: 5
+    Probability: 8
+english:
+  slug: english
+  code: "117"
+  display_name: "Class 12 English"
+  max_marks: 100
+  duration: "3 hours 15 minutes"
+  language_mode: en
+  units:
+    Reading Comprehension: 15
+    Writing Skills: 20
+    Grammar: 25
+    Literature - Flamingo (Prose and Poetry): 25
+    Literature - Vistas (Supplementary): 15
+hindi:
+  slug: hindi
+  code: "101/102"
+  display_name: "Class 12 Hindi / General Hindi"
+  max_marks: 100
+  duration: "3 hours 15 minutes"
+  language_mode: hi
+  units:
+    Hindi Gadya Sahitya ka Vikas: 5
+    Hindi Padya Sahitya ka Vikas: 5
+    Gadyansh par Aadharit Prashn: 10
+    Padyansh par Aadharit Prashn: 10
+    Sahityik Parichay evam Kritiyan: 10
+    Kahani evam Khandkavya: 10
+    Sanskrit Digdarshika: 14
+    Vyakaran evam Anuvad: 27
+    Nibandh Lekhan: 9
