@@ -106,6 +106,9 @@ class MockPaper(BaseModel):
 
 class MockRequest(BaseModel):
     subject: str
+    mode: Literal["full", "chapter"] = "full"
+    unit: Optional[str] = None
+    question_count: int = 5
     user_id: Optional[str] = None
     solved_question_ids: List[str] = Field(default_factory=list)
     difficulty_ratios: Dict[str, float] = Field(

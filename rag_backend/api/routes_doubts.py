@@ -1,0 +1,78 @@
+"""Grounded PYQ doubt-solver endpoint with cosine retrieval and Gemini fallback."""
+
+from __future__ import annotations
+
+import os
+from typing import Any, Dict, List, Optional
+
+import numpy as np
+from fastapi import APIRouter, Request
+from pydantic import BaseModel
+
+from rag_backend.api.storage import load_question_bank
+from rag_backend.stage3_dedup_gapfill.embedder import MultilingualEmbedder
+
+router = APIRouter(prefix="/api/v1/doubts", tags=["doubts"])
+
+
+class DoubtRequest(BaseModel):
+    subject: str
+    query: str
+    unit: Optional[str] = None
+    top_k: int = 3
+
+
+def _retrieve_top_k(query: str, items: List[Any], top_k: int, embedder: Any) -> List[Dict[str, Any]]:
+    if not items:
+        return []
+    vecs = embedder.encode([query] + [q.text for q in items])
+    q_vec = vecs[0]
+    doc_vecs = vecs[1:]
+    norms_q = np.linalg.norm(q_vec) or 1.0
+    norms_d = np.where(np.linalg.norm(doc_vecs, axis=1) == 0, 1.0, np.linalg.norm(doc_vecs, axis=1))
+    scores = (doc_vecs @ q_vec) / (norms_d * norms_q)
+    ranked = sorted(zip(items, scores.tolist()), key=lambda p: p[1], reverse=True)[:top_k]
+    citations: List[Dict[str, Any]] = []
+    for item, score in ranked:
+        ref = item.source_refs[0] if item.source_refs else None
+        citations.append({
+            "question_id": item.id,
+            "year": ref.year if ref else "",
+            "set_code": ref.set_code if ref else "",
+            "unit": item.unit,
+            "text": item.text,
+            "answer": item.answer_key.final_answer if item.answer_key else "",
+            "similarity_score": round(max(0.0, float(score)), 3),
+        })
+    return citations
+
+
+@router.post("/ask")
+def ask_doubt(payload: DoubtRequest, request: Request):
+    items = load_question_bank(payload.subject, processed_dir=request.app.state.processed_dir)
+    if payload.unit:
+        u = payload.unit.lower()
+        items = [q for q in items if u in q.unit.lower()]
+    embedder = getattr(request.app.state, "embedder", None) or MultilingualEmbedder()
+    citations = _retrieve_top_k(payload.query, items, max(1, payload.top_k), embedder)
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if api_key and citations:
+        try:
+            from google import genai
+
+            ctx = "\n".join(f"- [{c['question_id']}] {c['text']} (Ans: {c['answer']})" for c in citations)
+            prompt = (
+                f"Answer this UPMSP Class 12 {payload.subject} doubt step-by-step using ONLY the "
+                f"retrieved PYQ bank below.\nDoubt: {payload.query}\nBank:\n{ctx}"
+            )
+            resp = genai.Client(api_key=api_key).models.generate_content(model="gemini-2.5-flash", contents=prompt)
+            return {"answer": resp.text or "", "citations": citations, "grounded": True, "mode": "llm_grounded"}
+        except Exception:
+            pass
+    if citations:
+        fallback = "\n".join(
+            f"{i}. [{c['year']} {c['set_code']}] {c['text']} → {c['answer'] or 'See PYQ solution.'}"
+            for i, c in enumerate(citations, start=1)
+        )
+        return {"answer": fallback, "citations": citations, "grounded": True, "mode": "retrieval_only"}
+    return {"answer": "No matching PYQ found yet for this subject.", "citations": [], "grounded": False, "mode": "empty"}
