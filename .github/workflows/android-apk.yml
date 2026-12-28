@@ -52,6 +52,14 @@ jobs:
             fi
           fi
 
+      - name: Patch foojay-resolver-convention in @react-native/gradle-plugin
+        run: |
+          SETTINGS_KTS="node_modules/@react-native/gradle-plugin/settings.gradle.kts"
+          if [ -f "$SETTINGS_KTS" ]; then
+            sed -i 's|plugins { id("org.gradle.toolchains.foojay-resolver-convention").*|// Removed foojay-resolver-convention (Java 17 already installed by setup-java)|' "$SETTINGS_KTS"
+            echo "Patched $SETTINGS_KTS"
+          fi
+
       - name: Make Gradle executable
         working-directory: mobile/android
         run: chmod +x ./gradlew

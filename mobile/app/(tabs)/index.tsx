@@ -23,7 +23,10 @@ export default function DashboardScreen() {
       <SubjectSwitcher active={activeSlug} onSelect={setActiveSubject} />
 
       <View style={styles.hero}>
-        <Text style={styles.kicker}>UP BOARD {bundle.metadata.target_year} • CODE {subjectMeta.code}</Text>
+        <View style={styles.heroTopRow}>
+          <Text style={styles.kicker}>UP BOARD {bundle.metadata.target_year} • CODE {subjectMeta.code}</Text>
+          <Text style={styles.buildBadge}>RAG v2.0</Text>
+        </View>
         <Text style={styles.title}>Class 12 {subjectMeta.label}</Text>
         <Text style={styles.subtitle}>{maxMarks} Theory Marks • {bundle.mock_paper_2027.duration}</Text>
         <Text style={styles.meta}>
@@ -69,6 +72,8 @@ const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: COLORS.bg },
   content: { padding: 16, paddingBottom: 32, gap: 14 },
   hero: { backgroundColor: COLORS.primary, padding: 18, borderRadius: 16 },
+  heroTopRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
+  buildBadge: { fontSize: 10, fontWeight: '800', color: COLORS.primary, backgroundColor: '#DBEAFE', paddingHorizontal: 8, paddingVertical: 2, borderRadius: 999 },
   kicker: { fontSize: 11, fontWeight: '800', color: '#BFDBFE', letterSpacing: 0.8 },
   title: { fontSize: 26, fontWeight: '800', color: '#FFFFFF', marginTop: 4 },
   subtitle: { fontSize: 14, fontWeight: '600', color: '#E0E7FF', marginTop: 4 },

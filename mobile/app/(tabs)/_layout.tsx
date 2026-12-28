@@ -50,6 +50,24 @@ export default function TabLayout() {
           ),
         }}
       />
+      <Tabs.Screen
+        name="study"
+        options={{
+          title: 'Study Loop',
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="rocket-outline" size={size} color={color ? String(color) : COLORS.muted} />
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="settings"
+        options={{
+          title: 'Settings',
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="settings-outline" size={size} color={color ? String(color) : COLORS.muted} />
+          ),
+        }}
+      />
     </Tabs>
   );
 }

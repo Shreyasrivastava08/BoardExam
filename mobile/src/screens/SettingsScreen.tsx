@@ -29,6 +29,7 @@ export function SettingsScreen() {
   return (
     <ScrollView style={styles.root} contentContainerStyle={styles.content}>
       <Text style={styles.heading}>Cloud Backend &amp; Notebook Settings</Text>
+      <Text style={styles.sub}>Build: RAG v2.0</Text>
       <Text style={styles.label}>Render FastAPI URL</Text>
       <TextInput value={apiUrl} onChangeText={setApiUrl} placeholder="https://upmsp-rag-mock-engine.onrender.com" style={styles.input} />
       <Pressable onPress={() => void handleSaveAndTest()} style={styles.btn}>

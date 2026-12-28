@@ -11,6 +11,9 @@ export default function RootLayout() {
         <StatusBar style="dark" />
         <Stack screenOptions={{ headerShown: false }}>
           <Stack.Screen name="(tabs)" />
+          <Stack.Screen name="drill" options={{ headerShown: true, title: 'Offline Drill' }} />
+          <Stack.Screen name="flashcards" options={{ headerShown: true, title: 'Flashcards' }} />
+          <Stack.Screen name="doubt" options={{ headerShown: true, title: 'Doubt Solver' }} />
         </Stack>
       </RevisionProvider>
     </SubjectProvider>
