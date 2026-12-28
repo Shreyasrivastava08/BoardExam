@@ -11,6 +11,11 @@ export interface StudyPackMcq {
   answer_index: number;
   explanation: string;
   citation?: string;
+  correct_answer?: string;
+  solution_steps?: string[];
+  quick_tip?: string;
+  source_type?: string;
+  verified?: boolean;
 }
 
 export interface StudyPackFlashcard {
@@ -19,6 +24,23 @@ export interface StudyPackFlashcard {
   front: string;
   back: string;
   citation?: string;
+  correct_answer?: string;
+  solution_steps?: string[];
+  quick_tip?: string;
+  source_type?: string;
+  verified?: boolean;
+}
+
+export interface StudyPackDescriptive {
+  id: string;
+  unit: string;
+  marks: number;
+  question: string;
+  correct_answer: string;
+  solution_steps: string[];
+  quick_tip?: string;
+  source_type?: string;
+  verified?: boolean;
 }
 
 export interface MindMapNode {

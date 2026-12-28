@@ -9,7 +9,8 @@ export default function TabLayout() {
       screenOptions={{
         tabBarActiveTintColor: COLORS.primary,
         tabBarInactiveTintColor: COLORS.muted,
-        tabBarStyle: { backgroundColor: COLORS.surface, borderTopColor: COLORS.border },
+        tabBarLabelStyle: { fontSize: 10, fontWeight: '700' },
+        tabBarStyle: { backgroundColor: COLORS.surface, borderTopColor: COLORS.border, paddingBottom: 4 },
         headerStyle: { backgroundColor: COLORS.surface },
         headerTitleStyle: { fontWeight: '800', color: COLORS.ink },
       }}
@@ -17,7 +18,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="index"
         options={{
-          title: 'Dashboard',
+          title: 'Home',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="grid-outline" size={size} color={color ? String(color) : COLORS.muted} />
           ),
@@ -26,7 +27,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="bank"
         options={{
-          title: 'Question Bank',
+          title: 'Bank',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="book-outline" size={size} color={color ? String(color) : COLORS.muted} />
           ),
@@ -35,7 +36,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="mock"
         options={{
-          title: 'Mock Exam',
+          title: 'Mock',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="timer-outline" size={size} color={color ? String(color) : COLORS.muted} />
           ),
@@ -44,7 +45,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="audio"
         options={{
-          title: 'Audio Revision',
+          title: 'Audio',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="headset-outline" size={size} color={color ? String(color) : COLORS.muted} />
           ),
@@ -53,7 +54,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="study"
         options={{
-          title: 'Study Loop',
+          title: 'Study',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="rocket-outline" size={size} color={color ? String(color) : COLORS.muted} />
           ),
@@ -62,7 +63,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="settings"
         options={{
-          title: 'Settings',
+          title: 'Set',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="settings-outline" size={size} color={color ? String(color) : COLORS.muted} />
           ),

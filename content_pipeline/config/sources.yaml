@@ -1,7 +1,6 @@
 # Browser-Editable UPMSP Class 12 (2026-27) Direct PDF Source Registry
 # Edit this file directly in GitHub's web editor to add new public PDF URLs.
-# Supported URLs: direct .pdf links on upmsp.edu.in or public Google Drive share links.
-# Never commit raw PDFs to the repository; GitHub Actions downloads these to /tmp/upmsp_pdfs/.
+# Never commit raw PDFs; GitHub Actions downloads these to /tmp/upmsp_pdfs/.
 
 version: "2026-27"
 auto_discover:
@@ -9,25 +8,147 @@ auto_discover:
   syllabus_page: "https://upmsp.edu.in/Syllabus.html"
   model_paper_page: "https://upmsp.edu.in/ModelPaper.html"
 
-# Entry schema per subject:
-# - category: syllabus | model_papers | pyqs
-# - year: 4-digit year (e.g., 2025, 2026)
-# - set: regional set code (GA..GG) or "all" for syllabus/model papers
-# - url: direct PDF link or public Google Drive link
-# - filename: optional custom filename inside /tmp/upmsp_pdfs/<subject>/<category>/
-
 subjects:
-  151-Physics: []
-  # Example:
-  # - category: pyqs
-  #   year: 2025
-  #   set: GA
-  #   url: "https://example.org/2025_set346GA_pyq.pdf"
-  #   filename: "2025_set346GA_pyq.pdf"
+  151-Physics:
+    - category: pyqs
+      year: 2026
+      set: DU
+      url: "https://image-static.collegedunia.com/public/image/1783687358_up-board-class-12-physics-2026-set-346-du_solutions.pdf"
+      filename: "2026_set346DU_solutions.pdf"
+    - category: pyqs
+      year: 2026
+      set: all
+      url: "https://static.zollege.in/public/image/UP_Board_Class_12_Physics_Question_Paper_2026_with_Solutions_ad798f9bfce8499d28455308516cc901.pdf"
+      filename: "2026_physics_solutions.pdf"
+    - category: pyqs
+      year: 2024
+      set: FV
+      url: "https://image-static.collegedunia.com/public/image/1795089404_up-board-class-12-physics-2024-set-346-fv_questions.pdf"
+      filename: "2024_set346FV_questions.pdf"
+    - category: pyqs
+      year: 2026
+      set: memory
+      url: "https://image-static.collegedunia.com/public/image/UP_Board_Class_12_Physics_Memory_Based_1__25d44a1c07a8ba7c0c6c2988fa4a649b.pdf"
+      filename: "physics_memory_based_1.pdf"
 
-  152-Chemistry: []
-  153-Biology: []
-  131-Math: []
-  117-English: []
-  101-Hindi: []
+  152-Chemistry:
+    - category: pyqs
+      year: 2026
+      set: all
+      url: "https://image-static.collegedunia.com/public/image/UP_Board_Class_12_Chemistry_Question_Paper_2026_with_Solutions_43cb0e3910c1a37393e9782778170384.pdf"
+      filename: "2026_chemistry_solutions.pdf"
+    - category: pyqs
+      year: 2025
+      set: KD
+      url: "https://image-static.collegedunia.com/public/image/1795432163_up-board-class-12-chemistry-2025-set-347-kd_solutions.pdf"
+      filename: "2025_set347KD_solutions.pdf"
+    - category: pyqs
+      year: 2025
+      set: KC
+      url: "https://image-static.collegedunia.com/public/image/1795432119_up-board-class-12-chemistry-2025-set-347-kc_solutions.pdf"
+      filename: "2025_set347KC_solutions.pdf"
+    - category: pyqs
+      year: 2023
+      set: BZ
+      url: "https://image-static.collegedunia.com/public/image/UP_Board_Class_12_Chemistry_Question_Paper_2023_Code_347_BZ_e6bdc2c6d7ccde64d159a0988ec724cf.pdf"
+      filename: "2023_set347BZ_questions.pdf"
+
+  153-Biology:
+    - category: pyqs
+      year: 2026
+      set: EH
+      url: "https://image-static.collegedunia.com/public/image/1790158131_up-board-class-12-biology-2026-set-348-eh_solutions.pdf"
+      filename: "2026_set348EH_solutions.pdf"
+    - category: pyqs
+      year: 2025
+      set: KH
+      url: "https://image-static.collegedunia.com/public/image/1795434517_up-board-class-12-biology-2025-set-348-kh_solutions.pdf"
+      filename: "2025_set348KH_solutions.pdf"
+    - category: pyqs
+      year: 2025
+      set: KL
+      url: "https://image-static.collegedunia.com/public/image/1795431698_up-board-class-12-biology-2025-set-348-kl_solutions.pdf"
+      filename: "2025_set348KL_solutions.pdf"
+    - category: pyqs
+      year: 2025
+      set: KM
+      url: "https://image-static.collegedunia.com/public/image/1795431737_up-board-class-12-biology-2025-set-348-km_solutions.pdf"
+      filename: "2025_set348KM_solutions.pdf"
+    - category: pyqs
+      year: 2024
+      set: GL
+      url: "https://image-static.collegedunia.com/public/image/1795434471_up-board-class-12-biology-2024-set-348-gl_questions.pdf"
+      filename: "2024_set348GL_questions.pdf"
+
+  131-Math:
+    - category: pyqs
+      year: 2026
+      set: CZ
+      url: "https://image-static.collegedunia.com/public/image/1790164584_up-board-class-12-mathematics-2026-set-324-cz_solutions.pdf"
+      filename: "2026_set324CZ_solutions.pdf"
+    - category: pyqs
+      year: 2026
+      set: CX
+      url: "https://image-static.collegedunia.com/public/image/1790077578_up-board-class-12-mathematics-2026-set-324-cx_solutions.pdf"
+      filename: "2026_set324CX_solutions.pdf"
+    - category: pyqs
+      year: 2026
+      set: CY
+      url: "https://image-static.collegedunia.com/public/image/1790150001_up-board-class-12-mathematics-2026-set-324-cy_solutions.pdf"
+      filename: "2026_set324CY_solutions.pdf"
+    - category: pyqs
+      year: 2026
+      set: article
+      url: "https://static.toiimg.com/education/news/photo/128717159.cms"
+      filename: "2026_math_toi_reference.pdf"
+
+  117-English:
+    - category: pyqs
+      year: 2026
+      set: BW
+      url: "https://image-static.collegedunia.com/public/image/1790228171_up-board-class-12-english-2026-set-316-bw_solutions.pdf"
+      filename: "2026_set316BW_solutions.pdf"
+    - category: pyqs
+      year: 2026
+      set: BY
+      url: "https://image-static.collegedunia.com/public/image/1790229228_up-board-class-12-english-2026-set-316-by_solutions.pdf"
+      filename: "2026_set316BY_solutions.pdf"
+    - category: pyqs
+      year: 2025
+      set: HX
+      url: "https://image-static.collegedunia.com/public/image/1797335328_up-board-class-12-english-question-paper-2025-set-316-hx-with-solutions.pdf"
+      filename: "2025_set316HX_solutions.pdf"
+    - category: pyqs
+      year: 2026
+      set: BX
+      url: "https://image-static.collegedunia.com/public/image/1790228173_up-board-class-12-english-2026-set-316-bx_questions.pdf"
+      filename: "2026_set316BX_questions.pdf"
+
+  101-Hindi:
+    - category: pyqs
+      year: 2026
+      set: BH
+      url: "https://image-static.collegedunia.com/public/image/1790260171_up-board-class-12-hindi-general-2026-set-302-bh_solutions.pdf"
+      filename: "2026_set302BH_solutions.pdf"
+    - category: pyqs
+      year: 2026
+      set: BK
+      url: "https://image-static.collegedunia.com/public/image/1790260175_up-board-class-12-hindi-general-2026-set-302-bk_solutions.pdf"
+      filename: "2026_set302BK_solutions.pdf"
+    - category: pyqs
+      year: 2026
+      set: BL
+      url: "https://image-static.collegedunia.com/public/image/1790260177_up-board-class-12-hindi-general-2026-set-302-bl_solutions.pdf"
+      filename: "2026_set302BL_solutions.pdf"
+    - category: pyqs
+      year: 2026
+      set: BH
+      url: "https://image-static.collegedunia.com/public/image/1790260171_up-board-class-12-hindi-general-2026-set-302-bh_questions.pdf"
+      filename: "2026_set302BH_questions.pdf"
+    - category: pyqs
+      year: 2026
+      set: ref
+      url: "https://image-static.collegedunia.com/public/image/44e90eb74768ba0ecc870f88cd6940bb.pdf?page=1"
+      filename: "2026_hindi_reference.pdf"
+
   102-General-Hindi: []

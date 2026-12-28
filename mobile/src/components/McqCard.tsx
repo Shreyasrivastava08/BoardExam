@@ -12,12 +12,16 @@ interface McqCardProps {
 
 export function McqCard({ item, bookmarked, onToggleBookmark, onAnswer }: McqCardProps) {
   const [selected, setSelected] = useState<number | null>(null);
+  const [showSolution, setShowSolution] = useState(false);
 
   const handleSelect = (idx: number) => {
     if (selected !== null) return;
     setSelected(idx);
+    setShowSolution(true);
     onAnswer(item.id, idx === item.answer_index);
   };
+
+  const reveal = selected !== null || showSolution;
 
   return (
     <View style={styles.card}>
@@ -30,16 +34,25 @@ export function McqCard({ item, bookmarked, onToggleBookmark, onAnswer }: McqCar
       <Text style={styles.question}>{item.question}</Text>
       {item.options.map((opt, idx) => {
         const isPicked = selected === idx;
-        const isRight = selected !== null && idx === item.answer_index;
+        const isRight = reveal && idx === item.answer_index;
         const bg = isRight ? COLORS.lowSoft : isPicked ? COLORS.highSoft : COLORS.bg;
         return (
           <Pressable key={idx} onPress={() => handleSelect(idx)} style={[styles.option, { backgroundColor: bg }]}>
-            <Text style={styles.optionText}>{opt}</Text>
+            <Text style={styles.optionText}>{String.fromCharCode(65 + idx)}) {opt}</Text>
           </Pressable>
         );
       })}
-      {selected !== null && (
-        <Text style={styles.explanation}>{item.explanation || 'No explanation provided.'}</Text>
+      <Pressable onPress={() => setShowSolution((s) => !s)} style={styles.toggleBtn}>
+        <Text style={styles.toggleText}>{reveal ? 'Hide Answer & Solution' : 'Show Answer & Solution'}</Text>
+      </Pressable>
+      {reveal && (
+        <View style={styles.solBox}>
+          <Text style={styles.ans}>Answer: {item.correct_answer || item.options[item.answer_index]}</Text>
+          {(item.solution_steps ?? [item.explanation]).map((step, i) => (
+            <Text key={i} style={styles.step}>{i + 1}. {step}</Text>
+          ))}
+          {item.quick_tip ? <Text style={styles.tip}>Tip: {item.quick_tip}</Text> : null}
+        </View>
       )}
     </View>
   );
@@ -53,5 +66,10 @@ const styles = StyleSheet.create({
   question: { fontSize: 15, fontWeight: '600', color: COLORS.ink, marginBottom: 10 },
   option: { padding: 10, borderRadius: 8, marginBottom: 6, borderWidth: 1, borderColor: COLORS.border },
   optionText: { fontSize: 14, color: COLORS.ink },
-  explanation: { fontSize: 13, color: COLORS.muted, marginTop: 6, fontStyle: 'italic' },
+  toggleBtn: { marginTop: 4, paddingVertical: 6 },
+  toggleText: { fontSize: 12, fontWeight: '700', color: COLORS.primary },
+  solBox: { backgroundColor: COLORS.bg, padding: 10, borderRadius: 8, marginTop: 4 },
+  ans: { fontSize: 13, fontWeight: '700', color: COLORS.low, marginBottom: 4 },
+  step: { fontSize: 12, color: COLORS.ink, marginBottom: 2 },
+  tip: { fontSize: 12, color: COLORS.medium, marginTop: 4, fontWeight: '600' },
 });

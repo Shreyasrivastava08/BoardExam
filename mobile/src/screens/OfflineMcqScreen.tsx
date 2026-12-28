@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { McqCard } from '../components/McqCard';
 import {
   OFFLINE_SUBJECT_IDS,
@@ -23,6 +24,7 @@ export function OfflineMcqScreen({ subjectId = 'ALL' }: OfflineMcqScreenProps) {
   const [unitFilter, setUnitFilter] = useState('All');
   const [bookmarks, setBookmarks] = useState<string[]>([]);
   const [stats, setStats] = useState({ attempted: 0, correct: 0 });
+  const [showKey, setShowKey] = useState(false);
 
   useEffect(() => {
     setUnitFilter('All');
@@ -41,6 +43,7 @@ export function OfflineMcqScreen({ subjectId = 'ALL' }: OfflineMcqScreenProps) {
   const labelFor = (id: string) => (id === 'ALL' ? 'All Subjects' : id.replace(/^\d+-/, ''));
 
   return (
+    <SafeAreaView style={styles.root} edges={['left', 'right']}>
     <ScrollView style={styles.root} contentContainerStyle={styles.content}>
       <Text style={styles.heading}>Offline MCQs — {labelFor(selectedSubject)}</Text>
       <Text style={styles.sub}>
@@ -83,7 +86,20 @@ export function OfflineMcqScreen({ subjectId = 'ALL' }: OfflineMcqScreenProps) {
           </View>
         ))}
       </View>
+      <Pressable onPress={() => setShowKey((k) => !k)} style={styles.keyBtn}>
+        <Text style={styles.keyBtnText}>{showKey ? 'Hide Full Answer Key' : 'View Full Answer Key'}</Text>
+      </Pressable>
+      {showKey && (
+        <View style={styles.keyBox}>
+          {visible.map((m, i) => (
+            <Text key={m.id} style={styles.keyRow}>
+              Q{i + 1}: {m.correct_answer || m.options[m.answer_index]}
+            </Text>
+          ))}
+        </View>
+      )}
     </ScrollView>
+    </SafeAreaView>
   );
 }
 
@@ -99,4 +115,8 @@ const styles = StyleSheet.create({
   unitChipActive: { backgroundColor: COLORS.low },
   chipText: { fontSize: 12, fontWeight: '600', color: COLORS.ink },
   chipTextActive: { color: COLORS.surface },
+  keyBtn: { backgroundColor: COLORS.primary, padding: 12, borderRadius: 8, alignItems: 'center', marginTop: 8 },
+  keyBtnText: { color: COLORS.surface, fontWeight: '700', fontSize: 13 },
+  keyBox: { backgroundColor: COLORS.surface, padding: 12, borderRadius: 8, marginTop: 8, borderWidth: 1, borderColor: COLORS.border },
+  keyRow: { fontSize: 12, color: COLORS.ink, marginBottom: 4, fontWeight: '600' },
 });

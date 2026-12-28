@@ -3,7 +3,7 @@
  * Versioned by PACK_VERSION so APK updates refresh packs without wiping bookmarks/queues.
  */
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import type { StudyPackFlashcard, StudyPackMcq } from './studyPackLoader';
+import type { StudyPackDescriptive, StudyPackFlashcard, StudyPackMcq } from './studyPackLoader';
 
 import physicsPack from '../../assets/study_packs/151-Physics.json';
 import chemistryPack from '../../assets/study_packs/152-Chemistry.json';
@@ -12,7 +12,7 @@ import mathPack from '../../assets/study_packs/131-Math.json';
 import englishPack from '../../assets/study_packs/117-English.json';
 import hindiPack from '../../assets/study_packs/101-Hindi.json';
 
-export const PACK_VERSION = '2.0';
+export const PACK_VERSION = '2.0.0';
 const VERSION_KEY = '@boardexam/pack_version';
 const PACK_PREFIX = '@boardexam/packs/';
 const BOOKMARKS_KEY = '@boardexam/bookmarks';
@@ -23,6 +23,7 @@ export interface CachedSubjectPack {
   source?: string;
   mcqs: StudyPackMcq[];
   flashcards: StudyPackFlashcard[];
+  descriptive?: StudyPackDescriptive[];
 }
 
 export const OFFLINE_SUBJECT_IDS = [
@@ -47,11 +48,13 @@ export function getBundledPack(subjectId: string): CachedSubjectPack {
   if (subjectId === 'ALL') {
     const mcqs: StudyPackMcq[] = [];
     const flashcards: StudyPackFlashcard[] = [];
+    const descriptive: StudyPackDescriptive[] = [];
     for (const id of OFFLINE_SUBJECT_IDS) {
       mcqs.push(...BUNDLED_SUBJECT_PACKS[id].mcqs);
       flashcards.push(...BUNDLED_SUBJECT_PACKS[id].flashcards);
+      descriptive.push(...(BUNDLED_SUBJECT_PACKS[id].descriptive ?? []));
     }
-    return { subjectId: 'ALL', source: 'practice', mcqs, flashcards };
+    return { subjectId: 'ALL', source: 'practice', mcqs, flashcards, descriptive };
   }
   return BUNDLED_SUBJECT_PACKS[subjectId] ?? BUNDLED_SUBJECT_PACKS['151-Physics'];
 }

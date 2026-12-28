@@ -1,77 +1,89 @@
-import React from 'react';
-import { ScrollView, StyleSheet, Text, View } from 'react-native';
-import { EmptySubjectState } from '@/components/EmptySubjectState';
-import { ExamTimer } from '@/components/ExamTimer';
+import React, { useMemo, useState } from 'react';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSubject } from '@/context/SubjectContext';
+import { MockExamScreen } from '@/screens/MockExamScreen';
+import { MockReviewScreen } from '@/screens/MockReviewScreen';
+import type { MockPaper, MockQuestion } from '@/services/mockEngineClient';
+import { getBundledPack } from '@/services/offlinePackStore';
 import { COLORS } from '@/theme';
 
-export default function MockExamScreen() {
-  const { subjectMeta, bundle, questionsById } = useSubject();
-  const mock = bundle.mock_paper_2027;
+const SLUG_TO_PACK_ID: Record<string, string> = {
+  physics: '151-Physics',
+  chemistry: '152-Chemistry',
+  biology: '153-Biology',
+  maths: '131-Math',
+  english: '117-English',
+  hindi: '101-Hindi',
+};
 
-  if (mock.sections.length === 0) {
+function buildOfflineMock(packId: string): MockPaper {
+  const pack = getBundledPack(packId);
+  const toMockQ = (id: string, unit: string, text: string, marks: number, qType: string, ans: string, steps: string[], verified: boolean): MockQuestion => ({
+    id, cluster_id: `cls-${id}`, subject: packId, text, marks, unit, question_type: qType,
+    bloom_level: 'Understand', difficulty: 'Medium', is_synthetic: true,
+    answer_key: {
+      steps: steps.map((s, i) => ({ step_number: i + 1, explanation: s, formula_or_equation: '', step_marks: 1 })),
+      final_answer: ans,
+      is_numerical: false,
+      verification: { status: verified ? 'verified' : 'not_applicable', verifier_method: verified ? 'sympy' : 'none', notes: '' },
+    },
+  });
+  const secA = pack.mcqs.slice(0, 6).map((m) =>
+    toMockQ(m.id, m.unit, m.question, 1, 'mcq', m.correct_answer || m.options[m.answer_index], m.solution_steps ?? [m.explanation], !!m.verified)
+  );
+  const desc = pack.descriptive ?? [];
+  const orPair = desc.length >= 2
+    ? [{
+        slot_number: 1,
+        marks: desc[0].marks,
+        primary: toMockQ(desc[0].id, desc[0].unit, desc[0].question, desc[0].marks, 'long', desc[0].correct_answer, desc[0].solution_steps, !!desc[0].verified),
+        alternative: toMockQ(desc[1].id, desc[1].unit, desc[1].question, desc[1].marks, 'long', desc[1].correct_answer, desc[1].solution_steps, !!desc[1].verified),
+      }]
+    : [];
+  const totalMarks = secA.reduce((a, b) => a + b.marks, 0) + (orPair[0]?.marks ?? 0);
+  return {
+    paper_id: `offline-${packId}`,
+    subject: packId,
+    total_marks: totalMarks,
+    total_minutes: 195,
+    reading_minutes: 15,
+    writing_minutes: 180,
+    negative_marking: 0,
+    sections: [
+      { code: 'A', title: 'Multiple Choice Questions', question_type: 'mcq', marks_per_question: 1, total_marks: secA.length, questions: secA, or_slots: [] },
+      ...(orPair.length ? [{ code: 'E', title: 'Long Answer (Internal OR)', question_type: 'long', marks_per_question: orPair[0].marks, total_marks: orPair[0].marks, questions: [], or_slots: orPair }] : []),
+    ],
+    difficulty_summary: { Medium: secA.length + orPair.length * 2 },
+    unit_coverage: {},
+  };
+}
+
+export default function MockTab() {
+  const { activeSlug } = useSubject();
+  const packId = SLUG_TO_PACK_ID[activeSlug] ?? '151-Physics';
+  const paper = useMemo(() => buildOfflineMock(packId), [packId]);
+  const [submitted, setSubmitted] = useState<MockPaper | null>(null);
+
+  if (submitted) {
     return (
-      <View style={styles.emptyWrap}>
-        <ExamTimer />
-        <EmptySubjectState subjectLabel={subjectMeta.label} />
-      </View>
+      <SafeAreaView style={styles.safe} edges={['left', 'right']}>
+        <Pressable onPress={() => setSubmitted(null)} style={styles.backBtn}>
+          <Text style={styles.backText}>← Retake Timed Mock</Text>
+        </Pressable>
+        <MockReviewScreen paper={submitted} />
+      </SafeAreaView>
     );
   }
-
   return (
-    <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
-      <ExamTimer />
-      <View style={styles.banner}>
-        <Text style={styles.bannerTitle}>{subjectMeta.label} — Predicted 2027 Mock Paper</Text>
-        <Text style={styles.bannerSub}>Max Marks: {mock.total_marks} • Duration: {mock.duration}</Text>
-      </View>
-
-      {mock.sections.map((section) => (
-        <View key={section.code} style={styles.sectionCard}>
-          <View style={styles.sectionHeader}>
-            <Text style={styles.sectionTitle}>Section {section.code}: {section.title}</Text>
-            <Text style={styles.sectionMarks}>{section.total_marks}m</Text>
-          </View>
-          {section.questions.map((slot) => {
-            const primary = slot.cluster_id !== null ? questionsById[slot.cluster_id] : undefined;
-            const alt = slot.or_cluster_id !== null ? questionsById[slot.or_cluster_id] : undefined;
-            return (
-              <View key={slot.question_no} style={styles.slot}>
-                <Text style={styles.qNo}>Q{slot.question_no} [{slot.marks}m]</Text>
-                <Text style={styles.qText}>
-                  {primary ? primary.text_en || primary.text_hi : 'Unfilled slot (add more PYQs).'}
-                </Text>
-                {primary?.text_hi && primary.text_en ? <Text style={styles.qHi}>{primary.text_hi}</Text> : null}
-                {alt ? (
-                  <View style={styles.orBox}>
-                    <Text style={styles.orLabel}>OR</Text>
-                    <Text style={styles.qText}>{alt.text_en || alt.text_hi}</Text>
-                  </View>
-                ) : null}
-              </View>
-            );
-          })}
-        </View>
-      ))}
-    </ScrollView>
+    <SafeAreaView style={styles.safe} edges={['left', 'right']}>
+      <MockExamScreen paper={paper} onSubmitPaper={(p) => setSubmitted(p)} />
+    </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
-  screen: { flex: 1, backgroundColor: COLORS.bg },
-  emptyWrap: { flex: 1, backgroundColor: COLORS.bg, padding: 14 },
-  content: { padding: 14, paddingBottom: 32 },
-  banner: { backgroundColor: COLORS.primarySoft, padding: 12, borderRadius: 10, marginBottom: 14, borderWidth: 1, borderColor: '#93C5FD' },
-  bannerTitle: { fontSize: 16, fontWeight: '800', color: COLORS.primary },
-  bannerSub: { fontSize: 12, fontWeight: '600', color: COLORS.ink, marginTop: 2 },
-  sectionCard: { backgroundColor: COLORS.surface, borderRadius: 12, padding: 14, marginBottom: 12, borderWidth: 1, borderColor: COLORS.border },
-  sectionHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 10, paddingBottom: 8, borderBottomWidth: 1, borderBottomColor: COLORS.bg },
-  sectionTitle: { flex: 1, fontSize: 14, fontWeight: '800', color: COLORS.ink, paddingRight: 8 },
-  sectionMarks: { fontSize: 13, fontWeight: '800', color: COLORS.primary },
-  slot: { paddingVertical: 8, borderBottomWidth: 1, borderBottomColor: COLORS.bg },
-  qNo: { fontSize: 12, fontWeight: '800', color: COLORS.primary, marginBottom: 2 },
-  qText: { fontSize: 14, lineHeight: 20, color: COLORS.ink, fontWeight: '500' },
-  qHi: { fontSize: 13, lineHeight: 19, color: COLORS.muted, marginTop: 3 },
-  orBox: { marginTop: 6, paddingTop: 6, borderTopWidth: 1, borderTopColor: COLORS.slateSoft },
-  orLabel: { fontSize: 11, fontWeight: '800', color: COLORS.medium, marginBottom: 2 },
+  safe: { flex: 1, backgroundColor: COLORS.bg },
+  backBtn: { padding: 10, backgroundColor: COLORS.surface, borderBottomWidth: 1, borderBottomColor: COLORS.border },
+  backText: { fontSize: 13, fontWeight: '700', color: COLORS.primary },
 });
