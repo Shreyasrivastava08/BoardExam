@@ -1,0 +1,74 @@
+name: Generate All UPMSP RAG Mocks
+
+on:
+  workflow_dispatch:
+    inputs:
+      subjects:
+        description: "Subjects to generate ('all' or comma-separated IDs)"
+        required: true
+        default: "all"
+        type: string
+      mocks_per_subject:
+        description: "Number of unique full-length mocks per subject"
+        required: true
+        default: 5
+        type: number
+      export_pdfs:
+        description: "Upload printable mock booklets (generated_mocks/) as artifact"
+        required: true
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  generate-mocks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install pyyaml pydantic python-dotenv requests sympy pypdf google-genai
+
+      - name: Generate multi-subject RAG mocks
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python -m tools.mock_factory.cli generate \
+            --subjects "${{ inputs.subjects }}" \
+            --mocks-per-subject "${{ inputs.mocks_per_subject }}"
+
+      - name: Sync static mobile registry
+        run: python tools/sync_mobile_registry.py
+
+      - name: Validate zero missing answers and exact mark totals
+        run: python -m tools.mock_factory.cli validate
+
+      - name: Upload printable mock booklets as artifact
+        if: ${{ inputs.export_pdfs }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: generated-mocks-pdfs
+          path: generated_mocks/
+          if-no-files-found: ignore
+
+      - name: Clean ephemeral caches
+        if: always()
+        run: rm -rf tmp_papers generated_mocks
+
+      - name: Auto-commit lightweight JSON packs and registry
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mobile/assets/mock_banks/ mobile/assets/study_packs/ mobile/src/data/generatedMockRegistry.ts rag_backend/data/corpus/
+          if ! git diff --cached --quiet; then
+            git commit -m "feat(mocks): regenerate ${{ inputs.mocks_per_subject }} mocks/subject (${{ inputs.subjects }})"
+            git push
+          fi
