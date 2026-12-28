@@ -1,0 +1,43 @@
+{
+  "subjectId": "152-Chemistry",
+  "source": "practice",
+  "mcqs": [
+    { "id": "chm-p-01", "unit": "Solutions", "question": "Unit of molarity (मोलरता) is:", "options": ["mol / L", "mol / kg", "g / L", "Dimensionless"], "answer_index": 0, "explanation": "Molarity = moles of solute / volume of solution in litres." },
+    { "id": "chm-p-02", "unit": "Solutions", "question": "Which concentration term is independent of temperature?", "options": ["Molarity", "Normality", "Molality", "Formality"], "answer_index": 2, "explanation": "Molality depends on mass of solvent, not volume." },
+    { "id": "chm-p-03", "unit": "Solutions", "question": "Colligative properties depend on:", "options": ["Nature of solute", "Number of solute particles", "Colour of solution", "Density of solute"], "answer_index": 1, "explanation": "All colligative properties depend solely on particle count." },
+    { "id": "chm-p-04", "unit": "Electrochemistry", "question": "SI unit of molar conductivity Λm is:", "options": ["S m² mol⁻¹", "S m⁻¹", "Ohm m", "V / m"], "answer_index": 0, "explanation": "Λm = κ / c ⇒ S m² mol⁻¹." },
+    { "id": "chm-p-05", "unit": "Electrochemistry", "question": "In a galvanic cell, oxidation occurs at the:", "options": ["Cathode", "Anode", "Salt bridge", "Electrolyte"], "answer_index": 1, "explanation": "Loss of electrons (oxidation) always happens at the anode." },
+    { "id": "chm-p-06", "unit": "Electrochemistry", "question": "Faraday constant F equals approximately:", "options": ["96500 C/mol", "6.022 × 10²³ C", "8.314 J/mol·K", "1.6 × 10⁻¹⁹ C"], "answer_index": 0, "explanation": "Charge of 1 mole of electrons ≈ 96485 C/mol." },
+    { "id": "chm-p-07", "unit": "Chemical Kinetics", "question": "Unit of rate constant for a first-order reaction is:", "options": ["s⁻¹", "mol L⁻¹ s⁻¹", "L mol⁻¹ s⁻¹", "L² mol⁻² s⁻¹"], "answer_index": 0, "explanation": "For n = 1, unit of k = time⁻¹ = s⁻¹." },
+    { "id": "chm-p-08", "unit": "Chemical Kinetics", "question": "Half-life of a first-order reaction is:", "options": ["0.693 / k", "k / 0.693", "[A]₀ / 2k", "1 / k[A]₀"], "answer_index": 0, "explanation": "t₁/₂ = ln(2)/k ≈ 0.693/k, independent of initial concentration." },
+    { "id": "chm-p-09", "unit": "Chemical Kinetics", "question": "A catalyst increases reaction rate by:", "options": ["Increasing ΔH", "Lowering activation energy", "Raising temperature", "Changing equilibrium constant"], "answer_index": 1, "explanation": "Catalysts provide an alternative pathway with lower Ea." },
+    { "id": "chm-p-10", "unit": "d & f Block", "question": "Which transition metal ion is colourless in aqueous solution?", "options": ["Cu²⁺", "Fe³⁺", "Sc³⁺", "Ni²⁺"], "answer_index": 2, "explanation": "Sc³⁺ has a d⁰ configuration, so no d-d transitions occur." },
+    { "id": "chm-p-11", "unit": "d & f Block", "question": "General electronic configuration of d-block elements is:", "options": ["(n-1)d¹⁻¹⁰ ns¹⁻²", "ns² np⁶", "(n-2)f¹⁻¹⁴ ns²", "ns¹"], "answer_index": 0, "explanation": "Electrons progressively fill the penultimate (n-1)d subshell." },
+    { "id": "chm-p-12", "unit": "Coordination Compounds", "question": "Coordination number of Fe in [Fe(CN)₆]⁴⁻ is:", "options": ["2", "4", "6", "8"], "answer_index": 2, "explanation": "Six monodentate CN⁻ ligands coordinate to Fe²⁺." },
+    { "id": "chm-p-13", "unit": "Coordination Compounds", "question": "Which ligand is bidentate?", "options": ["NH₃", "Cl⁻", "en (ethylenediamine)", "H₂O"], "answer_index": 2, "explanation": "Ethylenediamine has two donor nitrogen atoms." },
+    { "id": "chm-p-14", "unit": "Haloalkanes", "question": "SN2 mechanism proceeds via a:", "options": ["Carbocation", "Carbanion", "Transition state", "Free radical"], "answer_index": 2, "explanation": "SN2 is a single-step concerted reaction with inversion." },
+    { "id": "chm-p-15", "unit": "Alcohols & Phenols", "question": "Lucas test is used to distinguish between:", "options": ["Aldehydes and ketones", "1°, 2°, 3° alcohols", "Amines", "Acids and esters"], "answer_index": 1, "explanation": "3° alcohols give immediate turbidity with conc. HCl + ZnCl₂." },
+    { "id": "chm-p-16", "unit": "Alcohols & Phenols", "question": "Reimer-Tiemann reaction converts phenol into:", "options": ["Benzoic acid", "Salicylaldehyde", "Aniline", "Benzene"], "answer_index": 1, "explanation": "Phenol + CHCl₃/aq. NaOH yields ortho-hydroxybenzaldehyde." },
+    { "id": "chm-p-17", "unit": "Aldehydes & Ketones", "question": "Tollens' reagent gives silver mirror test with:", "options": ["Aldehydes", "Ketones", "Alcohols", "Alkanes"], "answer_index": 0, "explanation": "Aldehydes are oxidized to carboxylate while reducing Ag⁺ to Ag." },
+    { "id": "chm-p-18", "unit": "Aldehydes & Ketones", "question": "Aldehydes lacking α-hydrogen undergo:", "options": ["Aldol condensation", "Cannizzaro reaction", "Wurtz reaction", "Kolbe reaction"], "answer_index": 1, "explanation": "Cannizzaro is disproportionation in strong base." },
+    { "id": "chm-p-19", "unit": "Amines", "question": "Hinsberg reagent used to distinguish amines is:", "options": ["Benzenesulphonyl chloride", "Acetyl chloride", "Sodium nitrite", "Chloroform"], "answer_index": 0, "explanation": "C₆H₅SO₂Cl reacts differently with 1°, 2°, and 3° amines." },
+    { "id": "chm-p-20", "unit": "Biomolecules", "question": "Deficiency of Vitamin C causes:", "options": ["Rickets", "Scurvy", "Beriberi", "Night blindness"], "answer_index": 1, "explanation": "Vitamin C (ascorbic acid) deficiency causes scurvy." }
+  ],
+  "flashcards": [
+    { "id": "chm-fc-01", "unit": "Solutions", "front": "Raoult's Law", "back": "p_i = p_i° · x_i (partial pressure proportional to mole fraction)" },
+    { "id": "chm-fc-02", "unit": "Solutions", "front": "Osmotic Pressure Formula", "back": "π = i C R T" },
+    { "id": "chm-fc-03", "unit": "Electrochemistry", "front": "Nernst Equation (298 K)", "back": "E = E° - (0.059/n) log Q" },
+    { "id": "chm-fc-04", "unit": "Electrochemistry", "front": "Kohlrausch's Law", "back": "Λm° = ν₊λ₊° + ν₋λ₋°" },
+    { "id": "chm-fc-05", "unit": "Chemical Kinetics", "front": "First-Order Integrated Law", "back": "k = (2.303/t) log([R]₀ / [R])" },
+    { "id": "chm-fc-06", "unit": "Chemical Kinetics", "front": "Arrhenius Equation", "back": "k = A · exp(-Ea / RT)" },
+    { "id": "chm-fc-07", "unit": "d & f Block", "front": "Spin-Only Magnetic Moment", "back": "μ = √(n(n + 2)) BM" },
+    { "id": "chm-fc-08", "unit": "d & f Block", "front": "Lanthanoid Contraction", "back": "Steady decrease in atomic/ionic radii across lanthanoids due to poor 4f shielding." },
+    { "id": "chm-fc-09", "unit": "Coordination Compounds", "front": "Werner's Theory", "back": "Primary valency = oxidation state; secondary valency = coordination number." },
+    { "id": "chm-fc-10", "unit": "Haloalkanes", "front": "SN1 vs SN2 Order", "back": "SN1: 3° > 2° > 1° (racemization); SN2: 1° > 2° > 3° (inversion)." },
+    { "id": "chm-fc-11", "unit": "Alcohols & Phenols", "front": "Kolbe's Reaction", "back": "Sodium phenoxide + CO₂ → Salicylic acid." },
+    { "id": "chm-fc-12", "unit": "Aldehydes & Ketones", "front": "Fehling's Test", "back": "Aliphatic aldehydes give brick-red Cu₂O precipitate." },
+    { "id": "chm-fc-13", "unit": "Amines", "front": "Gabriel Phthalimide Synthesis", "back": "Prepares pure primary aliphatic amines." },
+    { "id": "chm-fc-14", "unit": "Biomolecules", "front": "Peptide Bond", "back": "-CO-NH- amide linkage connecting amino acids in proteins." },
+    { "id": "chm-fc-15", "unit": "Biomolecules", "front": "DNA Base Pairing", "back": "A = T (2 H-bonds), G ≡ C (3 H-bonds)." }
+  ]
+}

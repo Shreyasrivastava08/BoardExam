@@ -1,10 +1,18 @@
 /**
- * Offline study pack store backed by AsyncStorage with 151-Physics fallback data.
- * Versioned by manifest string so APK updates refresh packs without wiping progress.
+ * Offline study pack store backed by AsyncStorage with static Metro-safe JSON imports.
+ * Versioned by PACK_VERSION so APK updates refresh packs without wiping bookmarks/queues.
  */
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import type { StudyPackFlashcard, StudyPackMcq } from './studyPackLoader';
 
+import physicsPack from '../../assets/study_packs/151-Physics.json';
+import chemistryPack from '../../assets/study_packs/152-Chemistry.json';
+import biologyPack from '../../assets/study_packs/153-Biology.json';
+import mathPack from '../../assets/study_packs/131-Math.json';
+import englishPack from '../../assets/study_packs/117-English.json';
+import hindiPack from '../../assets/study_packs/101-Hindi.json';
+
+export const PACK_VERSION = '2.0';
 const VERSION_KEY = '@boardexam/pack_version';
 const PACK_PREFIX = '@boardexam/packs/';
 const BOOKMARKS_KEY = '@boardexam/bookmarks';
@@ -12,43 +20,53 @@ const REVIEW_QUEUE_PREFIX = '@boardexam/flashcard_queue/';
 
 export interface CachedSubjectPack {
   subjectId: string;
+  source?: string;
   mcqs: StudyPackMcq[];
   flashcards: StudyPackFlashcard[];
 }
 
-export const FALLBACK_PHYSICS_PACK: CachedSubjectPack = {
-  subjectId: '151-Physics',
-  mcqs: [
-    {
-      id: 'phy-sample-001',
-      unit: 'Electrostatics',
-      question: 'What is the SI unit of electric flux?',
-      options: ['N m² / C', 'J / C', 'V / m', 'C / m²'],
-      answer_index: 0,
-      explanation: 'Electric flux Φ = E · A, so unit is (N/C)·m² = N m²/C.',
-    },
-    {
-      id: 'phy-sample-002',
-      unit: 'Optics',
-      question: 'Which phenomenon explains the splitting of white light in a prism?',
-      options: ['Interference', 'Dispersion', 'Polarization', 'Diffraction'],
-      answer_index: 1,
-      explanation: 'Refractive index depends on wavelength, causing dispersion.',
-    },
-  ],
-  flashcards: [
-    { id: 'phy-fc-001', unit: 'Electrostatics', front: "Gauss's Law", back: 'Φ = ∮ E·dA = q_enclosed / ε₀' },
-    { id: 'phy-fc-002', unit: 'Optics', front: "Snell's Law", back: 'n₁ sin(i) = n₂ sin(r)' },
-  ],
+export const OFFLINE_SUBJECT_IDS = [
+  '151-Physics',
+  '152-Chemistry',
+  '153-Biology',
+  '131-Math',
+  '117-English',
+  '101-Hindi',
+] as const;
+
+export const BUNDLED_SUBJECT_PACKS: Record<string, CachedSubjectPack> = {
+  '151-Physics': physicsPack as CachedSubjectPack,
+  '152-Chemistry': chemistryPack as CachedSubjectPack,
+  '153-Biology': biologyPack as CachedSubjectPack,
+  '131-Math': mathPack as CachedSubjectPack,
+  '117-English': englishPack as CachedSubjectPack,
+  '101-Hindi': hindiPack as CachedSubjectPack,
 };
 
-export async function hydrateOfflinePack(subjectId: string, version = '1.0', seed?: CachedSubjectPack): Promise<CachedSubjectPack> {
+export function getBundledPack(subjectId: string): CachedSubjectPack {
+  if (subjectId === 'ALL') {
+    const mcqs: StudyPackMcq[] = [];
+    const flashcards: StudyPackFlashcard[] = [];
+    for (const id of OFFLINE_SUBJECT_IDS) {
+      mcqs.push(...BUNDLED_SUBJECT_PACKS[id].mcqs);
+      flashcards.push(...BUNDLED_SUBJECT_PACKS[id].flashcards);
+    }
+    return { subjectId: 'ALL', source: 'practice', mcqs, flashcards };
+  }
+  return BUNDLED_SUBJECT_PACKS[subjectId] ?? BUNDLED_SUBJECT_PACKS['151-Physics'];
+}
+
+export async function hydrateOfflinePack(
+  subjectId: string,
+  version = PACK_VERSION,
+  seed?: CachedSubjectPack
+): Promise<CachedSubjectPack> {
   const savedVersion = await AsyncStorage.getItem(VERSION_KEY);
   const raw = await AsyncStorage.getItem(`${PACK_PREFIX}${subjectId}`);
   if (raw && savedVersion === version) {
     return JSON.parse(raw) as CachedSubjectPack;
   }
-  const nextPack = seed ?? FALLBACK_PHYSICS_PACK;
+  const nextPack = seed ?? getBundledPack(subjectId);
   await AsyncStorage.setItem(`${PACK_PREFIX}${subjectId}`, JSON.stringify(nextPack));
   await AsyncStorage.setItem(VERSION_KEY, version);
   return nextPack;
@@ -71,7 +89,11 @@ export async function getReviewQueue(subjectId: string): Promise<string[]> {
   return raw ? (JSON.parse(raw) as string[]) : [];
 }
 
-export async function updateReviewQueue(subjectId: string, cardId: string, reviewAgain: boolean): Promise<string[]> {
+export async function updateReviewQueue(
+  subjectId: string,
+  cardId: string,
+  reviewAgain: boolean
+): Promise<string[]> {
   const current = await getReviewQueue(subjectId);
   const next = reviewAgain
     ? Array.from(new Set([...current, cardId]))

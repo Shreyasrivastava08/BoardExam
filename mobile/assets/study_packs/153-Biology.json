@@ -1,0 +1,43 @@
+{
+  "subjectId": "153-Biology",
+  "source": "practice",
+  "mcqs": [
+    { "id": "bio-p-01", "unit": "Reproduction", "question": "Double fertilization is a characteristic feature of:", "options": ["Gymnosperms", "Angiosperms", "Bryophytes", "Algae"], "answer_index": 1, "explanation": "One male gamete fuses with egg (syngamy), the other with polar nuclei (triple fusion)." },
+    { "id": "bio-p-02", "unit": "Reproduction", "question": "The nutritive layer of the anther wall is:", "options": ["Epidermis", "Endothecium", "Tapetum", "Middle layer"], "answer_index": 2, "explanation": "Tapetum nourishes developing pollen grains." },
+    { "id": "bio-p-03", "unit": "Reproduction", "question": "Site of fertilization in humans is the:", "options": ["Uterus", "Fallopian tube (ampulla)", "Ovary", "Cervix"], "answer_index": 1, "explanation": "Fertilization takes place in the ampullary region of the oviduct." },
+    { "id": "bio-p-04", "unit": "Reproduction", "question": "Hormone responsible for ovulation is:", "options": ["FSH", "LH surge", "Progesterone", "Oxytocin"], "answer_index": 1, "explanation": "Rapid rise in LH triggers rupture of Graafian follicle." },
+    { "id": "bio-p-05", "unit": "Genetics", "question": "Mendel's monohybrid phenotypic ratio in F2 generation is:", "options": ["1:2:1", "3:1", "9:3:3:1", "1:1"], "answer_index": 1, "explanation": "Three dominant to one recessive phenotype." },
+    { "id": "bio-p-06", "unit": "Genetics", "question": "Which codon acts as the start codon in translation?", "options": ["UAA", "UAG", "AUG", "UGA"], "answer_index": 2, "explanation": "AUG initiates translation and codes for methionine." },
+    { "id": "bio-p-07", "unit": "Genetics", "question": "DNA replication is described as:", "options": ["Conservative", "Semi-conservative", "Dispersive", "Random"], "answer_index": 1, "explanation": "Proven by Meselson and Stahl using ¹⁵N/¹⁴N." },
+    { "id": "bio-p-08", "unit": "Genetics", "question": "Down's syndrome is caused by:", "options": ["Trisomy 21", "Monosomy X", "XXY", "Trisomy 18"], "answer_index": 0, "explanation": "An extra copy of chromosome 21 causes Down's syndrome." },
+    { "id": "bio-p-09", "unit": "Human Welfare", "question": "Malaria is transmitted by the female:", "options": ["Aedes mosquito", "Anopheles mosquito", "Culex mosquito", "Housefly"], "answer_index": 1, "explanation": "Female Anopheles transmits Plasmodium." },
+    { "id": "bio-p-10", "unit": "Human Welfare", "question": "Antibody most abundant in human colostrum is:", "options": ["IgG", "IgA", "IgM", "IgE"], "answer_index": 1, "explanation": "IgA provides passive immunity to newborns." },
+    { "id": "bio-p-11", "unit": "Human Welfare", "question": "Nitrogen-fixing symbiotic bacterium in legume root nodules is:", "options": ["Azotobacter", "Rhizobium", "Bacillus", "E. coli"], "answer_index": 1, "explanation": "Rhizobium fixes atmospheric N₂ inside legume nodules." },
+    { "id": "bio-p-12", "unit": "Biotechnology", "question": "Restriction enzymes are also called:", "options": ["Molecular glue", "Molecular scissors", "Vectors", "Probes"], "answer_index": 1, "explanation": "They cut DNA at specific palindromic recognition sites." },
+    { "id": "bio-p-13", "unit": "Biotechnology", "question": "Enzyme used to amplify DNA in PCR is:", "options": ["DNA ligase", "Taq polymerase", "RNA polymerase", "Helicase"], "answer_index": 1, "explanation": "Thermostable Taq polymerase survives high denaturation temperatures." },
+    { "id": "bio-p-14", "unit": "Biotechnology", "question": "Bt cotton is resistant to:", "options": ["Fungi", "Bollworm insects", "Viruses", "Nematodes"], "answer_index": 1, "explanation": "Contains cry gene from Bacillus thuringiensis." },
+    { "id": "bio-p-15", "unit": "Biotechnology", "question": "First human protein produced using recombinant DNA technology was:", "options": ["Interferon", "Insulin (Humulin)", "Growth hormone", "Erythropoietin"], "answer_index": 1, "explanation": "Eli Lilly produced human insulin in E. coli." },
+    { "id": "bio-p-16", "unit": "Ecology", "question": "Energy pyramid in any ecosystem is always:", "options": ["Inverted", "Upright", "Spindle-shaped", "Horizontal"], "answer_index": 1, "explanation": "Energy decreases at each successive trophic level." },
+    { "id": "bio-p-17", "unit": "Ecology", "question": "According to Lindeman's law, energy transferred to the next trophic level is:", "options": ["1%", "10%", "50%", "90%"], "answer_index": 1, "explanation": "Only about 10% of energy moves upward; 90% is lost as heat." },
+    { "id": "bio-p-18", "unit": "Ecology", "question": "In-situ conservation includes:", "options": ["Zoos", "Botanical gardens", "National parks", "Seed banks"], "answer_index": 2, "explanation": "Protecting organisms within their natural habitat." },
+    { "id": "bio-p-19", "unit": "Ecology", "question": "Main greenhouse gas responsible for global warming is:", "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Argon"], "answer_index": 2, "explanation": "CO₂ accounts for the largest share of anthropogenic warming." },
+    { "id": "bio-p-20", "unit": "Ecology", "question": "Ozone layer depletion is mainly caused by:", "options": ["CO₂", "CFCs", "SO₂", "CH₄"], "answer_index": 1, "explanation": "Chlorofluorocarbons release chlorine radicals that destroy O₃." }
+  ],
+  "flashcards": [
+    { "id": "bio-fc-01", "unit": "Reproduction", "front": "Triple Fusion", "back": "Second male gamete + 2 polar nuclei → triploid endosperm (3n)." },
+    { "id": "bio-fc-02", "unit": "Reproduction", "front": "Spermiogenesis", "back": "Transformation of spermatids into motile spermatozoa." },
+    { "id": "bio-fc-03", "unit": "Genetics", "front": "Central Dogma", "back": "DNA → (Transcription) → mRNA → (Translation) → Protein." },
+    { "id": "bio-fc-04", "unit": "Genetics", "front": "Stop Codons", "back": "UAA, UAG, UGA (do not code for any amino acid)." },
+    { "id": "bio-fc-05", "unit": "Genetics", "front": "Hardy-Weinberg Equation", "back": "p² + 2pq + q² = 1" },
+    { "id": "bio-fc-06", "unit": "Genetics", "front": "Lac Operon", "back": "Inducible operon switched ON by lactose (inducer)." },
+    { "id": "bio-fc-07", "unit": "Human Welfare", "front": "Active vs Passive Immunity", "back": "Active: body makes antibodies. Passive: ready-made antibodies received (e.g., IgA)." },
+    { "id": "bio-fc-08", "unit": "Human Welfare", "front": "BOD (Biochemical Oxygen Demand)", "back": "Measure of organic pollution; higher BOD = more polluted water." },
+    { "id": "bio-fc-09", "unit": "Biotechnology", "front": "PCR 3 Steps", "back": "Denaturation → Annealing → Extension." },
+    { "id": "bio-fc-10", "unit": "Biotechnology", "front": "Gel Electrophoresis", "back": "Separates DNA fragments by size; smaller fragments move farther toward anode." },
+    { "id": "bio-fc-11", "unit": "Biotechnology", "front": "Plasmid Vector Features", "back": "Origin of replication (ori), selectable marker, cloning sites." },
+    { "id": "bio-fc-12", "unit": "Ecology", "front": "Logistic Growth Equation", "back": "dN/dt = rN((K - N)/K)" },
+    { "id": "bio-fc-13", "unit": "Ecology", "front": "Mutualism Example", "back": "Lichens (algae + fungi) or mycorrhizae (fungi + roots)." },
+    { "id": "bio-fc-14", "unit": "Ecology", "front": "Biodiversity Hotspots", "back": "Regions with high species richness and high endemism." },
+    { "id": "bio-fc-15", "unit": "Ecology", "front": "Red Data Book", "back": "IUCN record of threatened and endangered species." }
+  ]
+}

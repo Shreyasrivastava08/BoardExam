@@ -1,0 +1,43 @@
+{
+  "subjectId": "117-English",
+  "source": "practice",
+  "mcqs": [
+    { "id": "eng-p-01", "unit": "Grammar", "question": "Choose the synonym of 'Abundant':", "options": ["Scarce", "Plentiful", "Tiny", "Weak"], "answer_index": 1, "explanation": "Abundant means existing in large quantities (plentiful)." },
+    { "id": "eng-p-02", "unit": "Grammar", "question": "Choose the antonym of 'Optimistic':", "options": ["Hopeful", "Pessimistic", "Cheerful", "Bright"], "answer_index": 1, "explanation": "Pessimistic is the direct opposite of optimistic." },
+    { "id": "eng-p-03", "unit": "Grammar", "question": "One who cannot read or write is called:", "options": ["Literate", "Illiterate", "Scholar", "Author"], "answer_index": 1, "explanation": "Illiterate means unable to read or write." },
+    { "id": "eng-p-04", "unit": "Grammar", "question": "Idiom 'A piece of cake' means:", "options": ["Very difficult", "Very easy", "Expensive", "Sweet food"], "answer_index": 1, "explanation": "Refers to a task that is effortless." },
+    { "id": "eng-p-05", "unit": "Grammar", "question": "Select the correct indirect speech: He said, 'I am busy.'", "options": ["He said that he is busy.", "He said that he was busy.", "He says he was busy.", "He told he is busy."], "answer_index": 1, "explanation": "Present tense shifts to past in reported speech." },
+    { "id": "eng-p-06", "unit": "Grammar", "question": "Passive voice of 'She writes a letter' is:", "options": ["A letter is written by her.", "A letter was written by her.", "A letter writes by her.", "She is writing a letter."], "answer_index": 0, "explanation": "Simple present passive: is/am/are + V3." },
+    { "id": "eng-p-07", "unit": "Grammar", "question": "Choose the correct preposition: He is afraid ___ dogs.", "options": ["with", "of", "from", "by"], "answer_index": 1, "explanation": "Standard collocation: afraid of." },
+    { "id": "eng-p-08", "unit": "Grammar", "question": "Identify the correctly spelt word:", "options": ["Recieve", "Receive", "Receeve", "Receiv"], "answer_index": 1, "explanation": "i before e except after c → receive." },
+    { "id": "eng-p-09", "unit": "Grammar", "question": "Correct sentence: 'Neither of the boys ___ present.'", "options": ["are", "were", "was", "have"], "answer_index": 2, "explanation": "'Neither of' takes a singular verb." },
+    { "id": "eng-p-10", "unit": "Grammar", "question": "Synonym of 'Bravery' is:", "options": ["Cowardice", "Courage", "Fear", "Doubt"], "answer_index": 1, "explanation": "Courage means bravery." },
+    { "id": "eng-p-11", "unit": "Writing Skills", "question": "In a formal letter to the Editor, the salutation is:", "options": ["Dear Buddy", "Sir / Madam", "Hi there", "Hey Editor"], "answer_index": 1, "explanation": "Formal letters use Sir / Madam." },
+    { "id": "eng-p-12", "unit": "Writing Skills", "question": "An article always begins with a:", "options": ["Date only", "Heading/Title and By-line", "Closing signature", "Reply address"], "answer_index": 1, "explanation": "Title + writer's name appear at the top." },
+    { "id": "eng-p-13", "unit": "Flamingo (Prose)", "question": "Who is the author of 'The Last Lesson'?", "options": ["Anees Jung", "Alphonse Daudet", "William Douglas", "Selma Lagerlöf"], "answer_index": 1, "explanation": "Alphonse Daudet wrote 'The Last Lesson'." },
+    { "id": "eng-p-14", "unit": "Flamingo (Prose)", "question": "In 'Lost Spring', Saheb comes from:", "options": ["Lahore", "Dhaka", "Kathmandu", "Colombo"], "answer_index": 1, "explanation": "Saheb's family migrated from Dhaka." },
+    { "id": "eng-p-15", "unit": "Flamingo (Prose)", "question": "'Deep Water' describes overcoming fear of:", "options": ["Heights", "Darkness", "Water/Drowning", "Crowds"], "answer_index": 2, "explanation": "William Douglas overcame hydrophobia at the YMCA pool." },
+    { "id": "eng-p-16", "unit": "Flamingo (Poetry)", "question": "Who wrote 'My Mother at Sixty-Six'?", "options": ["Kamala Das", "Pablo Neruda", "John Keats", "Robert Frost"], "answer_index": 0, "explanation": "Kamala Das is the poet." },
+    { "id": "eng-p-17", "unit": "Flamingo (Poetry)", "question": "'A Thing of Beauty' is written by:", "options": ["John Keats", "Stephen Spender", "Adrienne Rich", "Kamala Das"], "answer_index": 0, "explanation": "Opening lines of Keats's poem 'Endymion'." },
+    { "id": "eng-p-18", "unit": "Flamingo (Poetry)", "question": "'Keeping Quiet' urges humanity to count to:", "options": ["Five", "Ten", "Twelve", "Twenty"], "answer_index": 2, "explanation": "Pablo Neruda asks us to keep still and count to twelve." },
+    { "id": "eng-p-19", "unit": "Vistas", "question": "In 'The Third Level', Charley discovers a hidden level at:", "options": ["Grand Central Station", "Union Station", "London Tube", "Penn Station"], "answer_index": 0, "explanation": "Set at Grand Central Station, New York." },
+    { "id": "eng-p-20", "unit": "Vistas", "question": "In 'The Tiger King', how many tigers did the Maharaja vow to kill?", "options": ["50", "75", "100", "10"], "answer_index": 2, "explanation": "The astrologer warned him about the 100th tiger." }
+  ],
+  "flashcards": [
+    { "id": "eng-fc-01", "unit": "Flamingo (Prose)", "front": "Theme of 'The Last Lesson'", "back": "Linguistic chauvinism and valuing one's mother tongue." },
+    { "id": "eng-fc-02", "unit": "Flamingo (Prose)", "front": "Theme of 'Lost Spring'", "back": "Child labour and stolen childhood in poverty." },
+    { "id": "eng-fc-03", "unit": "Flamingo (Prose)", "front": "Theme of 'The Rattrap'", "back": "Kindness and empathy can redeem human beings." },
+    { "id": "eng-fc-04", "unit": "Flamingo (Prose)", "front": "Central Idea of 'Indigo'", "back": "Gandhi's Champaran satyagraha empowering peasants." },
+    { "id": "eng-fc-05", "unit": "Flamingo (Poetry)", "front": "My Mother at Sixty-Six — Poetic Device", "back": "Simile: 'face ashen like that of a corpse'." },
+    { "id": "eng-fc-06", "unit": "Flamingo (Poetry)", "front": "A Thing of Beauty — Key Message", "back": "Nature's beauty gives eternal joy and removes despondency." },
+    { "id": "eng-fc-07", "unit": "Flamingo (Poetry)", "front": "Keeping Quiet — Key Message", "back": "Quiet introspection fosters peace and brotherhood." },
+    { "id": "eng-fc-08", "unit": "Vistas", "front": "The Third Level — Symbolism", "back": "Escapism from modern insecurity and war anxiety." },
+    { "id": "eng-fc-09", "unit": "Vistas", "front": "The Enemy — Core Conflict", "back": "Dr. Sadao's duty as a doctor vs patriotism during war." },
+    { "id": "eng-fc-10", "unit": "Writing Skills", "front": "Formal Letter Format", "back": "Sender's address → Date → Receiver → Subject → Salutation → Body → Complimentary close." },
+    { "id": "eng-fc-11", "unit": "Grammar", "front": "Tense Shift in Indirect Speech", "back": "Present Simple → Past Simple; Present Continuous → Past Continuous." },
+    { "id": "eng-fc-12", "unit": "Grammar", "front": "Active to Passive Rule", "back": "Object becomes subject + be-verb + V3 + by + agent." },
+    { "id": "eng-fc-13", "unit": "Grammar", "front": "Idiom: 'Break the ice'", "back": "To initiate conversation in a shy or tense setting." },
+    { "id": "eng-fc-14", "unit": "Grammar", "front": "Homophones: 'Principle' vs 'Principal'", "back": "Principle = rule/belief; Principal = head of school or main sum." },
+    { "id": "eng-fc-15", "unit": "Reading", "front": "Unseen Passage Strategy", "back": "Read questions first, underline keywords, answer in own concise words." }
+  ]
+}

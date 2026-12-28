@@ -1,0 +1,43 @@
+{
+  "subjectId": "151-Physics",
+  "source": "practice",
+  "mcqs": [
+    { "id": "phy-p-01", "unit": "Electrostatics", "question": "SI unit of electric flux is: (विद्युत फ्लक्स का SI मात्रक है:)", "options": ["N m² / C", "J / C", "V / m", "C / m²"], "answer_index": 0, "explanation": "Φ = E·A ⇒ (N/C)·m² = N m²/C." },
+    { "id": "phy-p-02", "unit": "Electrostatics", "question": "Permittivity of free space ε₀ equals:", "options": ["8.85 × 10⁻¹² C²/(N·m²)", "9 × 10⁹ N·m²/C²", "1.6 × 10⁻¹⁹ C", "4π × 10⁻⁷ T·m/A"], "answer_index": 0, "explanation": "ε₀ ≈ 8.854 × 10⁻¹² C² N⁻¹ m⁻²." },
+    { "id": "phy-p-03", "unit": "Electrostatics", "question": "Electric field inside a hollow charged spherical conductor is:", "options": ["Zero", "kQ/R²", "kQ/R", "Infinite"], "answer_index": 0, "explanation": "By Gauss's law, enclosed charge inside is zero, so E = 0." },
+    { "id": "phy-p-04", "unit": "Current Electricity", "question": "Specific resistance (resistivity) of a conductor depends on:", "options": ["Length", "Area of cross-section", "Material and temperature", "Applied voltage"], "answer_index": 2, "explanation": "Resistivity ρ is an intrinsic property of the material and temperature." },
+    { "id": "phy-p-05", "unit": "Current Electricity", "question": "Kirchhoff's junction rule is based on conservation of:", "options": ["Energy", "Charge", "Momentum", "Mass"], "answer_index": 1, "explanation": "Total current entering a junction equals total current leaving it." },
+    { "id": "phy-p-06", "unit": "Current Electricity", "question": "In a balanced Wheatstone bridge, current through the galvanometer is:", "options": ["Maximum", "Zero", "Half of main current", "Equal to battery current"], "answer_index": 1, "explanation": "When P/Q = R/S, potential across galvanometer terminals is equal." },
+    { "id": "phy-p-07", "unit": "Magnetism", "question": "SI unit of magnetic field intensity (B) is:", "options": ["Weber", "Tesla", "Henry", "Coulomb"], "answer_index": 1, "explanation": "1 Tesla = 1 Wb/m² = 1 N/(A·m)." },
+    { "id": "phy-p-08", "unit": "Magnetism", "question": "Force on a charge moving parallel to a uniform magnetic field is:", "options": ["qvB", "Zero", "qvB/2", "qE"], "answer_index": 1, "explanation": "F = qvB sin θ; for θ = 0°, sin 0° = 0." },
+    { "id": "phy-p-09", "unit": "Magnetism", "question": "Which material has small positive magnetic susceptibility?", "options": ["Diamagnetic", "Paramagnetic", "Ferromagnetic", "Insulator"], "answer_index": 1, "explanation": "Paramagnetic substances are weakly attracted in a magnetic field." },
+    { "id": "phy-p-10", "unit": "EMI & AC", "question": "Lenz's law is a direct consequence of conservation of:", "options": ["Charge", "Momentum", "Energy", "Angular momentum"], "answer_index": 2, "explanation": "Induced current opposes the change producing it, obeying energy conservation." },
+    { "id": "phy-p-11", "unit": "EMI & AC", "question": "SI unit of self-inductance is:", "options": ["Farad", "Henry", "Weber", "Tesla"], "answer_index": 1, "explanation": "1 Henry = 1 V·s/A." },
+    { "id": "phy-p-12", "unit": "EMI & AC", "question": "At resonance in a series LCR circuit, the impedance equals:", "options": ["XL", "XC", "R", "Zero"], "answer_index": 2, "explanation": "At resonance XL = XC, so Z = √(R² + 0) = R." },
+    { "id": "phy-p-13", "unit": "EM Waves", "question": "Electromagnetic waves are transverse in nature and travel in vacuum at:", "options": ["3 × 10⁶ m/s", "3 × 10⁸ m/s", "3 × 10¹⁰ m/s", "340 m/s"], "answer_index": 1, "explanation": "c = 1/√(μ₀ε₀) ≈ 3 × 10⁸ m/s." },
+    { "id": "phy-p-14", "unit": "Optics", "question": "Splitting of white light into seven colours by a prism is called: (वर्ण विक्षेपण)", "options": ["Interference", "Dispersion", "Polarization", "Diffraction"], "answer_index": 1, "explanation": "Different wavelengths refract by different angles." },
+    { "id": "phy-p-15", "unit": "Optics", "question": "For total internal reflection, light must travel from:", "options": ["Rarer to denser", "Denser to rarer", "Vacuum to water", "Air to glass"], "answer_index": 1, "explanation": "TIR requires denser-to-rarer incidence with i > ic." },
+    { "id": "phy-p-16", "unit": "Optics", "question": "Power of a convex lens of focal length 25 cm is:", "options": ["+2 D", "+4 D", "-4 D", "+0.25 D"], "answer_index": 1, "explanation": "P = 100/f(cm) = 100/25 = +4 Dioptre." },
+    { "id": "phy-p-17", "unit": "Dual Nature", "question": "Energy of a photon of frequency ν is given by:", "options": ["h/ν", "hν", "hν²", "ν/h"], "answer_index": 1, "explanation": "Einstein-Planck relation: E = hν." },
+    { "id": "phy-p-18", "unit": "Atoms & Nuclei", "question": "In the hydrogen spectrum, the Balmer series lies in the:", "options": ["UV region", "Visible region", "Infrared region", "X-ray region"], "answer_index": 1, "explanation": "Transitions ending at n = 2 emit visible light." },
+    { "id": "phy-p-19", "unit": "Atoms & Nuclei", "question": "Binding energy per nucleon is maximum for:", "options": ["Hydrogen", "Helium", "Iron (Fe-56)", "Uranium (U-238)"], "answer_index": 2, "explanation": "Fe-56 is the most tightly bound nucleus (~8.8 MeV/nucleon)." },
+    { "id": "phy-p-20", "unit": "Electronic Devices", "question": "At 0 K, an intrinsic semiconductor behaves as a/an:", "options": ["Good conductor", "Superconductor", "Insulator", "Magnet"], "answer_index": 2, "explanation": "No thermally excited free electrons exist at 0 K." }
+  ],
+  "flashcards": [
+    { "id": "phy-fc-01", "unit": "Electrostatics", "front": "Gauss's Law (गॉस का नियम)", "back": "Φ = ∮ E·dA = q_enclosed / ε₀" },
+    { "id": "phy-fc-02", "unit": "Electrostatics", "front": "Parallel Plate Capacitor", "back": "C = ε₀ A / d (with dielectric K: C = Kε₀A/d)" },
+    { "id": "phy-fc-03", "unit": "Current Electricity", "front": "Drift Velocity Relation", "back": "I = n e A v_d" },
+    { "id": "phy-fc-04", "unit": "Current Electricity", "front": "Balanced Wheatstone Bridge", "back": "P / Q = R / S (zero galvanometer current)" },
+    { "id": "phy-fc-05", "unit": "Magnetism", "front": "Biot-Savart Law", "back": "dB = (μ₀ / 4π) (I dl sinθ) / r²" },
+    { "id": "phy-fc-06", "unit": "Magnetism", "front": "Lorentz Force", "back": "F = q(E + v × B)" },
+    { "id": "phy-fc-07", "unit": "EMI & AC", "front": "Faraday's Law of EMI", "back": "e = -N (dΦ / dt)" },
+    { "id": "phy-fc-08", "unit": "EMI & AC", "front": "LCR Resonance Frequency", "back": "f₀ = 1 / (2π √(LC))" },
+    { "id": "phy-fc-09", "unit": "EMI & AC", "front": "Transformer Ratio", "back": "Vs / Vp = Ns / Np = Ip / Is (ideal)" },
+    { "id": "phy-fc-10", "unit": "EM Waves", "front": "Speed of EM Wave in Vacuum", "back": "c = 1 / √(μ₀ ε₀) = 3 × 10⁸ m/s" },
+    { "id": "phy-fc-11", "unit": "Optics", "front": "Snell's Law (स्नेल का नियम)", "back": "n₁ sin i = n₂ sin r" },
+    { "id": "phy-fc-12", "unit": "Optics", "front": "Lens Maker's Formula", "back": "1/f = (n - 1)(1/R₁ - 1/R₂)" },
+    { "id": "phy-fc-13", "unit": "Dual Nature", "front": "Einstein Photoelectric Equation", "back": "K_max = hν - φ₀" },
+    { "id": "phy-fc-14", "unit": "Dual Nature", "front": "de Broglie Wavelength", "back": "λ = h / p = h / (mv)" },
+    { "id": "phy-fc-15", "unit": "Electronic Devices", "front": "Rectifier Function", "back": "Converts AC to pulsating DC using p-n junction diodes." }
+  ]
+}
