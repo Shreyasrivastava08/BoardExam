@@ -1,0 +1,49 @@
+name: Solve All UPMSP Papers (Gemini Vision)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "content_pipeline/config/sources.yaml"
+
+permissions:
+  contents: write
+
+jobs:
+  solve-all:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install solver dependencies
+        run: pip install pypdf pyyaml requests python-dotenv sympy google-genai
+
+      - name: Run zero-flag all-subjects Gemini vision solver
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m tools.paper_solver.cli
+
+      - name: Print solver report
+        if: always()
+        run: python -m tools.paper_solver.cli report
+
+      - name: Clean cached PDFs
+        if: always()
+        run: rm -rf tmp_papers
+
+      - name: Auto-commit solved booklets & updated study packs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add solved_papers/ mobile/assets/study_packs/
+          if ! git diff --cached --quiet; then
+            git commit -m "feat(solver): update solved UPMSP booklets and study packs"
+            git push
+          fi

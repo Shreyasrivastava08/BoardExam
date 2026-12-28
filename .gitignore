@@ -8,6 +8,13 @@ mobile/android/build.log
 backend/.env
 .env
 
+# Local APK downloads (never commit binaries)
+apk_builds/
+*.apk
+tmp_papers/
+solved_papers/.checkpoint.json
+generated_mocks/
+
 # Phase 1 & 2 cloud pipeline raw files, caches & secrets
 content_pipeline/data/raw/
 tmp_upmsp_pdfs/

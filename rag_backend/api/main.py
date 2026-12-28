@@ -10,6 +10,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from rag_backend import DEFAULT_PROCESSED_DIR
 from rag_backend.api.routes_doubts import router as doubts_router
+from rag_backend.api.routes_mock_factory import router as mock_factory_router
 from rag_backend.api.routes_mocks import router as mocks_router
 from rag_backend.api.routes_progress import router as progress_router
 from rag_backend.api.routes_topics import router as topics_router
@@ -36,6 +37,7 @@ def create_app(
     def health():
         return {"status": "ok", "service": "upmsp-rag-mock-engine", "version": "3.0.0"}
 
+    app.include_router(mock_factory_router)
     app.include_router(mocks_router)
     app.include_router(progress_router)
     app.include_router(doubts_router)
