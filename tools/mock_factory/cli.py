@@ -15,19 +15,19 @@ from tools.mock_factory.validator import validate_all
 
 def _print_report() -> int:
     ok, rows, errors = validate_all()
-    print(f"{'Subject':<16} {'Mocks':>5} {'Marks':>5} {'Overlap%':>9} {'MCQs':>5} {'Cards':>6} {'Desc':>5} {'Miss':>5} {'NonHi':>5}")
-    print("-" * 72)
+    print(f"{'Subject':<16} {'Mocks':>5} {'Marks':>5} {'Overlap%':>9} {'HiPct':>6} {'Tpl':>4} {'MCQs':>5} {'Cards':>6} {'Desc':>5} {'Miss':>5} {'NonHi':>5}")
+    print("-" * 82)
     for r in rows:
         print(
             f"{r['subject']:<16} {r['mocks']:>5} {r['marks']:>5} {r['overlap_pct']:>8.1f}% "
-            f"{r['mcqs']:>5} {r['cards']:>6} {r['desc']:>5} {r['missing']:>5} {r['non_hindi']:>5}"
+            f"{r['hi_pct']:>5.1f}% {r['tpl']:>4} {r['mcqs']:>5} {r['cards']:>6} {r['desc']:>5} {r['missing']:>5} {r['non_hindi']:>5}"
         )
     if errors:
         print("\nERRORS:")
         for e in errors[:20]:
             print(" -", e)
         return 1
-    print("\nVALIDATION PASSED: 0 missing answers/solutions & Hindi Devanagari check OK.")
+    print("\nVALIDATION PASSED: 0 missing, 0 template hits, strict Hindi ratio OK.")
     return 0
 
 
