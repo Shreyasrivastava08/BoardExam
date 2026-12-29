@@ -2,7 +2,7 @@
   "expo": {
     "name": "UP Board 2027 Physics",
     "slug": "board-exam-mobile",
-    "version": "2.0.0-rag",
+    "version": "2.1.0-rag",
     "orientation": "portrait",
     "scheme": "boardexam",
     "userInterfaceStyle": "light",

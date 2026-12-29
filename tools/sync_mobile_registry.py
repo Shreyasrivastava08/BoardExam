@@ -34,6 +34,8 @@ def main() -> int:
         "  subject: string;",
         "  title: string;",
         "  profile: string;",
+        "  profile_label_hi: string;",
+        "  blueprint_mode: string;",
         "  file: string;",
         "  total_marks: number;",
         "  duration_min: number;",
@@ -56,9 +58,11 @@ def main() -> int:
     lines.extend(["};", "", "export const BUNDLED_MOCK_CATALOG: BundledMockMeta[] = ["])
     for m in mocks:
         title = str(m["title"]).replace("'", "\\'")
+        plabel = str(m.get("profile_label_hi", "")).replace("'", "\\'")
+        bmode = str(m.get("blueprint_mode", "official_70"))
         lines.append(
             f"  {{ mock_id: '{m['mock_id']}', subject: '{m['subject']}', title: '{title}', "
-            f"profile: '{m['profile']}', file: '{m['file']}', total_marks: {m['total_marks']}, "
+            f"profile: '{m['profile']}', profile_label_hi: '{plabel}', blueprint_mode: '{bmode}', file: '{m['file']}', total_marks: {m['total_marks']}, "
             f"duration_min: {m['duration_min']}, reading_min: {m['reading_min']}, "
             f"question_count: {m['question_count']}, pyq_count: {m['pyq_count']}, "
             f"rag_count: {m['rag_count']}, verified_count: {m['verified_count']} }},"

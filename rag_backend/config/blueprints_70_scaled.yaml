@@ -1,0 +1,99 @@
+policy:
+  total_minutes: 195
+  reading_minutes: 15
+  writing_minutes: 180
+  negative_marking: 0.0
+  default_difficulty_ratios:
+    easy: 0.30
+    medium: 0.50
+    hard: 0.20
+  difficulty_tolerance: 0.15
+
+subjects:
+  151-Physics:
+    code: "151"
+    name: Physics
+    blueprint_mode: official_70
+    total_marks: 70
+    practical_marks: 30
+    sections:
+      - { code: A, title: "बहुविकल्पीय प्रश्न", question_type: mcq, count: 6, marks_each: 1, internal_or: false }
+      - { code: B, title: "अति लघु उत्तरीय प्रश्न", question_type: very_short, count: 6, marks_each: 1, internal_or: false }
+      - { code: C, title: "लघु उत्तरीय प्रश्न-I", question_type: short_1, count: 4, marks_each: 2, internal_or: false }
+      - { code: D, title: "लघु उत्तरीय प्रश्न-II", question_type: short_2, count: 10, marks_each: 3, internal_or: false }
+      - { code: E, title: "दीर्घ उत्तरीय प्रश्न (अथवा सहित)", question_type: long, count: 4, marks_each: 5, internal_or: true }
+
+  152-Chemistry:
+    code: "152"
+    name: Chemistry
+    blueprint_mode: official_70
+    total_marks: 70
+    practical_marks: 30
+    sections:
+      - { code: A, title: "बहुविकल्पीय प्रश्न", question_type: mcq, count: 6, marks_each: 1, internal_or: false }
+      - { code: B, title: "अति लघु उत्तरीय प्रश्न", question_type: very_short, count: 6, marks_each: 1, internal_or: false }
+      - { code: C, title: "लघु उत्तरीय प्रश्न-I", question_type: short_1, count: 4, marks_each: 2, internal_or: false }
+      - { code: D, title: "लघु उत्तरीय प्रश्न-II", question_type: short_2, count: 10, marks_each: 3, internal_or: false }
+      - { code: E, title: "दीर्घ उत्तरीय प्रश्न (अथवा सहित)", question_type: long, count: 4, marks_each: 5, internal_or: true }
+
+  153-Biology:
+    code: "153"
+    name: Biology
+    blueprint_mode: official_70
+    total_marks: 70
+    practical_marks: 30
+    sections:
+      - { code: A, title: "बहुविकल्पीय प्रश्न", question_type: mcq, count: 5, marks_each: 1, internal_or: false }
+      - { code: B, title: "अति लघु उत्तरीय प्रश्न", question_type: very_short, count: 5, marks_each: 1, internal_or: false }
+      - { code: C, title: "लघु उत्तरीय प्रश्न-I", question_type: short_1, count: 5, marks_each: 2, internal_or: false }
+      - { code: D, title: "लघु उत्तरीय प्रश्न-II", question_type: short_2, count: 10, marks_each: 3, internal_or: false }
+      - { code: E, title: "दीर्घ उत्तरीय प्रश्न (अथवा सहित)", question_type: long, count: 4, marks_each: 5, internal_or: true }
+
+  131-Math:
+    code: "131"
+    name: Mathematics
+    blueprint_mode: scaled_70_practice
+    total_marks: 70
+    practical_marks: 0
+    sections:
+      - { code: A, title: "बहुविकल्पीय प्रश्न", question_type: mcq, count: 5, marks_each: 1, internal_or: false }
+      - { code: B, title: "अति लघु उत्तरीय प्रश्न", question_type: very_short, count: 5, marks_each: 1, internal_or: false }
+      - { code: C, title: "लघु उत्तरीय प्रश्न-I", question_type: short_1, count: 6, marks_each: 2, internal_or: false }
+      - { code: D, title: "लघु उत्तरीय प्रश्न-II", question_type: short_2, count: 6, marks_each: 4, internal_or: false }
+      - { code: E, title: "दीर्घ उत्तरीय प्रश्न (अथवा सहित)", question_type: long, count: 3, marks_each: 8, internal_or: true }
+
+  117-English:
+    code: "117"
+    name: English
+    blueprint_mode: scaled_70_practice
+    total_marks: 70
+    practical_marks: 0
+    sections:
+      - { code: A1, title: "Reading: Unseen Passage (Short)", question_type: short_1, count: 3, marks_each: 2, internal_or: false }
+      - { code: A2, title: "Reading: Vocabulary / Very Short", question_type: very_short, count: 4, marks_each: 1, internal_or: false }
+      - { code: B, title: "Writing: Article & Letter (OR)", question_type: long, count: 2, marks_each: 7, internal_or: true }
+      - { code: C1, title: "Grammar: Multiple Choice", question_type: mcq, count: 5, marks_each: 2, internal_or: false }
+      - { code: C2, title: "Grammar: Transformation / Translation", question_type: short_1, count: 4, marks_each: 2, internal_or: false }
+      - { code: D1, title: "Literature: Prose", question_type: short_2, count: 2, marks_each: 4, internal_or: false }
+      - { code: D2, title: "Literature: Poetry Extract", question_type: short_1, count: 3, marks_each: 2, internal_or: false }
+      - { code: D3, title: "Literature: Central Idea", question_type: long, count: 1, marks_each: 4, internal_or: false }
+      - { code: D4, title: "Literature: Supplementary (Short)", question_type: short_2, count: 2, marks_each: 3, internal_or: false }
+      - { code: D5, title: "Literature: Supplementary (Long)", question_type: long, count: 1, marks_each: 4, internal_or: false }
+
+  101-Hindi:
+    code: "101"
+    name: Hindi
+    blueprint_mode: scaled_70_practice
+    total_marks: 70
+    practical_marks: 0
+    sections:
+      - { code: K1, title: "खंड 'क': साहित्य बहुविकल्पीय", question_type: mcq, count: 10, marks_each: 1, internal_or: false }
+      - { code: K2, title: "खंड 'क': गद्यांश आधारित प्रश्न", question_type: short_2, count: 1, marks_each: 7, internal_or: false }
+      - { code: K3, title: "खंड 'क': पद्यांश आधारित प्रश्न", question_type: short_2, count: 1, marks_each: 7, internal_or: false }
+      - { code: K4, title: "खंड 'क': लेखक/कवि जीवन परिचय (अथवा सहित)", question_type: long, count: 1, marks_each: 6, internal_or: true }
+      - { code: K5, title: "खंड 'क': कहानी/खण्डकाव्य (अथवा सहित)", question_type: long, count: 1, marks_each: 5, internal_or: true }
+      - { code: Kh1, title: "खंड 'ख': संस्कृत अनुवाद व प्रश्नोत्तर", question_type: short_2, count: 2, marks_each: 5, internal_or: false }
+      - { code: Kh2, title: "खंड 'ख': रस, छन्द व अलंकार", question_type: short_1, count: 3, marks_each: 2, internal_or: false }
+      - { code: Kh3, title: "खंड 'ख': व्याकरण, मुहावरे व संधि", question_type: short_2, count: 1, marks_each: 7, internal_or: false }
+      - { code: Kh4, title: "खंड 'ख': पत्र लेखन (अथवा सहित)", question_type: long, count: 1, marks_each: 5, internal_or: true }
+      - { code: Kh5, title: "खंड 'ख': निबंध लेखन (अथवा सहित)", question_type: long, count: 1, marks_each: 7, internal_or: true }

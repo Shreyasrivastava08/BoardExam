@@ -10,30 +10,31 @@ from tools.mock_factory.config import GENERATED_MOCKS_DIR, MOCK_BANKS_DIR, STUDY
 
 
 def _render_mock_md(mock: Dict[str, Any]) -> str:
+    mode_label = "बोर्ड पैटर्न (70)" if mock.get("blueprint_mode") == "official_70" else "प्रैक्टिस पैटर्न (70)"
     lines = [
         f"# {mock['title']}",
         "",
-        f"- **Max Marks**: {mock['total_marks']} | **Time**: {mock['duration_min']} min ({mock['reading_min']} min reading)",
-        f"- **Profile**: `{mock['profile']}` | **Questions**: {mock['question_count']} (RAG: {mock['rag_count']})",
+        f"- **पूर्णांक**: {mock['total_marks']} ({mode_label}) | **समय**: {mock['duration_min']} मिनट ({mock['reading_min']} मिनट पढ़ने के लिए)",
+        f"- **प्रोफ़ाइल**: `{mock['profile']}` | **कुल प्रश्न**: {mock['question_count']}",
         "",
-        "## Question Paper",
+        "## प्रश्न-पत्र",
         "",
     ]
-    ans_lines = ["", "---", "", "## Complete Answer Key & Solutions", ""]
+    ans_lines = ["", "---", "", "## संपूर्ण उत्तर कुंजी एवं चरणबद्ध हल", ""]
     for sec in mock["sections"]:
-        lines.append(f"### Section {sec['code']}: {sec['title']} ({sec['total_marks']}m)")
-        ans_lines.append(f"### Section {sec['code']}")
+        lines.append(f"### खंड {sec['code']}: {sec['title']} ({sec['total_marks']} अंक)")
+        ans_lines.append(f"### खंड {sec['code']}")
         for idx, q in enumerate(sec["questions"], start=1):
-            lines.append(f"**{sec['code']}{idx}.** {q['question_text']} `[{q['marks']}m]`")
+            lines.append(f"**{sec['code']}{idx}.** {q['question_text']} `[{q['marks']} अंक]`")
             ans_lines.append(f"**{sec['code']}{idx}.** {q['correct_answer']}")
             for si, st in enumerate(q.get("solution_steps", []), start=1):
                 ans_lines.append(f"{si}. {st}")
             ans_lines.append("")
         for slot in sec["or_slots"]:
-            lines.append(f"**{sec['code']}{slot['slot_number']}.** {slot['primary']['question_text']} `[{slot['marks']}m]`")
-            lines.append("*OR / अथवा*")
-            lines.append(f"{slot['alternative']['question_text']} `[{slot['marks']}m]`")
-            for lbl, q in (("Option A", slot["primary"]), ("Option B", slot["alternative"])):
+            lines.append(f"**{sec['code']}{slot['slot_number']}.** {slot['primary']['question_text']} `[{slot['marks']} अंक]`")
+            lines.append("*अथवा / OR*")
+            lines.append(f"{slot['alternative']['question_text']} `[{slot['marks']} अंक]`")
+            for lbl, q in (("विकल्प अ", slot["primary"]), ("अथवा — विकल्प ब", slot["alternative"])):
                 ans_lines.append(f"**{sec['code']}{slot['slot_number']} ({lbl}).** {q['correct_answer']}")
                 for si, st in enumerate(q.get("solution_steps", []), start=1):
                     ans_lines.append(f"{si}. {st}")
@@ -50,7 +51,7 @@ def export_all_mocks(
     mb_root = mock_banks_dir or MOCK_BANKS_DIR
     bk_root = booklets_dir or GENERATED_MOCKS_DIR
     catalog_entries: List[Dict[str, Any]] = []
-    idx_lines = ["# Generated UPMSP Class 12 Mock Booklets", ""]
+    idx_lines = ["# UPMSP Class 12 Generated Mock Booklets (60 Mocks, 70 Marks Each)", ""]
 
     for sid, mocks in sorted(mocks_by_subject.items()):
         s_mb = mb_root / sid
@@ -62,10 +63,12 @@ def export_all_mocks(
             (s_mb / fname).write_text(json.dumps(mock, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
             md_name = f"mock_{m_i:02d}.md"
             (s_bk / md_name).write_text(_render_mock_md(mock), encoding="utf-8")
-            idx_lines.append(f"- [{sid}/{md_name}]({sid}/{md_name}) — {mock['total_marks']}m ({mock['profile']})")
+            idx_lines.append(f"- [{sid}/{md_name}]({sid}/{md_name}) — {mock['total_marks']} अंक ({mock['profile']})")
             catalog_entries.append({
                 "mock_id": mock["mock_id"], "subject": sid, "title": mock["title"],
-                "profile": mock["profile"], "file": f"{sid}/{fname}",
+                "profile": mock["profile"], "profile_label_hi": mock.get("profile_label_hi", ""),
+                "blueprint_mode": mock.get("blueprint_mode", "official_70"),
+                "file": f"{sid}/{fname}",
                 "total_marks": mock["total_marks"], "duration_min": mock["duration_min"],
                 "reading_min": mock["reading_min"], "question_count": mock["question_count"],
                 "pyq_count": mock["pyq_count"], "rag_count": mock["rag_count"],
@@ -80,23 +83,10 @@ def export_all_mocks(
 
 
 def ensure_minimum_study_pack_sizes(packs_dir: Path | None = None) -> None:
-    """Top up each study pack to >=30 MCQs, >=20 flashcards, >=15 descriptive Q&As."""
+    """Verify each study pack exists without injecting fake English wrapper prefixes."""
     root = packs_dir or STUDY_PACKS_DIR
     for path in sorted(root.glob("*.json")):
         data = json.loads(path.read_text(encoding="utf-8"))
-        sid = data.get("subjectId", path.stem)
-        for bucket, target, prefix in (("mcqs", 30, "rag-m"), ("flashcards", 20, "rag-f"), ("descriptive", 15, "rag-d")):
-            items = data.setdefault(bucket, [])
-            if not items:
-                continue
-            i = 0
-            while len(items) < target:
-                base = items[i % len(items)]
-                i += 1
-                clone = {**base, "id": f"{prefix}-{sid[:3].lower()}-{len(items)+1:02d}", "source_type": "rag_generated"}
-                if "question" in clone:
-                    clone["question"] = f"[Practice Variant] {base['question']}"
-                elif "front" in clone:
-                    clone["front"] = f"[Review] {base['front']}"
-                items.append(clone)
+        for bucket in ("mcqs", "flashcards", "descriptive"):
+            data.setdefault(bucket, [])
         path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

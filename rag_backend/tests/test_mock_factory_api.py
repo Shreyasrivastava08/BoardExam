@@ -47,4 +47,8 @@ def test_batch_job_generates_all_6_subjects_exact_marks() -> None:
     assert status["status"] == "completed"
     assert len(status["completed_subjects"]) == 6
     assert status["results"]["151-Physics"][0]["total_marks"] == 70
-    assert status["results"]["101-Hindi"][0]["total_marks"] == 100
+    assert status["results"]["101-Hindi"][0]["total_marks"] == 70
+
+    r100 = client.post("/api/v1/mocks/generate", json={"subject": "101-Hindi", "mode": "full", "target_marks": 100})
+    assert r100.status_code == 200
+    assert r100.json()["total_marks"] == 100

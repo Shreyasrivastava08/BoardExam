@@ -11,10 +11,13 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Set
 
 from rag_backend import DEFAULT_MOBILE_MOCKS_DIR, RAG_ROOT
-from rag_backend.config.blueprints import load_blueprints
+from rag_backend.config.blueprints import load_blueprints, load_scaled_70_blueprints
 
 CORPUS_DIR = RAG_ROOT / "data" / "corpus"
-PROFILES = ["pyq_grounded", "balanced_rag", "rag_fresh", "high_yield", "challenge"]
+PROFILES = [
+    "pyq_grounded", "balanced_rag", "rag_fresh", "high_yield", "challenge",
+    "ncert_concept", "numerical_grammar", "diagram_equation", "mixed_revision", "grand_final",
+]
 SUBJECT_ALIASES = {
     "physics": "151-Physics", "151": "151-Physics", "151-physics": "151-Physics",
     "chemistry": "152-Chemistry", "152": "152-Chemistry", "152-chemistry": "152-Chemistry",
@@ -94,9 +97,12 @@ def generate_mock_from_corpus(
     exclude_ids: Optional[List[str]] = None,
     use_rag_fresh: bool = False,
     seed: Optional[int] = None,
+    target_marks: int = 70,
+    language: str = "hi",
 ) -> Dict[str, Any]:
     sid = resolve_subject_id(subject)
-    bp = load_blueprints().get_subject(sid)
+    registry = load_scaled_70_blueprints() if target_marks == 70 else load_blueprints()
+    bp = registry.get_subject(sid)
     pool = load_corpus(sid)
     if chapters:
         ch_low = [c.lower() for c in chapters]

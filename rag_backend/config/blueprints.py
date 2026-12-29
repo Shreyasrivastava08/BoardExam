@@ -44,6 +44,7 @@ class SubjectBlueprint(BaseModel):
     name: str
     total_marks: int
     practical_marks: int = 0
+    blueprint_mode: str = "official_70"
     sections: List[SectionBlueprint]
 
 
@@ -61,7 +62,15 @@ class BlueprintRegistry(BaseModel):
         raise KeyError(f"Unknown blueprint subject: {subject_id}")
 
 
+SCALED_70_BLUEPRINTS_PATH = DEFAULT_BLUEPRINTS_PATH.parent / "blueprints_70_scaled.yaml"
+
+
 def load_blueprints(path: Path | None = None) -> BlueprintRegistry:
     src = path or DEFAULT_BLUEPRINTS_PATH
     data = yaml.safe_load(src.read_text(encoding="utf-8"))
     return BlueprintRegistry.model_validate(data)
+
+
+def load_scaled_70_blueprints() -> BlueprintRegistry:
+    """Load unified 70-mark blueprints (official_70 for Sci, scaled_70_practice for others)."""
+    return load_blueprints(SCALED_70_BLUEPRINTS_PATH)

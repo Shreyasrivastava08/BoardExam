@@ -33,11 +33,16 @@ const SUBJECT_HI: Record<string, string> = {
   '101-Hindi': 'हिन्दी',
 };
 const PROFILE_HI: Record<string, string> = {
-  pyq_grounded: 'PYQ मिश्रण',
+  pyq_grounded: 'PYQ आधारित',
   balanced_rag: 'PYQ + RAG',
   rag_fresh: 'नए RAG प्रश्न',
   high_yield: 'सर्वाधिक दोहराए गए',
   challenge: 'कठिन स्तर',
+  ncert_concept: 'संकल्पना विशेष',
+  numerical_grammar: 'संख्यात्मक / व्याकरण',
+  diagram_equation: 'आरेख / समीकरण',
+  mixed_revision: 'संपूर्ण पुनरावृत्ति',
+  grand_final: 'फ़ाइनल मॉडल पेपर',
 };
 
 export default function MockHubTab() {
@@ -78,7 +83,7 @@ export default function MockHubTab() {
       const res = await fetch(`${base}/api/v1/mocks/generate`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ subject: target, mode: 'full', profile: 'balanced_rag', language: 'hi', exclude_question_ids: excl }),
+        body: JSON.stringify({ subject: target, mode: 'full', profile: 'balanced_rag', language: 'hi', target_marks: 70, exclude_question_ids: excl }),
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const paper = adaptFactoryMockToPaper((await res.json()) as Record<string, unknown>);
@@ -105,7 +110,7 @@ export default function MockHubTab() {
       const res = await fetch(`${base}/api/v1/mocks/generate-batch`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ subjects: 'all', count_per_subject: 1, language: 'hi' }),
+        body: JSON.stringify({ subjects: 'all', count_per_subject: 1, language: 'hi', target_marks: 70 }),
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const { job_id } = (await res.json()) as { job_id: string };
@@ -197,7 +202,7 @@ export default function MockHubTab() {
               <Text style={styles.badge}>{PROFILE_HI[m.profile] ?? m.profile}</Text>
             </View>
             <Text style={styles.cardMeta}>
-              {m.total_marks} अंक • 3 घं 15 मि • ऑफ़लाइन उपलब्ध {completed.includes(m.mock_id) ? '• ✅ पूर्ण' : ''}
+              {m.total_marks} अंक • 3 घं 15 मि • {m.blueprint_mode === 'official_70' ? 'बोर्ड पैटर्न (70)' : 'प्रैक्टिस पैटर्न (70)'} • ऑफ़लाइन {completed.includes(m.mock_id) ? '• ✅ पूर्ण' : ''}
             </Text>
             <View style={styles.btnRow}>
               <Pressable onPress={() => { const p = loadBundledPaper(m); if (p) setActivePaper(p); }} style={styles.startBtn}>

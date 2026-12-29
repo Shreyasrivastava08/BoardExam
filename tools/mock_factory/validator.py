@@ -1,4 +1,4 @@
-"""Strict ratio-based Hindi Devanagari & completeness validator (no prefix cheating)."""
+"""Strict ratio-based Hindi Devanagari, 70-mark & completeness validator (no wrapper cheating)."""
 
 from __future__ import annotations
 
@@ -7,7 +7,7 @@ import re
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
-from tools.mock_factory.config import ALL_SUBJECT_IDS, MOCK_BANKS_DIR, STUDY_PACKS_DIR, load_subject_blueprints
+from tools.mock_factory.config import ALL_SUBJECT_IDS, MOCK_BANKS_DIR, STUDY_PACKS_DIR
 
 DEVANAGARI_RE = re.compile(r"[\u0900-\u097F]")
 LATIN_LETTER_RE = re.compile(r"[A-Za-z]")
@@ -19,8 +19,12 @@ FORBIDDEN_SNIPPETS = (
     "चरण 1 (",
     "चरण 2 (",
     "चरण 3 (",
+    "[संकल्पना जाँच]",
+    "[नया RAG प्रश्न]",
+    "(सेट संस्करण #",
+    "[Practice Variant]",
+    "[Review]",
 )
-
 
 MATH_UNIT_RE = re.compile(
     r"\b(?:sin|cos|tan|cot|sec|cosec|log|ln|exp|adj|mol|atm|max|min|dx|dy|dt|dl|dA|dB|qvB|kQ|"
@@ -39,9 +43,7 @@ def devanagari_ratio(text: str) -> float:
     cleaned = _strip_math_and_units(text)
     dev = len(DEVANAGARI_RE.findall(cleaned))
     lat = len(LATIN_LETTER_RE.findall(cleaned))
-    if dev + lat == 0:
-        return 1.0
-    return dev / (dev + lat)
+    return 1.0 if dev + lat == 0 else dev / (dev + lat)
 
 
 def _is_pure_formula_or_num(text: str) -> bool:
@@ -72,9 +74,13 @@ def compute_overlap_pct(mocks: List[Dict[str, Any]]) -> float:
     return round((sum_ratio / max(1, total_pairs)) * 100.0, 1)
 
 
-def _check_item(sid: str, label: str, item: Dict[str, Any], errors: List[str]) -> Tuple[int, int, List[float]]:
+def _check_item(
+    sid: str, label: str, item: Dict[str, Any], errors: List[str]
+) -> Tuple[int, int, List[float], List[float], List[float]]:
     bad_hi = bad_tpl = 0
-    ratios: List[float] = []
+    q_ratios: List[float] = []
+    a_ratios: List[float] = []
+    s_ratios: List[float] = []
     is_eng = sid == "117-English"
     q_text = str(item.get("question_text") or item.get("question") or item.get("front") or "")
     ans = str(item.get("correct_answer") or "")
@@ -92,77 +98,78 @@ def _check_item(sid: str, label: str, item: Dict[str, Any], errors: List[str]) -
         bad_tpl += 1
 
     if not is_eng:
-        qr = devanagari_ratio(q_text)
-        ratios.append(qr)
+        qr, ar, sr = devanagari_ratio(q_text), devanagari_ratio(ans), devanagari_ratio(steps_joined)
+        q_ratios.append(qr); a_ratios.append(ar); s_ratios.append(sr)
         if not _is_pure_formula_or_num(q_text) and qr < 0.70:
-            errors.append(f"{label}: question Devanagari ratio {qr:.0%} < 70%")
-            bad_hi += 1
+            errors.append(f"{label}: question Devanagari ratio {qr:.0%} < 70%"); bad_hi += 1
         for opt in item.get("options") or []:
             ostr = str(opt)
             if not _is_pure_formula_or_num(ostr) and devanagari_ratio(ostr) < 0.65:
-                errors.append(f"{label}: option '{ostr}' < 65% Devanagari")
-                bad_hi += 1
-        if not _is_pure_formula_or_num(ans) and devanagari_ratio(ans) < 0.65:
-            errors.append(f"{label}: answer '{ans}' < 65% Devanagari")
-            bad_hi += 1
-        sr = devanagari_ratio(steps_joined)
-        ratios.append(sr)
+                errors.append(f"{label}: option '{ostr}' < 65% Devanagari"); bad_hi += 1
+        if not _is_pure_formula_or_num(ans) and ar < 0.65:
+            errors.append(f"{label}: answer '{ans}' < 65% Devanagari"); bad_hi += 1
         if sr < 0.75:
-            errors.append(f"{label}: steps Devanagari ratio {sr:.0%} < 75%")
-            bad_hi += 1
+            errors.append(f"{label}: steps Devanagari ratio {sr:.0%} < 75%"); bad_hi += 1
     else:
-        sr = devanagari_ratio(steps_joined)
-        tr = devanagari_ratio(tip)
-        ratios.extend([sr, tr])
+        sr, tr = devanagari_ratio(steps_joined), devanagari_ratio(tip)
+        s_ratios.append(sr)
         if sr < 0.60:
-            errors.append(f"{label}: English steps Devanagari ratio {sr:.0%} < 60%")
-            bad_hi += 1
+            errors.append(f"{label}: English steps Devanagari ratio {sr:.0%} < 60%"); bad_hi += 1
         if tip and tr < 0.60:
-            errors.append(f"{label}: English quick_tip Devanagari ratio {tr:.0%} < 60%")
-            bad_hi += 1
-    return bad_hi, bad_tpl, ratios
+            errors.append(f"{label}: English quick_tip Devanagari ratio {tr:.0%} < 60%"); bad_hi += 1
+    return bad_hi, bad_tpl, q_ratios, a_ratios, s_ratios
 
 
 def validate_all(
     mock_banks_dir: Path | None = None,
     study_packs_dir: Path | None = None,
     check_hindi: bool = True,
+    expected_mocks: int | None = 10,
+    expected_marks: int = 70,
 ) -> Tuple[bool, List[Dict[str, Any]], List[str]]:
     mb_root, sp_root = mock_banks_dir or MOCK_BANKS_DIR, study_packs_dir or STUDY_PACKS_DIR
-    bps = load_subject_blueprints()
     errors: List[str] = []
     rows: List[Dict[str, Any]] = []
     for sid in ALL_SUBJECT_IDS:
-        expected = bps[sid].total_marks
         s_dir = mb_root / sid
-        mocks = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(s_dir.glob("mock_*.json"))] if s_dir.exists() else []
+        mock_files = sorted(s_dir.glob("mock_*.json")) if s_dir.exists() else []
+        mocks = [json.loads(p.read_text(encoding="utf-8")) for p in mock_files]
+        size_mb = round(sum(p.stat().st_size for p in mock_files) / (1024 * 1024), 3)
+        if expected_mocks is not None and len(mocks) != expected_mocks:
+            errors.append(f"{sid}: mock count {len(mocks)} != {expected_mocks}")
         missing = non_hi = tpl = 0
-        ratios: List[float] = []
+        q_rs: List[float] = []; a_rs: List[float] = []; s_rs: List[float] = []
+        unique_ids = set()
+        src_counts: Dict[str, int] = {}
         for m in mocks:
-            if m.get("total_marks") != expected:
-                errors.append(f"{m['mock_id']}: total_marks {m.get('total_marks')} != {expected}")
+            sec_sum = sum(int(s.get("total_marks", 0)) for s in m.get("sections", []))
+            if m.get("total_marks") != expected_marks or sec_sum != expected_marks:
+                errors.append(f"{m['mock_id']}: total_marks={m.get('total_marks')}, sec_sum={sec_sum} != {expected_marks}")
             for q in _iter_mock_questions(m):
+                unique_ids.add(q.get("id"))
+                st = str(q.get("source_type") or "practice")
+                src_counts[st] = src_counts.get(st, 0) + 1
                 if not str(q.get("correct_answer", "")).strip() or not q.get("solution_steps"):
-                    missing += 1
-                    errors.append(f"{m['mock_id']} {q.get('id')} missing answer/steps")
+                    missing += 1; errors.append(f"{m['mock_id']} {q.get('id')} missing answer/steps")
                 if check_hindi:
-                    nh, tp, rs = _check_item(sid, f"{m['mock_id']}:{q.get('id')}", q, errors)
-                    non_hi += nh; tpl += tp; ratios.extend(rs)
+                    nh, tp, qr, ar, sr = _check_item(sid, f"{m['mock_id']}:{q.get('id')}", q, errors)
+                    non_hi += nh; tpl += tp; q_rs.extend(qr); a_rs.extend(ar); s_rs.extend(sr)
         sp_path = sp_root / f"{sid}.json"
         sp = json.loads(sp_path.read_text(encoding="utf-8")) if sp_path.exists() else {}
         for bucket in ("mcqs", "flashcards", "descriptive"):
             for it in sp.get(bucket, []):
                 if not str(it.get("correct_answer", "")).strip() or not it.get("solution_steps"):
-                    missing += 1
-                    errors.append(f"{sid} {bucket} {it.get('id')} missing answer/steps")
+                    missing += 1; errors.append(f"{sid} {bucket} {it.get('id')} missing answer/steps")
                 if check_hindi:
-                    nh, tp, rs = _check_item(sid, f"{sid}:{bucket}:{it.get('id')}", it, errors)
-                    non_hi += nh; tpl += tp; ratios.extend(rs)
-        hi_pct = round((sum(ratios) / len(ratios)) * 100.0, 1) if ratios else 0.0
+                    nh, tp, qr, ar, sr = _check_item(sid, f"{sid}:{bucket}:{it.get('id')}", it, errors)
+                    non_hi += nh; tpl += tp; q_rs.extend(qr); a_rs.extend(ar); s_rs.extend(sr)
+        avg = lambda xs: round((sum(xs) / len(xs)) * 100.0, 1) if xs else 0.0
         rows.append({
-            "subject": sid, "mocks": len(mocks), "marks": expected,
-            "overlap_pct": compute_overlap_pct(mocks), "hi_pct": hi_pct, "tpl": tpl,
+            "subject": sid, "mocks": len(mocks), "marks": expected_marks,
+            "pool": len(unique_ids), "overlap_pct": compute_overlap_pct(mocks),
+            "hi_q": avg(q_rs), "hi_a": avg(a_rs), "hi_s": avg(s_rs), "tpl": tpl,
             "mcqs": len(sp.get("mcqs", [])), "cards": len(sp.get("flashcards", [])),
             "desc": len(sp.get("descriptive", [])), "missing": missing, "non_hindi": non_hi,
+            "size_mb": size_mb, "sources": src_counts,
         })
     return len(errors) == 0, rows, errors

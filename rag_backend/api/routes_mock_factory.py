@@ -20,6 +20,7 @@ class GenerateMockBody(BaseModel):
     mode: str = "full"
     profile: str = "balanced_rag"
     language: str = "hi"
+    target_marks: int = Field(default=70, description="70 (unified) or 100 (official non-practical)")
     chapters: Optional[List[str]] = None
     exclude_question_ids: List[str] = Field(default_factory=list)
     use_rag_fresh: bool = False
@@ -31,6 +32,7 @@ class BatchGenerateBody(BaseModel):
     count_per_subject: int = Field(default=2, ge=1, le=5)
     profile: str = "balanced_rag"
     language: str = "hi"
+    target_marks: int = Field(default=70)
     exclude_question_ids_by_subject: Dict[str, List[str]] = Field(default_factory=dict)
     use_rag_fresh: bool = False
 
@@ -66,6 +68,7 @@ def generate_mock_endpoint(body: GenerateMockBody, request: Request):
             subject=body.subject, mode=body.mode, profile=body.profile,
             chapters=body.chapters, exclude_ids=body.exclude_question_ids,
             use_rag_fresh=body.use_rag_fresh, seed=body.seed,
+            target_marks=body.target_marks, language=body.language,
         )
     except KeyError as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from None
@@ -83,6 +86,7 @@ def _run_batch_job(job_id: str, body: BatchGenerateBody, cache: Dict[str, Any], 
             paper = generate_mock_from_corpus(
                 subject=sid, mode="full", profile=body.profile,
                 exclude_ids=excl, use_rag_fresh=body.use_rag_fresh, seed=1000 + idx,
+                target_marks=body.target_marks, language=body.language,
             )
             cache[paper["mock_id"]] = paper
             excl.extend(a["id"] for a in paper["answer_key"])

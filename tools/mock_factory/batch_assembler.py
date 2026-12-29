@@ -1,4 +1,4 @@
-"""Batch mock assembler with cross-mock anti-repetition and exact UPMSP blueprints."""
+"""Batch mock assembler: 10 unique 70-mark mocks per subject with cross-mock cooldown."""
 
 from __future__ import annotations
 
@@ -7,23 +7,22 @@ from datetime import datetime, timezone
 from typing import Any, Dict, List, Set
 
 from rag_backend.config.blueprints import SubjectBlueprint
-from tools.mock_factory.config import MOCK_PROFILES
-from tools.mock_factory.rag_variant_generator import generate_slot_variant
+from tools.mock_factory.config import MOCK_PROFILES, PROFILE_LABELS_HI
 
 
 def assemble_subject_mocks(
     subject_id: str,
     blueprint: SubjectBlueprint,
     corpus: List[Dict[str, Any]],
-    mocks_per_subject: int = 5,
+    mocks_per_subject: int = 10,
     seed: int = 2027,
 ) -> List[Dict[str, Any]]:
     if not corpus:
         raise ValueError(f"Empty corpus for {subject_id}")
     rng = random.Random(seed)
     used_globally: Set[str] = set()
+    usage_count: Dict[str, int] = {q["id"]: 0 for q in corpus}
     mocks: List[Dict[str, Any]] = []
-    variant_counter = 0
 
     for m_idx in range(1, mocks_per_subject + 1):
         profile = MOCK_PROFILES[(m_idx - 1) % len(MOCK_PROFILES)]
@@ -34,20 +33,21 @@ def assemble_subject_mocks(
         pyq_cnt = rag_cnt = verified_cnt = q_total = 0
 
         def pick_one(q_type: str, marks: int) -> Dict[str, Any]:
-            nonlocal variant_counter, pyq_cnt, rag_cnt, verified_cnt, q_total
-            # Prefer unused real items matching type, then any unused item, then RAG variant
-            fresh = [q for q in pool if q["id"] not in used_globally and q["id"] not in used_in_mock]
-            typed = [q for q in fresh if q["question_type"] == q_type]
-            if profile != "rag_fresh" and typed:
-                chosen = {**typed[0], "marks": marks}
-            elif profile != "rag_fresh" and fresh:
-                chosen = {**fresh[0], "marks": marks, "question_type": q_type}
-            else:
-                variant_counter += 1
-                base = rng.choice(pool)
-                chosen = generate_slot_variant(base, variant_counter, q_type, marks, profile)
+            nonlocal pyq_cnt, rag_cnt, verified_cnt, q_total
+            # Strict cross-mock cooldown: prefer unused globally, then least-used not in this mock
+            not_in_mock = [q for q in pool if q["id"] not in used_in_mock]
+            if not not_in_mock:
+                not_in_mock = list(pool)
+            min_used = min(usage_count.get(q["id"], 0) for q in not_in_mock)
+            candidates = [q for q in not_in_mock if usage_count.get(q["id"], 0) == min_used]
+            typed = [q for q in candidates if q["question_type"] == q_type]
+            if not typed:
+                typed = [q for q in not_in_mock if q["id"] not in used_globally and q["question_type"] == q_type]
+            chosen_base = typed[0] if typed else candidates[0]
+            chosen = {**chosen_base, "marks": marks, "question_type": q_type}
             used_globally.add(chosen["id"])
             used_in_mock.add(chosen["id"])
+            usage_count[chosen["id"]] = usage_count.get(chosen["id"], 0) + 1
             q_total += 1
             if chosen.get("source_type") == "rag_generated":
                 rag_cnt += 1
@@ -81,12 +81,15 @@ def assemble_subject_mocks(
                 "or_slots": or_slots,
             })
 
+        total_sec_marks = sum(s["total_marks"] for s in sections_out)
         mocks.append({
             "mock_id": f"{subject_id}_mock_{m_idx:02d}",
             "subject": subject_id,
-            "title": f"{blueprint.name} Mock {m_idx:02d} ({profile})",
+            "title": f"{blueprint.name} मॉक {m_idx:02d} — {PROFILE_LABELS_HI.get(profile, profile)}",
             "profile": profile,
-            "total_marks": blueprint.total_marks,
+            "profile_label_hi": PROFILE_LABELS_HI.get(profile, profile),
+            "blueprint_mode": blueprint.blueprint_mode,
+            "total_marks": total_sec_marks,
             "duration_min": 195,
             "reading_min": 15,
             "writing_min": 180,
