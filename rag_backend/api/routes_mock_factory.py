@@ -19,7 +19,7 @@ class GenerateMockBody(BaseModel):
     subject: str
     mode: str = "full"
     profile: str = "balanced_rag"
-    language: str = "bilingual"
+    language: str = "hi"
     chapters: Optional[List[str]] = None
     exclude_question_ids: List[str] = Field(default_factory=list)
     use_rag_fresh: bool = False
@@ -30,6 +30,7 @@ class BatchGenerateBody(BaseModel):
     subjects: Union[str, List[str]] = "all"
     count_per_subject: int = Field(default=2, ge=1, le=5)
     profile: str = "balanced_rag"
+    language: str = "hi"
     exclude_question_ids_by_subject: Dict[str, List[str]] = Field(default_factory=dict)
     use_rag_fresh: bool = False
 

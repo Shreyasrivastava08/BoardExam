@@ -17,11 +17,11 @@ def _make_deterministic_variant(
     steps = list(base.get("solution_steps") or [f"Apply the standard {unit} concept."])
     tip = str(base.get("quick_tip") or f"Key formula/idea from {unit}.")
     prefix = {
-        "balanced_rag": "[Concept Check]",
-        "rag_fresh": "[Fresh Variant]",
-        "high_yield": "[High-Yield Focus]",
-        "challenge": "[Application]",
-    }.get(profile, "[Practice]")
+        "balanced_rag": "[संकल्पना जाँच]",
+        "rag_fresh": "[नया RAG प्रश्न]",
+        "high_yield": "[महत्वपूर्ण अध्याय]",
+        "challenge": "[अनुप्रयोग प्रश्न]",
+    }.get(profile, "[अभ्यास]")
     return {
         "id": f"rag-{base['subject'][:3].lower()}-{profile[:3]}-v{variant_idx:03d}",
         "subject": base["subject"],
@@ -29,7 +29,7 @@ def _make_deterministic_variant(
         "question_type": target_type,
         "marks": marks,
         "difficulty": "Hard" if profile == "challenge" else ("Medium" if marks >= 2 else "Easy"),
-        "question_text": f"{prefix} {q_text} (Set variant #{variant_idx})",
+        "question_text": f"{prefix} {q_text} (सेट संस्करण #{variant_idx})",
         "options": list(base.get("options") or []),
         "correct_answer": ans,
         "solution_steps": steps,

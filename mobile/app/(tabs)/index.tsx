@@ -25,7 +25,7 @@ export default function DashboardScreen() {
       <View style={styles.hero}>
         <View style={styles.heroTopRow}>
           <Text style={styles.kicker}>UP BOARD {bundle.metadata.target_year} • CODE {subjectMeta.code}</Text>
-          <Text style={styles.buildBadge}>RAG v2.0.0</Text>
+          <Text style={styles.buildBadge}>RAG v2.0.0 · हिन्दी</Text>
         </View>
         <Text style={styles.title}>Class 12 {subjectMeta.label}</Text>
         <Text style={styles.subtitle}>{maxMarks} Theory Marks • {bundle.mock_paper_2027.duration}</Text>

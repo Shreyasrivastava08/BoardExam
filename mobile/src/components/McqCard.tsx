@@ -43,15 +43,15 @@ export function McqCard({ item, bookmarked, onToggleBookmark, onAnswer }: McqCar
         );
       })}
       <Pressable onPress={() => setShowSolution((s) => !s)} style={styles.toggleBtn}>
-        <Text style={styles.toggleText}>{reveal ? 'Hide Answer & Solution' : 'Show Answer & Solution'}</Text>
+        <Text style={styles.toggleText}>{reveal ? 'उत्तर व हल छिपाएँ' : 'उत्तर व हल देखें'}</Text>
       </Pressable>
       {reveal && (
         <View style={styles.solBox}>
-          <Text style={styles.ans}>Answer: {item.correct_answer || item.options[item.answer_index]}</Text>
+          <Text style={styles.ans}>सही उत्तर: {item.correct_answer || item.options[item.answer_index]}</Text>
           {(item.solution_steps ?? [item.explanation]).map((step, i) => (
             <Text key={i} style={styles.step}>{i + 1}. {step}</Text>
           ))}
-          {item.quick_tip ? <Text style={styles.tip}>Tip: {item.quick_tip}</Text> : null}
+          {item.quick_tip ? <Text style={styles.tip}>टिप: {item.quick_tip}</Text> : null}
         </View>
       )}
     </View>

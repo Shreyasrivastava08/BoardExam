@@ -12,7 +12,7 @@ import mathPack from '../../assets/study_packs/131-Math.json';
 import englishPack from '../../assets/study_packs/117-English.json';
 import hindiPack from '../../assets/study_packs/101-Hindi.json';
 
-export const PACK_VERSION = '2.0.0';
+export const PACK_VERSION = '2.1.0-hi';
 const VERSION_KEY = '@boardexam/pack_version';
 const PACK_PREFIX = '@boardexam/packs/';
 const BOOKMARKS_KEY = '@boardexam/bookmarks';

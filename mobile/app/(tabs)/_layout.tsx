@@ -18,7 +18,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="index"
         options={{
-          title: 'Home',
+          title: 'होम',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="grid-outline" size={size} color={color ? String(color) : COLORS.muted} />
           ),
@@ -27,7 +27,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="bank"
         options={{
-          title: 'Bank',
+          title: 'बैंक',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="book-outline" size={size} color={color ? String(color) : COLORS.muted} />
           ),
@@ -36,7 +36,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="mock"
         options={{
-          title: 'Mock',
+          title: 'मॉक',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="timer-outline" size={size} color={color ? String(color) : COLORS.muted} />
           ),
@@ -45,7 +45,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="audio"
         options={{
-          title: 'Audio',
+          title: 'ऑडियो',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="headset-outline" size={size} color={color ? String(color) : COLORS.muted} />
           ),
@@ -54,7 +54,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="study"
         options={{
-          title: 'Study',
+          title: 'अध्ययन',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="rocket-outline" size={size} color={color ? String(color) : COLORS.muted} />
           ),
@@ -63,7 +63,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="settings"
         options={{
-          title: 'Set',
+          title: 'सेटिंग',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="settings-outline" size={size} color={color ? String(color) : COLORS.muted} />
           ),

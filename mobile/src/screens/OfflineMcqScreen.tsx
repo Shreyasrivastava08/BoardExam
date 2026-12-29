@@ -87,7 +87,7 @@ export function OfflineMcqScreen({ subjectId = 'ALL' }: OfflineMcqScreenProps) {
         ))}
       </View>
       <Pressable onPress={() => setShowKey((k) => !k)} style={styles.keyBtn}>
-        <Text style={styles.keyBtnText}>{showKey ? 'Hide Full Answer Key' : 'View Full Answer Key'}</Text>
+        <Text style={styles.keyBtnText}>{showKey ? 'पूरी उत्तर कुंजी छिपाएँ' : 'पूरी उत्तर कुंजी देखें'}</Text>
       </Pressable>
       {showKey && (
         <View style={styles.keyBox}>

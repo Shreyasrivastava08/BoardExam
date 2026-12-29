@@ -19,6 +19,7 @@ class DoubtRequest(BaseModel):
     subject: str
     query: str
     unit: Optional[str] = None
+    language: str = "hi"
     top_k: int = 3
 
 
@@ -62,8 +63,9 @@ def ask_doubt(payload: DoubtRequest, request: Request):
 
             ctx = "\n".join(f"- [{c['question_id']}] {c['text']} (Ans: {c['answer']})" for c in citations)
             prompt = (
-                f"Answer this UPMSP Class 12 {payload.subject} doubt step-by-step using ONLY the "
-                f"retrieved PYQ bank below.\nDoubt: {payload.query}\nBank:\n{ctx}"
+                f"UPMSP कक्षा 12 {payload.subject} के इस प्रश्न का चरणबद्ध उत्तर केवल नीचे दिए गए PYQ बैंक के आधार पर "
+                f"{'सरल हिन्दी (देवनागरी)' if payload.language == 'hi' else payload.language} में दें।\n"
+                f"प्रश्न: {payload.query}\nबैंक:\n{ctx}"
             )
             resp = genai.Client(api_key=api_key).models.generate_content(model="gemini-2.5-flash", contents=prompt)
             return {"answer": resp.text or "", "citations": citations, "grounded": True, "mode": "llm_grounded"}
