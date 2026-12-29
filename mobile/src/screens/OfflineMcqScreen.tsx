@@ -10,6 +10,7 @@ import {
 } from '../services/offlinePackStore';
 import { enqueueSolvedItems } from '../services/progressSyncQueue';
 import type { StudyPackMcq } from '../services/studyPackLoader';
+import { logMistake } from '../stores/mistakeLogStore';
 import { COLORS } from '../theme';
 
 interface OfflineMcqScreenProps {
@@ -37,6 +38,20 @@ export function OfflineMcqScreen({ subjectId = 'ALL' }: OfflineMcqScreenProps) {
 
   const handleAnswer = (id: string, isCorrect: boolean) => {
     setStats((s) => ({ attempted: s.attempted + 1, correct: s.correct + (isCorrect ? 1 : 0) }));
+    if (!isCorrect) {
+      const item = mcqs.find((m) => m.id === id);
+      if (item) {
+        void logMistake({
+          questionId: item.id,
+          subject: selectedSubject,
+          prompt: item.question,
+          options: item.options,
+          correctAnswer: item.correct_answer || item.options[item.answer_index] || '',
+          explanation: item.explanation || item.solution_steps?.join(' '),
+          source: 'mcq',
+        });
+      }
+    }
     void enqueueSolvedItems({ user_id: 'default', question_ids: [id], cluster_ids: [] });
   };
 
@@ -82,6 +97,8 @@ export function OfflineMcqScreen({ subjectId = 'ALL' }: OfflineMcqScreenProps) {
               bookmarked={bookmarks.includes(item.id)}
               onToggleBookmark={(id) => void toggleBookmark(id).then(setBookmarks)}
               onAnswer={handleAnswer}
+              subject={selectedSubject}
+              autoLogMistake={false}
             />
           </View>
         ))}

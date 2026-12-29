@@ -7,7 +7,10 @@ from datetime import datetime, timezone
 from typing import Any, Dict, List, Set
 
 from rag_backend.config.blueprints import SubjectBlueprint
+from tools.mock_factory.bloom_tagger import tag_question
 from tools.mock_factory.config import MOCK_PROFILES, PROFILE_LABELS_HI
+from tools.mock_factory.rubric_builder import build_step_marking
+from tools.mock_factory.weightage import get_subject_metadata, match_unit_weight
 
 
 def assemble_subject_mocks(
@@ -22,6 +25,7 @@ def assemble_subject_mocks(
     rng = random.Random(seed)
     used_globally: Set[str] = set()
     usage_count: Dict[str, int] = {q["id"]: 0 for q in corpus}
+    subj_meta = get_subject_metadata(subject_id)
     mocks: List[Dict[str, Any]] = []
 
     for m_idx in range(1, mocks_per_subject + 1):
@@ -43,8 +47,14 @@ def assemble_subject_mocks(
             typed = [q for q in candidates if q["question_type"] == q_type]
             if not typed:
                 typed = [q for q in not_in_mock if q["id"] not in used_globally and q["question_type"] == q_type]
+            if profile == "high_yield" and typed:
+                typed.sort(key=lambda q: match_unit_weight(subject_id, str(q.get("unit") or "")), reverse=True)
             chosen_base = typed[0] if typed else candidates[0]
             chosen = {**chosen_base, "marks": marks, "question_type": q_type}
+            chosen["bloom_level"] = tag_question(chosen)
+            rubric = build_step_marking(chosen)
+            if rubric:
+                chosen["step_marking"] = rubric
             used_globally.add(chosen["id"])
             used_in_mock.add(chosen["id"])
             usage_count[chosen["id"]] = usage_count.get(chosen["id"], 0) + 1
@@ -94,6 +104,9 @@ def assemble_subject_mocks(
             "reading_min": 15,
             "writing_min": 180,
             "negative_marking": 0.0,
+            "shift_mode": subj_meta["shift_mode"],
+            "zero_negative_marking": subj_meta["zero_negative_marking"],
+            "marks_policy_hi": subj_meta["marks_policy_hi"],
             "question_count": q_total,
             "pyq_count": pyq_cnt,
             "rag_count": rag_cnt,

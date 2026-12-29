@@ -1,0 +1,175 @@
+{
+  "windowLabelHi": "11–28 जनवरी 2027 प्रयोगात्मक परीक्षा विंडो",
+  "maxScore": 30,
+  "passScore": 10,
+  "items": [
+    {
+      "id": "phy-exp-1",
+      "subject": "151-Physics",
+      "category": "experiment",
+      "titleHi": "ओम का नियम (मीटर सेतु / अमीटर-वोल्टमीटर) द्वारा प्रतिरोध ज्ञात करना"
+    },
+    {
+      "id": "phy-exp-2",
+      "subject": "151-Physics",
+      "category": "experiment",
+      "titleHi": "अवतल दर्पण की फोकस दूरी u–v विधि से ज्ञात करना"
+    },
+    {
+      "id": "phy-exp-3",
+      "subject": "151-Physics",
+      "category": "experiment",
+      "titleHi": "उत्तल लेंस की फोकस दूरी एवं विस्थापन विधि का अभ्यास"
+    },
+    {
+      "id": "phy-exp-4",
+      "subject": "151-Physics",
+      "category": "experiment",
+      "titleHi": "प्रिज्म के लिए न्यूनतम विचलन कोण (i–δ वक्र) तथा अपवर्तनांक"
+    },
+    {
+      "id": "phy-exp-5",
+      "subject": "151-Physics",
+      "category": "experiment",
+      "titleHi": "p–n संधि डायोड का अग्र व पश्च अभिनति I–V अभिलाक्षणिक वक्र"
+    },
+    {
+      "id": "phy-exp-6",
+      "subject": "151-Physics",
+      "category": "experiment",
+      "titleHi": "प्रयोग पुस्तिका (रिकॉर्ड), प्रोजेक्ट फाइल और आरेख पूर्ण"
+    },
+    {
+      "id": "phy-viva-1",
+      "subject": "151-Physics",
+      "category": "viva",
+      "titleHi": "मीटर सेतु का सिद्धांत, शून्य विक्षेप एवं व्हीटस्टोन सेतु प्रश्न"
+    },
+    {
+      "id": "phy-viva-2",
+      "subject": "151-Physics",
+      "category": "viva",
+      "titleHi": "लेंस सूत्र, दर्पण सूत्र व चिह्न परिपाटी पर मौखिक अभ्यास"
+    },
+    {
+      "id": "phy-viva-3",
+      "subject": "151-Physics",
+      "category": "viva",
+      "titleHi": "डायोड की अवक्षय परत, अग्र/पश्च बायस और रेक्टिफायर उपयोग"
+    },
+    {
+      "id": "phy-viva-4",
+      "subject": "151-Physics",
+      "category": "viva",
+      "titleHi": "प्रोजेक्ट विषय पर 5 संभावित परीक्षक प्रश्नों के संक्षिप्त उत्तर"
+    },
+    {
+      "id": "chem-exp-1",
+      "subject": "152-Chemistry",
+      "category": "experiment",
+      "titleHi": "आयतनात्मक विश्लेषण: KMnO₄ बनाम मोहर लवण अनुमापन"
+    },
+    {
+      "id": "chem-exp-2",
+      "subject": "152-Chemistry",
+      "category": "experiment",
+      "titleHi": "आयतनात्मक विश्लेषण: KMnO₄ बनाम ऑक्सेलिक अम्ल अनुमापन"
+    },
+    {
+      "id": "chem-exp-3",
+      "subject": "152-Chemistry",
+      "category": "experiment",
+      "titleHi": "अकार्बनिक लवण विश्लेषण: अम्लीय एवं क्षारीय मूलकों की पहचान"
+    },
+    {
+      "id": "chem-exp-4",
+      "subject": "152-Chemistry",
+      "category": "experiment",
+      "titleHi": "क्रियात्मक समूह परीक्षण (ऐल्कोहॉल, ऐल्डिहाइड, कीटोन, कार्बोक्सिलिक अम्ल)"
+    },
+    {
+      "id": "chem-exp-5",
+      "subject": "152-Chemistry",
+      "category": "experiment",
+      "titleHi": "प्रयोग रिकॉर्ड कॉपी, गणना तालिका एवं इन्वेस्टिगेटरी प्रोजेक्ट पूर्ण"
+    },
+    {
+      "id": "chem-viva-1",
+      "subject": "152-Chemistry",
+      "category": "viva",
+      "titleHi": "KMnO₄ के स्व-सूचक (self-indicator) कार्य व तनु H₂SO₄ का कारण"
+    },
+    {
+      "id": "chem-viva-2",
+      "subject": "152-Chemistry",
+      "category": "viva",
+      "titleHi": "प्राथमिक मानक विलयन, मोलरता एवं नॉर्मलता में संबंध"
+    },
+    {
+      "id": "chem-viva-3",
+      "subject": "152-Chemistry",
+      "category": "viva",
+      "titleHi": "टॉलेन व फेहलिंग अभिकर्मक परीक्षण तथा सिल्वर मिरर अभिक्रिया"
+    },
+    {
+      "id": "chem-viva-4",
+      "subject": "152-Chemistry",
+      "category": "viva",
+      "titleHi": "क्षारीय मूलक समूह अभिकर्मक (समूह I से VI तक)"
+    },
+    {
+      "id": "bio-exp-1",
+      "subject": "153-Biology",
+      "category": "experiment",
+      "titleHi": "प्याज की जड़ शीर्ष में समसूत्री विभाजन (Mitosis) की अस्थायी स्लाइड"
+    },
+    {
+      "id": "bio-exp-2",
+      "subject": "153-Biology",
+      "category": "experiment",
+      "titleHi": "पराग अंकुरण अध्ययन एवं पुष्प भागों का विच्छेदन व नामांकित चित्र"
+    },
+    {
+      "id": "bio-exp-3",
+      "subject": "153-Biology",
+      "category": "experiment",
+      "titleHi": "मृदा व जल नमूनों का pH, बनावट एवं सूक्ष्मजीव स्पॉटिंग"
+    },
+    {
+      "id": "bio-exp-4",
+      "subject": "153-Biology",
+      "category": "experiment",
+      "titleHi": "स्थायी स्लाइड/मॉडल स्पॉटिंग (अमीबा, हाइड्रा, मटर परागण, बीजांड)"
+    },
+    {
+      "id": "bio-exp-5",
+      "subject": "153-Biology",
+      "category": "experiment",
+      "titleHi": "प्रयोग फाइल, स्पॉटिंग आरेख एवं जीव विज्ञान प्रोजेक्ट रिपोर्ट पूर्ण"
+    },
+    {
+      "id": "bio-viva-1",
+      "subject": "153-Biology",
+      "category": "viva",
+      "titleHi": "समसूत्री व अर्धसूत्री विभाजन की अवस्थाओं (Prophase–Telophase) में अंतर"
+    },
+    {
+      "id": "bio-viva-2",
+      "subject": "153-Biology",
+      "category": "viva",
+      "titleHi": "द्विनिषेचन (Double fertilization) एवं त्रिसंलयन की परिभाषा"
+    },
+    {
+      "id": "bio-viva-3",
+      "subject": "153-Biology",
+      "category": "viva",
+      "titleHi": "एसिटोकार्मिन अभिरंजक एवं स्लाइड बनाने के मुख्य चरण"
+    },
+    {
+      "id": "bio-viva-4",
+      "subject": "153-Biology",
+      "category": "viva",
+      "titleHi": "मेंडल के नियम तथा चयनित प्रोजेक्ट पर प्रमुख मौखिक प्रश्न"
+    }
+  ]
+}

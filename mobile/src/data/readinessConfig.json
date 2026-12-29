@@ -1,0 +1,53 @@
+{
+  "distinctionPct": 75,
+  "subjects": {
+    "151-Physics": {
+      "label": "भौतिक विज्ञान (Physics)",
+      "theoryMax": 70,
+      "practicalMax": 30,
+      "passTheory": 23,
+      "passPractical": 10,
+      "hasPractical": true
+    },
+    "152-Chemistry": {
+      "label": "रसायन विज्ञान (Chemistry)",
+      "theoryMax": 70,
+      "practicalMax": 30,
+      "passTheory": 23,
+      "passPractical": 10,
+      "hasPractical": true
+    },
+    "153-Biology": {
+      "label": "जीव विज्ञान (Biology)",
+      "theoryMax": 70,
+      "practicalMax": 30,
+      "passTheory": 23,
+      "passPractical": 10,
+      "hasPractical": true
+    },
+    "131-Math": {
+      "label": "गणित (Maths)",
+      "theoryMax": 100,
+      "practicalMax": 0,
+      "passTheory": 33,
+      "passPractical": 0,
+      "hasPractical": false
+    },
+    "117-English": {
+      "label": "अंग्रेजी (English)",
+      "theoryMax": 100,
+      "practicalMax": 0,
+      "passTheory": 33,
+      "passPractical": 0,
+      "hasPractical": false
+    },
+    "101-Hindi": {
+      "label": "हिन्दी (Hindi)",
+      "theoryMax": 100,
+      "practicalMax": 0,
+      "passTheory": 33,
+      "passPractical": 0,
+      "hasPractical": false
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0",
+  "id": "physics_electrostatics_mindmap",
+  "subject": "physics",
+  "artifactType": "mindmap",
+  "titleHi": "स्थिरवैद्युतिकी - माइंड मैप",
+  "ncertVerifyNote": false,
+  "root": {
+    "id": "root",
+    "label": "स्थिरवैद्युतिकी (Electrostatics)",
+    "children": [
+      {
+        "id": "coulomb",
+        "label": "कूलॉम का नियम (Coulomb's Law)",
+        "children": [
+          {
+            "id": "coulomb_formula",
+            "label": "F = (1/4πε₀) q₁q₂ / r²"
+          }
+        ]
+      },
+      {
+        "id": "gauss",
+        "label": "गॉस की प्रमेय (Gauss's Theorem)",
+        "children": [
+          {
+            "id": "gauss_formula",
+            "label": "Φ = q / ε₀"
+          }
+        ]
+      }
+    ]
+  }
+}

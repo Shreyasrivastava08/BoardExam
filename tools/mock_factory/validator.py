@@ -7,7 +7,9 @@ import re
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
+from tools.mock_factory.bloom_tagger import bloom_distribution
 from tools.mock_factory.config import ALL_SUBJECT_IDS, MOCK_BANKS_DIR, STUDY_PACKS_DIR
+from tools.mock_factory.similarity_checker import check_mocks_similarity
 
 DEVANAGARI_RE = re.compile(r"[\u0900-\u097F]")
 LATIN_LETTER_RE = re.compile(r"[A-Za-z]")
@@ -44,6 +46,39 @@ def devanagari_ratio(text: str) -> float:
     dev = len(DEVANAGARI_RE.findall(cleaned))
     lat = len(LATIN_LETTER_RE.findall(cleaned))
     return 1.0 if dev + lat == 0 else dev / (dev + lat)
+
+
+def report_true_devanagari_ratio(text: str) -> Dict[str, Any]:
+    """Compute true Devanagari / total alphabetic ratio without stripping wrapper phrases."""
+    dev = len(DEVANAGARI_RE.findall(text))
+    lat = len(LATIN_LETTER_RE.findall(text))
+    total_alpha = dev + lat
+    true_ratio = 1.0 if total_alpha == 0 else round(dev / total_alpha, 4)
+    wrappers_found = [s for s in FORBIDDEN_SNIPPETS if s in text]
+    return {
+        "devanagari_chars": dev,
+        "latin_chars": lat,
+        "total_alpha_chars": total_alpha,
+        "true_ratio": true_ratio,
+        "math_stripped_ratio": round(devanagari_ratio(text), 4),
+        "wrapper_phrases_found": wrappers_found,
+        "has_wrapper": bool(wrappers_found),
+    }
+
+
+def report_bloom_and_similarity(
+    mocks: List[Dict[str, Any]],
+    threshold: float = 0.85,
+    max_rate_pct: float = 3.0,
+) -> Dict[str, Any]:
+    """Summarize 6-level Bloom coverage and within/cross-mock near-duplicate rates."""
+    all_qs: List[Dict[str, Any]] = []
+    for m in mocks:
+        all_qs.extend(_iter_mock_questions(m))
+    return {
+        "bloom": bloom_distribution(all_qs),
+        "similarity": check_mocks_similarity(mocks, threshold=threshold, max_rate_pct=max_rate_pct),
+    }
 
 
 def _is_pure_formula_or_num(text: str) -> bool:

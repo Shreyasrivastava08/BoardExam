@@ -1,6 +1,10 @@
 import React, { useEffect, useState } from 'react';
 import { Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { RoutineChecklist } from '../components/RoutineChecklist';
+import { LanguageDrillsCard } from '../components/study/LanguageDrillsCard';
+import { MindMapTreeCard } from '../components/study/MindMapTreeCard';
+import { PracticalChecklistCard } from '../components/study/PracticalChecklistCard';
+import { RetryMistakesCard } from '../components/study/RetryMistakesCard';
 import { getNotebookUrls } from '../services/ragApiClient';
 import { COLORS } from '../theme';
 
@@ -54,6 +58,11 @@ export function DailyLoopScreen({
           <Text style={styles.shortcutSub}>Grounded PYQ RAG</Text>
         </Pressable>
       </View>
+
+      <RetryMistakesCard />
+      <MindMapTreeCard />
+      <LanguageDrillsCard />
+      <PracticalChecklistCard />
 
       <Text style={styles.section}>Deep Concept Revision (Gemini Notebooks)</Text>
       <View style={styles.grid}>

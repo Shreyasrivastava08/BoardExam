@@ -51,6 +51,7 @@ export default function MockHubTab() {
   const [savedRag, setSavedRag] = useState<MockPaper[]>([]);
   const [activePaper, setActivePaper] = useState<MockPaper | null>(null);
   const [reviewPaper, setReviewPaper] = useState<MockPaper | null>(null);
+  const [reviewAnswers, setReviewAnswers] = useState<Record<string, number> | undefined>(undefined);
   const [statusMsg, setStatusMsg] = useState('');
   const [busy, setBusy] = useState(false);
 
@@ -132,9 +133,14 @@ export default function MockHubTab() {
     }
   };
 
-  const handleSubmit = async (paper: MockPaper) => {
+  const handleSubmit = async (
+    paper: MockPaper,
+    _selectedOrIds?: Record<string, string>,
+    selectedAnswers?: Record<string, number>
+  ) => {
     setCompleted(await markMockCompleted(paper.paper_id));
     setActivePaper(null);
+    setReviewAnswers(selectedAnswers);
     setReviewPaper(paper);
   };
 
@@ -144,7 +150,10 @@ export default function MockHubTab() {
         <Pressable onPress={() => setActivePaper(null)} style={styles.backBtn}>
           <Text style={styles.backText}>← मॉक हब पर वापस जाएँ</Text>
         </Pressable>
-        <MockExamScreen paper={activePaper} onSubmitPaper={(p) => void handleSubmit(p)} />
+        <MockExamScreen
+          paper={activePaper}
+          onSubmitPaper={(p, orIds, answers) => void handleSubmit(p, orIds, answers)}
+        />
       </SafeAreaView>
     );
   }
@@ -155,7 +164,7 @@ export default function MockHubTab() {
         <Pressable onPress={() => setReviewPaper(null)} style={styles.backBtn}>
           <Text style={styles.backText}>← मॉक हब पर वापस जाएँ</Text>
         </Pressable>
-        <MockReviewScreen paper={reviewPaper} />
+        <MockReviewScreen paper={reviewPaper} selectedAnswers={reviewAnswers} />
       </SafeAreaView>
     );
   }

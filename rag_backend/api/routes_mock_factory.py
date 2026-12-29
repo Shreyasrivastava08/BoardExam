@@ -11,8 +11,17 @@ from pydantic import BaseModel, Field
 
 from rag_backend import DEFAULT_MOBILE_MOCKS_DIR
 from rag_backend.api.mock_service import ALL_SUBJECT_IDS, build_catalog, generate_mock_from_corpus
+from tools.mock_factory.weightage import get_subject_metadata
 
 router = APIRouter(prefix="/api/v1/mocks", tags=["mock-factory"])
+
+
+def _attach_realism_metadata(paper: Dict[str, Any]) -> Dict[str, Any]:
+    meta = get_subject_metadata(str(paper.get("subject") or ""))
+    paper.setdefault("shift_mode", meta["shift_mode"])
+    paper.setdefault("zero_negative_marking", meta["zero_negative_marking"])
+    paper.setdefault("marks_policy_hi", meta["marks_policy_hi"])
+    return paper
 
 
 class GenerateMockBody(BaseModel):
@@ -72,6 +81,7 @@ def generate_mock_endpoint(body: GenerateMockBody, request: Request):
         )
     except KeyError as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from None
+    _attach_realism_metadata(paper)
     cache[paper["mock_id"]] = paper
     return paper
 
@@ -88,6 +98,7 @@ def _run_batch_job(job_id: str, body: BatchGenerateBody, cache: Dict[str, Any], 
                 exclude_ids=excl, use_rag_fresh=body.use_rag_fresh, seed=1000 + idx,
                 target_marks=body.target_marks, language=body.language,
             )
+            _attach_realism_metadata(paper)
             cache[paper["mock_id"]] = paper
             excl.extend(a["id"] for a in paper["answer_key"])
             subj_mocks.append(paper)

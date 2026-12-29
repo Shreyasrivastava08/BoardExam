@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { HighYieldResourcesStrip } from '@/components/bank/HighYieldResourcesStrip';
 import { useSubject } from '@/context/SubjectContext';
 import { getBundledPack } from '@/services/offlinePackStore';
 import { COLORS } from '@/theme';
@@ -28,6 +29,7 @@ export default function QuestionBankScreen() {
       <ScrollView style={styles.screen} contentContainerStyle={styles.list}>
         <Text style={styles.heading}>{subjectMeta.label} — Solved Q&amp;A Bank</Text>
         <Text style={styles.sub}>{items.length} Short/Long questions • {pack.mcqs.length} MCQs in Study → Drill</Text>
+        <HighYieldResourcesStrip subject={activeSlug} />
         {items.map((q, idx) => {
           const open = !!openIds[q.id];
           return (

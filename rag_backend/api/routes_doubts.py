@@ -9,8 +9,10 @@ import numpy as np
 from fastapi import APIRouter, Request
 from pydantic import BaseModel
 
+from content_pipeline.normalize.bilingual_normalizer import normalize_bilingual_query
 from rag_backend.api.storage import load_question_bank
 from rag_backend.stage3_dedup_gapfill.embedder import MultilingualEmbedder
+from rag_backend.validators.sympy_validator import validate_answer_math
 
 router = APIRouter(prefix="/api/v1/doubts", tags=["doubts"])
 
@@ -55,7 +57,8 @@ def ask_doubt(payload: DoubtRequest, request: Request):
         u = payload.unit.lower()
         items = [q for q in items if u in q.unit.lower()]
     embedder = getattr(request.app.state, "embedder", None) or MultilingualEmbedder()
-    citations = _retrieve_top_k(payload.query, items, max(1, payload.top_k), embedder)
+    normalized_query = normalize_bilingual_query(payload.query)
+    citations = _retrieve_top_k(normalized_query, items, max(1, payload.top_k), embedder)
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if api_key and citations:
         try:
@@ -68,7 +71,8 @@ def ask_doubt(payload: DoubtRequest, request: Request):
                 f"प्रश्न: {payload.query}\nबैंक:\n{ctx}"
             )
             resp = genai.Client(api_key=api_key).models.generate_content(model="gemini-2.5-flash", contents=prompt)
-            return {"answer": resp.text or "", "citations": citations, "grounded": True, "mode": "llm_grounded"}
+            answer = resp.text or ""
+            return {"answer": answer, "citations": citations, "grounded": True, "mode": "llm_grounded", **validate_answer_math(answer)}
         except Exception:
             pass
     if citations:
@@ -76,5 +80,6 @@ def ask_doubt(payload: DoubtRequest, request: Request):
             f"{i}. [{c['year']} {c['set_code']}] {c['text']} → {c['answer'] or 'See PYQ solution.'}"
             for i, c in enumerate(citations, start=1)
         )
-        return {"answer": fallback, "citations": citations, "grounded": True, "mode": "retrieval_only"}
-    return {"answer": "No matching PYQ found yet for this subject.", "citations": [], "grounded": False, "mode": "empty"}
+        return {"answer": fallback, "citations": citations, "grounded": True, "mode": "retrieval_only", **validate_answer_math(fallback)}
+    empty_msg = "No matching PYQ found yet for this subject."
+    return {"answer": empty_msg, "citations": [], "grounded": False, "mode": "empty", **validate_answer_math(empty_msg)}

@@ -1,0 +1,206 @@
+[
+  {
+    "id": "hi-skt-1",
+    "subject": "101-Hindi",
+    "category": "संस्कृत गद्यांश अनुवाद",
+    "marksHint": "14 अंक सीधे",
+    "prompt": "संदर्भ सहित हिन्दी में अनुवाद कीजिए: \"संस्कृतस्य साहित्यं सरसं व्याकरणं च सुनिश्चितम्। तस्य गद्ये पद्ये च लालित्यं भावबोधसामर्थ्यम् अद्वितीयं श्रुतिमाधुर्यं च वर्तते।\"",
+    "answer": "संदर्भ: यह गद्यांश 'संस्कृतभाषायाः महत्त्वम्' पाठ से उद्धृत है। अनुवाद: संस्कृत का साहित्य सरस और व्याकरण सुनिश्चित है। उसके गद्य और पद्य में लालित्य, भाव-बोध का सामर्थ्य तथा अद्वितीय श्रुतिमाधुर्य है।",
+    "checklist": [
+      "संदर्भ में पाठ का सही नाम लिखें (2 अंक)",
+      "सरल व शुद्ध हिन्दी अनुवाद करें (5 अंक)",
+      "मुख्य संस्कृत शब्दों के सटीक अर्थ दें"
+    ]
+  },
+  {
+    "id": "hi-skt-2",
+    "subject": "101-Hindi",
+    "category": "संस्कृत श्लोक अनुवाद",
+    "marksHint": "14 अंक सीधे",
+    "prompt": "संदर्भ सहित हिन्दी अनुवाद कीजिए: \"भाषासु मुख्या मधुरा दिव्या गीर्वाणभारती। तस्या हि मधुरं काव्यं तस्मादपि सुभाषितम्॥\"",
+    "answer": "संदर्भ: यह श्लोक 'सुभाषितरत्नानि' पाठ से लिया गया है। अनुवाद: भाषाओं में देववाणी संस्कृत सबसे मुख्य, मधुर और दिव्य है। निश्चित ही उसका काव्य मधुर है, और उससे भी अधिक मधुर उसके सुभाषित (सुंदर वचन) हैं।",
+    "checklist": [
+      "श्लोक के लिए 'पद्य/श्लोक' तथा पाठ का नाम लिखें",
+      "अन्वय समझकर पूर्ण भाव स्पष्ट करें",
+      "विराम चिह्न व वर्तनी शुद्ध रखें"
+    ]
+  },
+  {
+    "id": "hi-skt-3",
+    "subject": "101-Hindi",
+    "category": "संस्कृत गद्यांश अनुवाद",
+    "marksHint": "14 अंक सीधे",
+    "prompt": "अनुवाद अभ्यास: \"आत्मनः प्रतिकूलानि परेषां न समाचरेत्।\" तथा \"विद्या विवादाय धनं मदाय शक्तिः परेषां परिपीडनाय; खलस्य साधोर्विपरीतमेतद् ज्ञानाय दानाय च रक्षणाय॥\"",
+    "answer": "प्रथम सूत्र: जो व्यवहार अपने को प्रतिकूल लगे, वैसा दूसरों के साथ न करें। श्लोक: दुष्ट व्यक्ति की विद्या विवाद के लिए, धन मद (घमंड) के लिए और शक्ति दूसरों को सताने के लिए होती है; इसके विपरीत सज्जन की विद्या ज्ञान, धन दान और शक्ति दूसरों की रक्षा के लिए होती है।",
+    "checklist": [
+      "खलस्य = दुष्ट का, साधोः = सज्जन का",
+      "तुलनात्मक भाव को स्पष्ट लिखें"
+    ]
+  },
+  {
+    "id": "hi-ras-1",
+    "subject": "101-Hindi",
+    "category": "रस (त्वरित अभ्यास)",
+    "marksHint": "2 अंक",
+    "prompt": "श्रृंगार रस का स्थायी भाव और दो भेद लिखकर एक संक्षिप्त उदाहरण दें।",
+    "answer": "स्थायी भाव: रति। भेद: (1) संयोग श्रृंगार, (2) वियोग (विप्रलंभ) श्रृंगार। उदाहरण: 'बतरस लालच लाल की मुरली धरी लुकाय, सौंह करें भौंहनु हँसै देन कहै नटि जाय।' (संयोग श्रृंगार)",
+    "checklist": [
+      "परिभाषा + स्थायी भाव + भेद + उदाहरण",
+      "उदाहरण का स्पष्टीकरण जोड़ें"
+    ]
+  },
+  {
+    "id": "hi-ras-2",
+    "subject": "101-Hindi",
+    "category": "रस (त्वरित अभ्यास)",
+    "marksHint": "2 अंक",
+    "prompt": "वीर रस एवं करुण रस के स्थायी भाव तथा पहचान बताइए।",
+    "answer": "वीर रस — स्थायी भाव: उत्साह (युद्ध, दान, दया या धर्म में उत्साह)। उदाहरण: 'बुंदेले हरबोलों के मुँह हमने सुनी कहानी थी, खूब लड़ी मर्दानी वह तो झाँसी वाली रानी थी।' करुण रस — स्थायी भाव: शोक (प्रियजन के वियोग/विनाश से उत्पन्न दुःख)।",
+    "checklist": [
+      "स्थायी भाव सही लिखें (उत्साह / शोक)",
+      "एक पंक्ति का स्पष्ट उदाहरण लिखें"
+    ]
+  },
+  {
+    "id": "hi-chhand-1",
+    "subject": "101-Hindi",
+    "category": "छन्द (त्वरित अभ्यास)",
+    "marksHint": "2 अंक",
+    "prompt": "चौपाई और दोहा छन्द की मात्रा-गणना लिखिए।",
+    "answer": "चौपाई: सम मात्रिक छन्द, 4 चरण, प्रत्येक चरण में 16 मात्राएँ, अंत में दो गुरु (SS) शुभ माने जाते हैं। दोहा: अर्धसम मात्रिक छन्द, 4 चरण; विषम चरणों (1, 3) में 13–13 और सम चरणों (2, 4) में 11–11 मात्राएँ होती हैं।",
+    "checklist": [
+      "चरण संख्या और मात्रा संख्या स्पष्ट लिखें",
+      "उदाहरण पर लघु (I) व गुरु (S) चिह्न लगाएँ"
+    ]
+  },
+  {
+    "id": "hi-chhand-2",
+    "subject": "101-Hindi",
+    "category": "छन्द (त्वरित अभ्यास)",
+    "marksHint": "2 अंक",
+    "prompt": "सोरठा छन्द दोहे से किस प्रकार भिन्न है?",
+    "answer": "सोरठा अर्धसम मात्रिक छन्द है और दोहे का ठीक उल्टा होता है। इसके प्रथम व तृतीय चरण में 11–11 मात्राएँ तथा द्वितीय व चतुर्थ चरण में 13–13 मात्राएँ होती हैं। तुक सम के बजाय विषम चरणों के अंत में मिलती है।",
+    "checklist": [
+      "दोहा: 13–11 | सोरठा: 11–13",
+      "तुक का अंतर लिखें"
+    ]
+  },
+  {
+    "id": "hi-alankar-1",
+    "subject": "101-Hindi",
+    "category": "अलंकार (त्वरित अभ्यास)",
+    "marksHint": "2 अंक",
+    "prompt": "उपमा, रूपक और उत्प्रेक्षा अलंकार की त्वरित पहचान क्या है?",
+    "answer": "उपमा: उपमेय की उपमान से तुलना (वाचक शब्द: सा, सी, से, सम, सरिस)। उदाहरण: 'पीपर पात सरिस मन डोला।' रूपक: उपमेय पर उपमान का अभेद आरोप (वाचक शब्द नहीं)। उदाहरण: 'चरण-कमल बंदौं हरिराई।' उत्प्रेक्षा: संभावना/कल्पना (वाचक: मनु, मानो, जनु, जानो)। उदाहरण: 'सोहत ओढ़े पीत पट... मनहुँ नीलमनि सैल पर।'",
+    "checklist": [
+      "वाचक शब्द याद रखें: उपमा=सा/सी/सरिस, उत्प्रेक्षा=मानो/जनु",
+      "लक्षण + एक स्पष्ट उदाहरण लिखें"
+    ]
+  },
+  {
+    "id": "hi-alankar-2",
+    "subject": "101-Hindi",
+    "category": "अलंकार (त्वरित अभ्यास)",
+    "marksHint": "2 अंक",
+    "prompt": "यमक और श्लेष अलंकार में अंतर उदाहरण सहित लिखिए।",
+    "answer": "यमक: एक शब्द एक से अधिक बार आए और हर बार भिन्न अर्थ दे। उदाहरण: 'कनक-कनक ते सौ गुनी...' (सोना / धतूरा)। श्लेष: एक ही शब्द एक बार प्रयुक्त होकर एकाधिक अर्थ दे। उदाहरण: 'रहिमन पानी राखिए...' (पानी = कांति, सम्मान, जल)।",
+    "checklist": [
+      "यमक = शब्द आवृत्ति + भिन्न अर्थ",
+      "श्लेष = एक शब्द + अनेक अर्थ"
+    ]
+  },
+  {
+    "id": "en-char-1",
+    "subject": "117-English",
+    "category": "Flamingo Character Sketch",
+    "marksHint": "7 marks",
+    "prompt": "Write a character sketch of M. Hamel ('The Last Lesson') in 100–120 words.",
+    "answer": "M. Hamel is a dedicated and patriotic French teacher who served the school in Alsace for forty years. Though strict with his iron ruler, he deeply loves his language and students. During his last lesson, he wears his ceremonial green coat and blames himself as well as the parents for neglecting French. He calls French the clearest and most logical language in the world, ending the class by writing 'Vive La France!' with overwhelming emotion.",
+    "checklist": [
+      "Mention 40 years of service & strict yet caring nature",
+      "Include quote: 'Vive La France!'",
+      "Note his view on language as the key to prison"
+    ]
+  },
+  {
+    "id": "en-char-2",
+    "subject": "117-English",
+    "category": "Flamingo Character Sketch",
+    "marksHint": "7 marks",
+    "prompt": "Sketch the character of Mukesh ('Lost Spring') and contrast him with Saheb.",
+    "answer": "Mukesh belongs to a poor bangle-making family in Firozabad, yet he refuses to accept poverty as his destiny. Unlike Saheb, who loses his freedom after working at a tea-stall, Mukesh dares to dream of becoming a motor mechanic. He is determined to walk a long distance to a garage to learn the trade. His courage and practical ambition symbolise hope against generational exploitation.",
+    "checklist": [
+      "Firozabad bangle-maker background",
+      "Clear contrast: Saheb (lost freedom) vs Mukesh (determined dreamer)",
+      "Mention motor mechanic ambition"
+    ]
+  },
+  {
+    "id": "en-char-3",
+    "subject": "117-English",
+    "category": "Vistas Character Sketch",
+    "marksHint": "7 marks",
+    "prompt": "Write a brief character sketch of Dr. Sadao Hoki ('The Enemy').",
+    "answer": "Dr. Sadao is a brilliant Japanese surgeon and scientist torn between patriotism and medical ethics. When an injured American POW washes ashore, his duty as a doctor compels him to operate and save the enemy's life despite the risk of arrest. Respectful to his wife Hana and cautious with the servants, he later ensures the prisoner's safe escape by boat—proving that humanity stands above narrow nationalism.",
+    "checklist": [
+      "Conflict: doctor's oath vs wartime patriotism",
+      "Key actions: surgery, informing the General, aiding escape",
+      "Conclude with humanism theme"
+    ]
+  },
+  {
+    "id": "en-char-4",
+    "subject": "117-English",
+    "category": "Vistas Character Sketch",
+    "marksHint": "7 marks",
+    "prompt": "Describe Mr. Lamb ('On the Face of It') as a source of inspiration.",
+    "answer": "Mr. Lamb is a lonely yet cheerful old man who has a tin leg lost in the war. Children call him 'Lamey-Lamb', but he never grows bitter. He keeps his garden gate open and welcomes everyone. By encouraging Derry to look beyond his burnt face and appreciate life's beauty—like weeds alongside flowers—Mr. Lamb transforms Derry's negative outlook into confidence.",
+    "checklist": [
+      "Tin leg & positive attitude",
+      "Open gate / acceptance symbolism",
+      "Impact on Derry's self-belief"
+    ]
+  },
+  {
+    "id": "en-letter-1",
+    "subject": "117-English",
+    "category": "Formal Letter Template",
+    "marksHint": "10 marks",
+    "prompt": "UPMSP Format: Letter to the Editor highlighting a civic issue (waterlogging / power cuts / reckless driving).",
+    "answer": "[Sender's Address]\n\n[Date]\n\nThe Editor\n[Newspaper Name]\n[City]\n\nSubject: Concern regarding [issue] in [area]\n\nSir/Madam,\n\nThrough the columns of your esteemed newspaper, I wish to draw the attention of the concerned authorities towards [problem description].\n\n[Body Para 2: Causes, impact on students/residents, 2–3 examples.]\n\nI urge the authorities to take prompt action such as [2 concrete suggestions].\n\nYours truly,\n[Name]",
+    "checklist": [
+      "Sender's address + Date + Receiver's address (left aligned)",
+      "Concise underlined Subject line",
+      "Formal salutation: Sir/Madam",
+      "3 clear paragraphs: Intro, Problem & Impact, Suggestion",
+      "Complimentary close: Yours truly"
+    ]
+  },
+  {
+    "id": "en-letter-2",
+    "subject": "117-English",
+    "category": "Formal Letter Template",
+    "marksHint": "10 marks",
+    "prompt": "UPMSP Format: Complaint / Request Letter to Principal or Municipal Commissioner.",
+    "answer": "[Sender's Address]\n\n[Date]\n\nThe Principal / The Municipal Commissioner\n[Institution / Office]\n[City]\n\nSubject: Request for [action/facility]\n\nRespected Sir/Madam,\n\nI beg to bring to your kind notice the urgent issue of [describe problem clearly].\n\n[Body Para 2: Duration, inconvenience caused, and specific request.]\n\nI shall be grateful if necessary steps are taken at the earliest.\n\nYours obediently / faithfully,\n[Name & Class/Designation]",
+    "checklist": [
+      "Keep tone polite and formal",
+      "State problem + duration + requested action",
+      "Use 'Yours obediently' for Principal, 'Yours faithfully' for officials"
+    ]
+  },
+  {
+    "id": "en-report-1",
+    "subject": "117-English",
+    "category": "Report / Article Writing",
+    "marksHint": "10 marks",
+    "prompt": "UPMSP Format: Report Writing (Event / Accident / Campaign) in 100–150 words.",
+    "answer": "[CATCHY HEADLINE]\nBy [Reporter Name / Student Correspondent]\n\n[Place, Date]: [Opening sentence answering Who, What, When, Where.]\n\n[Body Para: Key sequence of events, Chief Guest, highlights, quotes from participants.]\n\n[Conclusion: Outcome, vote of thanks, or public message.]",
+    "checklist": [
+      "Boxed or bold Title/Headline + Byline",
+      "Write strictly in PAST tense & third person",
+      "Cover 5 Ws: Who, What, When, Where, Why",
+      "Stick to 100–150 word limit"
+    ]
+  }
+]

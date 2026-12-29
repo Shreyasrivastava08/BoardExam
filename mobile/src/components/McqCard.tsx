@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import type { StudyPackMcq } from '../services/studyPackLoader';
+import { logMistake } from '../stores/mistakeLogStore';
 import { COLORS } from '../theme';
 
 interface McqCardProps {
@@ -8,17 +9,38 @@ interface McqCardProps {
   bookmarked: boolean;
   onToggleBookmark: (id: string) => void;
   onAnswer: (id: string, isCorrect: boolean) => void;
+  subject?: string;
+  autoLogMistake?: boolean;
 }
 
-export function McqCard({ item, bookmarked, onToggleBookmark, onAnswer }: McqCardProps) {
+export function McqCard({
+  item,
+  bookmarked,
+  onToggleBookmark,
+  onAnswer,
+  subject = 'general',
+  autoLogMistake = true,
+}: McqCardProps) {
   const [selected, setSelected] = useState<number | null>(null);
   const [showSolution, setShowSolution] = useState(false);
 
   const handleSelect = (idx: number) => {
     if (selected !== null) return;
+    const isCorrect = idx === item.answer_index;
     setSelected(idx);
     setShowSolution(true);
-    onAnswer(item.id, idx === item.answer_index);
+    if (!isCorrect && autoLogMistake) {
+      void logMistake({
+        questionId: item.id,
+        subject,
+        prompt: item.question,
+        options: item.options,
+        correctAnswer: item.correct_answer || item.options[item.answer_index] || '',
+        explanation: item.explanation || item.solution_steps?.join(' '),
+        source: 'mcq',
+      });
+    }
+    onAnswer(item.id, isCorrect);
   };
 
   const reveal = selected !== null || showSolution;

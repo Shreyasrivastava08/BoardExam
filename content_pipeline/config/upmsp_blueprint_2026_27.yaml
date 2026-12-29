@@ -1,0 +1,114 @@
+exam_year: "2026-27"
+zero_negative_marking: true
+distinction_target_pct: 75
+
+calendar:
+  practicals_start: "2027-01-11"
+  practicals_end: "2027-01-28"
+  theory_start: "2027-02-05"
+  theory_end: "2027-02-24"
+
+shifts:
+  morning:
+    start: "08:30"
+    end: "11:45"
+    reading_minutes: 15
+    writing_minutes: 180
+    label_hi: "सुबह शिफ़्ट (8:30 AM–11:45 AM)"
+  afternoon:
+    start: "14:00"
+    end: "17:15"
+    reading_minutes: 15
+    writing_minutes: 180
+    label_hi: "दोपहर शिफ़्ट (2:00 PM–5:15 PM)"
+
+subjects:
+  101-Hindi:
+    code: "101"
+    name: Hindi
+    total_marks: 100
+    theory_marks: 100
+    practical_marks: 0
+    pass_theory: 33
+    pass_practical: 0
+    shift: morning
+    high_yield_units:
+      - { unit: "संस्कृत दिग्दर्शिका (अनुवाद व प्रश्नोत्तर)", marks: 14, priority: high, editable: false }
+      - { unit: "गद्यांश व पद्यांश आधारित प्रश्न", marks: 20, priority: high, editable: true }
+      - { unit: "साहित्य इतिहास बहुविकल्पीय", marks: 10, priority: medium, editable: true }
+      - { unit: "रस, छन्द व अलंकार", marks: 6, priority: high, editable: true }
+
+  117-English:
+    code: "117"
+    name: English
+    total_marks: 100
+    theory_marks: 100
+    practical_marks: 0
+    pass_theory: 33
+    pass_practical: 0
+    shift: morning
+    high_yield_units:
+      - { unit: "Reading (Unseen Passage)", marks: 15, priority: high, editable: true }
+      - { unit: "Writing (Article & Formal Letter)", marks: 20, priority: high, editable: true }
+      - { unit: "Grammar & Translation", marks: 25, priority: high, editable: true }
+      - { unit: "Literature (Flamingo & Vistas)", marks: 40, priority: high, editable: true }
+
+  131-Math:
+    code: "131"
+    name: Mathematics
+    total_marks: 100
+    theory_marks: 100
+    practical_marks: 0
+    pass_theory: 33
+    pass_practical: 0
+    shift: afternoon
+    high_yield_units:
+      - { unit: "Calculus (कलन)", marks: 44, priority: high, editable: false }
+      - { unit: "Vectors & 3D Geometry", marks: 17, priority: medium, editable: true }
+      - { unit: "Algebra (Matrices & Determinants)", marks: 13, priority: medium, editable: true }
+      - { unit: "Probability & Linear Programming", marks: 16, priority: medium, editable: true }
+
+  151-Physics:
+    code: "151"
+    name: Physics
+    total_marks: 100
+    theory_marks: 70
+    practical_marks: 30
+    pass_theory: 23
+    pass_practical: 10
+    shift: afternoon
+    high_yield_units:
+      - { unit: "Optics (प्रकाशिकी)", marks: 13, priority: high, editable: false }
+      - { unit: "Electrostatics & Current Electricity", marks: 15, priority: high, editable: true }
+      - { unit: "Magnetism & EMI/AC", marks: 16, priority: high, editable: true }
+      - { unit: "Modern Physics & Semiconductors", marks: 18, priority: high, editable: true }
+
+  152-Chemistry:
+    code: "152"
+    name: Chemistry
+    total_marks: 100
+    theory_marks: 70
+    practical_marks: 30
+    pass_theory: 23
+    pass_practical: 10
+    shift: afternoon
+    high_yield_units:
+      - { unit: "Organic Named Reactions & Mechanisms", marks: 24, priority: high, editable: true }
+      - { unit: "Physical Chemistry (Solutions, Electrochemistry, Kinetics)", marks: 21, priority: high, editable: true }
+      - { unit: "d & f Block and Coordination Compounds", marks: 14, priority: medium, editable: true }
+      - { unit: "Biomolecules", marks: 7, priority: medium, editable: true }
+
+  153-Biology:
+    code: "153"
+    name: Biology
+    total_marks: 100
+    theory_marks: 70
+    practical_marks: 30
+    pass_theory: 23
+    pass_practical: 10
+    shift: afternoon
+    high_yield_units:
+      - { unit: "Genetics & Evolution (आनुवंशिकी एवं विकास)", marks: 18, priority: high, editable: false }
+      - { unit: "Reproduction", marks: 14, priority: high, editable: true }
+      - { unit: "Biotechnology & Applications", marks: 12, priority: high, editable: true }
+      - { unit: "Biology in Human Welfare & Ecology", marks: 26, priority: medium, editable: true }

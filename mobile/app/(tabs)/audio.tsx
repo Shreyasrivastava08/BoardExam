@@ -2,7 +2,9 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { FlatList, StyleSheet, Text, View } from 'react-native';
 import { AudioMiniPlayer } from '@/components/AudioMiniPlayer';
 import { AudioTrackCard } from '@/components/AudioTrackCard';
+import { NcertVerifyBanner } from '@/components/audio/NcertVerifyBanner';
 import { FilterChipRow } from '@/components/FilterChipRow';
+import audioManifest from '../../assets/audio/audio_manifest.json';
 import { useSubject } from '@/context/SubjectContext';
 import { getTracksForSubject } from '@/data/audioRegistry';
 import { useAudioPlayer } from '@/hooks/useAudioPlayer';
@@ -20,6 +22,13 @@ export default function AudioRevisionScreen() {
   }, [activeSlug]);
 
   const tracks = useMemo(() => getTracksForSubject(activeSlug), [activeSlug]);
+  const manifestForSubject = useMemo(
+    () => audioManifest.filter((entry) => entry.subject === activeSlug),
+    [activeSlug]
+  );
+  const offlineLabel = manifestForSubject.length > 0
+    ? `ऑफ़लाइन मैनिफेस्ट: ${manifestForSubject.length} ट्रैक सूचीबद्ध (${tracks.length} लोकल तैयार)`
+    : 'ऑफ़लाइन मैनिफेस्ट: इस विषय के लिए अभी कोई ट्रैक दर्ज नहीं';
   const chapters = useMemo(
     () => ['All', ...Array.from(new Set(tracks.map((t) => t.chapter)))],
     [tracks]
@@ -33,6 +42,7 @@ export default function AudioRevisionScreen() {
     <View style={styles.screen}>
       <View style={styles.header}>
         <Text style={styles.heading}>Class 12 {subjectMeta.label} Audio</Text>
+        <NcertVerifyBanner localCount={manifestForSubject.length} offlineLabel={offlineLabel} />
         <FilterChipRow label="Chapter" options={chapters} selected={chapter} onSelect={setChapter} />
       </View>
 

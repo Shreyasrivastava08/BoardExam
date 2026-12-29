@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { ShiftModeBanner } from '../components/exam/ShiftModeBanner';
 import { OrChoiceGroup } from '../components/OrChoiceGroup';
 import { useExamTimer } from '../hooks/useExamTimer';
 import type { MockPaper } from '../services/mockEngineClient';
@@ -8,12 +9,17 @@ import { COLORS } from '../theme';
 
 interface MockExamScreenProps {
   paper: MockPaper;
-  onSubmitPaper: (paper: MockPaper, selectedOrIds: Record<string, string>) => void;
+  onSubmitPaper: (
+    paper: MockPaper,
+    selectedOrIds: Record<string, string>,
+    selectedAnswers?: Record<string, number>
+  ) => void;
 }
 
 export function MockExamScreen({ paper, onSubmitPaper }: MockExamScreenProps) {
   const [activeSec, setActiveSec] = useState(0);
   const [orChoice, setOrChoice] = useState<Record<string, string>>({});
+  const [selectedAnswers] = useState<Record<string, number>>({});
 
   const submitAll = () => {
     const qIds: string[] = [];
@@ -27,7 +33,7 @@ export function MockExamScreen({ paper, onSubmitPaper }: MockExamScreenProps) {
       });
     });
     void enqueueSolvedItems({ user_id: 'default', question_ids: qIds, cluster_ids: cIds, mock_id: paper.paper_id });
-    onSubmitPaper(paper, orChoice);
+    onSubmitPaper(paper, orChoice, selectedAnswers);
   };
 
   const timer = useExamTimer(paper.reading_minutes, paper.writing_minutes, submitAll);
@@ -40,13 +46,17 @@ export function MockExamScreen({ paper, onSubmitPaper }: MockExamScreenProps) {
         <Text style={styles.bannerTitle}>
           {isReading ? `Reading Time (${timer.formatted})` : `Writing Time (${timer.formatted})`}
         </Text>
-        <Text style={styles.bannerSub}>Max Marks: {paper.total_marks} • Zero Negative Marking</Text>
+        <Text style={styles.bannerSub}>
+          Max Marks: {paper.total_marks} • कोई नेगेटिव मार्किंग नहीं
+        </Text>
         {isReading && (
           <Pressable onPress={timer.skipReading} style={styles.skipBtn}>
             <Text style={styles.skipText}>Skip Reading Time</Text>
           </Pressable>
         )}
       </View>
+
+      <ShiftModeBanner subject={paper.subject} />
 
       <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.tabs}>
         {paper.sections.map((s, idx) => (
